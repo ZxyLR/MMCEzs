@@ -1,0 +1,14 @@
+# 系统/编辑器垃圾文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 备份与日志
+*.bak
+*.orig
+*.log
+*.tmp
+*~
+
+# 本地临时
+.cache/

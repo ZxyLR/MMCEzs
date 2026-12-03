@@ -1,0 +1,2957 @@
+{
+  "registryname": "hypernet_terminal",
+  "localizedname": "§bHyperNet §5科技网络终端",
+  "failure-action": "still",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": true,
+  "color": "FFFFFF",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "novaeng_core:hypernet_terminal_controller@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 12,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 11,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 13,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 12,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 13,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 13,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 9,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "astraladditions:block_black_marble_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 14,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "astraladditions:block_black_marble_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 14,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 13,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 14,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 10,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 14,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_black_marble_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 14,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 12,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_black_marble_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 11,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 14,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 14,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 14,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 12,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": -2,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -2,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "chisel:marble1@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    }
+  ]
+}

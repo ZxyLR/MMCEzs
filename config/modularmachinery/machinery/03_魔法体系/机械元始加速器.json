@@ -1,0 +1,1574 @@
+{
+  "registryname": "lx_ysjsq",
+  "localizedname": "§5机械元始加速器",
+  "requires_blueprint": false,
+  "has-factory": true,
+  "factory-only": true,
+  "color": "FFC125",
+  "failure-action": "still",
+  "modifiers": [
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    },
+    {
+      "elements": "contenttweaker:lbk",
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "description": "全部替换为§e灵宝块§f时，缩短50%工作时间",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.9170040432
+      }
+    }
+  ],
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 8,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "mmce_complement:overclock_hatch",
+        "mekanism:reinforcedplasticblock@14",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "gugu-utils:aspecthatch@0",
+        "modularmachineryaddons:blockmeessentiainputbus",
+        "whimcraft:blockmeaspectinputbus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyoutputhatch",
+        "mekanism:reinforcedplasticblock@14",
+        "mmceguiext:e_out",
+        "mmce_complement:flux_output_hatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "contenttweaker:csm_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "thaumictinkerer:ichor_block@0",
+        "contenttweaker:lbk"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "thaumicaugmentation:fortified_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "thaumcraft:metal_alchemical_advanced@0"
+      ]
+    }
+  ]
+}

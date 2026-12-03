@@ -1,0 +1,713 @@
+{
+  "registryname": "zwnjjt",
+  "localizedname": "§a植物凝聚祭坛",
+  "requires-blueprint": false,
+  "color": "33FF33",
+  "parts": [
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "botania:storage@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "botania:storage@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "botania:pylon@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "botania:pylon@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "botania:pylon@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "botania:terraplate@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "botania:storage@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "botania:pylon@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:storage@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "botania:storage@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mmce_complement:overclock_hatch",
+        "botania:livingrock@4",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "botania:storage@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "botania:storage@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "botania:livingrock@4"
+      ]
+    }
+  ]
+}

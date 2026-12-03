@@ -1,0 +1,188 @@
+{
+    "registryname": "matter_unpacker",
+    "localizedname": "[§f工业§r]物质球拆解机",
+    "requires-blueprint": false,
+    "has-factory": false,
+    "parallelizable": false,
+    "failure-action": "still",
+    "parts": [
+        {
+            "x": -1,
+            "y": -1,
+            "z": 0,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 0,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 2,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 2,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 2,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockinputbus",
+                "mmce_complement:me_data_pattern_provider_ii",
+                "modularmachinery:blockmepatternprovider",
+                "mmce_complement:me_pattern_provider_ii",
+                "modularmachinery:blockmeiteminputbus",
+                "mmce_complement:me_item_inventory_input_bus",
+                "mmce_complement:me_input_assembly",
+                "mmce_complement:me_inventory_input_assembly",
+                "mmce_complement:input_assembly_hatch",
+                "mmce_complement:data_input_assembly_hatch",
+                "mmce_complement:me_ore_dict_input_bus"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "elements": "modularmachinery:blockcontroller@2"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockoutputbus",
+                "modularmachinery:blockmeitemoutputbus",
+                "mmce_complement:output_assembly_hatch"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 2,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 2,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 2,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:iron_block"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "elements": "ic2:glass@0"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:iron_block"
+        }
+    ]
+}

@@ -1,0 +1,2369 @@
+{
+    "registryname": "gongye_dimensional_collector",
+    "localizedname": "[§f工业§r]大型维度气体收集阵列",
+    "requires-blueprint": false,
+    "has-factory": false,
+    "parts": [
+        {
+            "x": -3,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockenergyinputhatch",
+                "mmce_complement:flux_input_hatch",
+                "mmceguiext:e_in"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "elements": "modularmachinery:blockcontroller"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockfluidoutputhatch",
+                "modularmachinery:blockmefluidoutputbus",
+                "modularmachinery:blockmegasoutputbus"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 1,
+            "elements": "mekanism:basicblock@2"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 1,
+            "elements": "mekanism:basicblock@2"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 3,
+            "elements": "mekanism:basicblock@7"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 5,
+            "elements": "mekanism:basicblock@2"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 5,
+            "elements": "mekanism:basicblock@2"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 1,
+            "elements": "mekanism:machineblock3@14"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "elements": "mekanism:machineblock3@14"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "elements": "mekanism:basicblock@7"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 5,
+            "elements": "mekanism:machineblock3@14"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 5,
+            "elements": "mekanism:machineblock3@14"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "elements": "mekanism:basicblock@7"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 3,
+            "elements": "mekanism:basicblock@7"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 3,
+            "elements": "mekanism:basicblock@4"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 2,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 3,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock2@6"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 1,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 1,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 2,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 3,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 4,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 5,
+            "elements": "minecraft:air"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 5,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        }
+    ],
+    "color": "9666DD"
+}

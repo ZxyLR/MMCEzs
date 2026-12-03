@@ -1,0 +1,2079 @@
+{
+  "registryname": "lx_fsj",
+  "localizedname": "§5粉碎机",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": false,
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "enderio:block_dark_steel_trapdoor@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:stone_decoration_stairs_concrete@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:blocksteel@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:aluminum_scaffolding_stairs2@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:blocksteel@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:sheetmetal@4"
+      ]
+    }
+  ]
+}

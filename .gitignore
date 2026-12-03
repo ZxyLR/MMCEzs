@@ -1,14 +1,41 @@
-# 系统/编辑器垃圾文件
+# ============================================================
+#  仓库根 = .minecraft
+#  只跟踪 config / mods(两个自研模组) / resources / scripts，
+#  其余（saves、logs、libraries、assets、crash-reports、
+#  其它 384 个 mods jar 等）一律不跟踪。
+# ============================================================
+/*
+
+# --- 仓库自身 ---
+!/.gitignore
+
+# --- config ---
+!/config/
+/config/*
+!/config/mmceguiext/
+!/config/modularmachinery/
+
+# --- mods：只留两个自研模组，版本号用通配，升级后不用改规则 ---
+!/mods/
+/mods/*
+!/mods/mmce_complement-*.jar
+!/mods/Modular-Machinery-Community-Edition-More-Extensions-*.jar
+
+# --- resources ---
+!/resources/
+/resources/*
+!/resources/contenttweaker/
+!/resources/mmceguiext/
+!/resources/modularmachinery/
+
+# --- scripts ---
+!/scripts/
+
+# --- 系统/编辑器垃圾 ---
 Thumbs.db
 desktop.ini
 .DS_Store
-
-# 备份与日志
 *.bak
 *.orig
-*.log
 *.tmp
 *~
-
-# 本地临时
-.cache/

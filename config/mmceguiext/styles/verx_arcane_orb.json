@@ -1,0 +1,77 @@
+{
+  "registryname": "lx_arcane_orb",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_arcane_orb_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFF2E4FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA110820",
+        "thumbColor": "FFE879F9"
+      },
+      "texts": [
+        {
+          "value": "§d§l虹晶星云核心",
+          "x": 286,
+          "y": 131,
+          "scale": 0.75
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "orb_anim",
+          "x": 286,
+          "y": 142,
+          "width": 60,
+          "height": 60,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_arcane_orb.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "orb_energy_ring",
+          "x": 358,
+          "y": 150,
+          "width": 44,
+          "height": 44,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 13,
+            "backgroundColor": "66180A2E",
+            "color": "FFE879F9"
+          }
+        }
+      ]
+    }
+  }
+}

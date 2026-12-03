@@ -1,0 +1,77 @@
+{
+  "registryname": "lx_cqyjs",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_cqyjs_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFFFF0D4",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA070E1F",
+        "thumbColor": "FF38BDF8"
+      },
+      "texts": [
+        {
+          "value": "§b§l苍穹控制台",
+          "x": 284,
+          "y": 131,
+          "scale": 0.75
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "cqyjs_astrolabe",
+          "x": 286,
+          "y": 142,
+          "width": 60,
+          "height": 60,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_cqyjs_astrolabe.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "cqyjs_threads_ring",
+          "x": 358,
+          "y": 150,
+          "width": 44,
+          "height": 44,
+          "source": {
+            "type": "machine",
+            "metric": "factoryActiveThreadCount",
+            "min": 0,
+            "max": 4
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 13,
+            "backgroundColor": "660B172A",
+            "color": "FFFBBF24"
+          }
+        }
+      ]
+    }
+  }
+}

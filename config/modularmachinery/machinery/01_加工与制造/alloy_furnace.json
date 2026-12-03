@@ -1,0 +1,197 @@
+{
+  "registryname": "alloy_furnace",
+  "localizedname": "Alloy Smelter",
+  "modifiers": [
+    {
+      "elements": "modularmachinery:blockcasing@1",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "Replace block above controller with machine vent\nfor double item output!",
+      "modifier": {
+        "target": "modularmachinery:item",
+        "io": "output",
+        "operation": 1,
+        "multiplier": 2.0
+      }
+    }
+  ],
+  "parts": [
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": "modularmachinery:blockcasing@0"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockmeitemoutputbus"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": "minecraft:lava"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@4"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": "modularmachinery:blockcasing@2"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": "modularmachinery:blockcasing@0"
+    }
+  ]
+}

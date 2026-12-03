@@ -1,0 +1,76 @@
+{
+  "registryname": "lx_jbfyd",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_tokamak_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFE8F1FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA101428",
+        "thumbColor": "FF38BDF8"
+      },
+      "texts": [
+        {
+          "value": "§b§l◈ 托卡马克控台",
+          "x": 284,
+          "y": 130,
+          "scale": 0.75
+        },
+        {
+          "value": "§d六核磁约束阵",
+          "x": 342,
+          "y": 150,
+          "scale": 0.7
+        },
+        {
+          "value": "§7最高 §e243M RF/t",
+          "x": 342,
+          "y": 166,
+          "scale": 0.65
+        },
+        {
+          "value": "§8过载连击 · 淬火保护",
+          "x": 342,
+          "y": 180,
+          "scale": 0.62
+        }
+      ],
+      "buttons": [],
+      "dynamicVisuals": [
+        {
+          "id": "tokamak_torus",
+          "x": 284,
+          "y": 144,
+          "width": 52,
+          "height": 52,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_tokamak.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "registryname": "lx_stellar_crucible",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_lx_stellar_crucible_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFFFF7D4",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA2D190F",
+        "thumbColor": "FFFDE047"
+      },
+      "texts": [
+        {
+          "value": "§6§l◈ 星核约束感应炉",
+          "x": 283,
+          "y": 130,
+          "scale": 0.74
+        },
+        {
+          "value": "§6能流 §8/ §e星核进度",
+          "x": 343,
+          "y": 191,
+          "scale": 0.65
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "lx_stellar_crucible_anim",
+          "x": 283,
+          "y": 143,
+          "width": 54,
+          "height": 54,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_lx_stellar_crucible.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "lx_stellar_crucible_energy_ring",
+          "x": 343,
+          "y": 145,
+          "width": 28,
+          "height": 28,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 6,
+            "backgroundColor": "9928170F",
+            "color": "FFFDE047"
+          }
+        },
+        {
+          "id": "lx_stellar_crucible_energy_wave",
+          "x": 375,
+          "y": 146,
+          "width": 33,
+          "height": 26,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "history": {
+            "enabled": true,
+            "sampleCount": 32,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB1F130E",
+            "lineColor": "FFFDE047",
+            "gridColor": "33FDE047",
+            "borderColor": "FFF97316",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "lx_stellar_crucible_progress_bar",
+          "x": 343,
+          "y": 178,
+          "width": 65,
+          "height": 9,
+          "source": {
+            "type": "machine",
+            "metric": "recipeProgress",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC1F130E",
+            "fillColor": "FFFDE047",
+            "borderColor": "FFF97316"
+          }
+        }
+      ]
+    }
+  }
+}

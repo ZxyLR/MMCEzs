@@ -1,0 +1,2595 @@
+{
+  "registryname": "fzj",
+  "localizedname": "矿元再生炉",
+  "requires-blueprint": false,
+  "color": "ff94ff",
+  "has-factory": true,
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "ceramics:lava_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ceramics:lava_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockmepatternmirrorimage",
+        "modularmachinery:blockenergyinputhatch",
+        "modularmachinery:blocksmartinterface",
+        "modularmachinery:blockupgradebus",
+        "whimcraft:blockmeaspectinputbus",
+        "modularmachinery:blockmegasinputbus",
+        "ceramics:clay_hard@4",
+        "mmceguiext:e_in",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus",
+        "mmce_complement:me_fluid_inventory_input_bus",
+        "mmce_complement:me_gas_inventory_input_bus",
+        "mmce_complement:flux_input_hatch",
+        "gugu-utils:aspecthatch@0",
+        "modularmachineryaddons:blockmeessentiainputbus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ceramics:lava_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "ceramics:clay_hard@5",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockmepatternmirrorimage",
+        "modularmachinery:blockenergyinputhatch",
+        "modularmachinery:blocksmartinterface",
+        "modularmachinery:blockupgradebus",
+        "whimcraft:blockmeaspectinputbus",
+        "modularmachinery:blockmegasinputbus",
+        "ceramics:clay_hard@4",
+        "mmceguiext:e_in",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus",
+        "mmce_complement:me_fluid_inventory_input_bus",
+        "mmce_complement:me_gas_inventory_input_bus",
+        "mmce_complement:flux_input_hatch",
+        "gugu-utils:aspecthatch@0",
+        "modularmachineryaddons:blockmeessentiainputbus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockmepatternmirrorimage",
+        "modularmachinery:blockenergyinputhatch",
+        "modularmachinery:blocksmartinterface",
+        "modularmachinery:blockupgradebus",
+        "whimcraft:blockmeaspectinputbus",
+        "modularmachinery:blockmegasinputbus",
+        "ceramics:clay_hard@4",
+        "mmceguiext:e_in",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus",
+        "mmce_complement:me_fluid_inventory_input_bus",
+        "mmce_complement:me_gas_inventory_input_bus",
+        "mmce_complement:flux_input_hatch",
+        "gugu-utils:aspecthatch@0",
+        "modularmachineryaddons:blockmeessentiainputbus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "ceramics:lava_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "modularmachinery:blockfluidoutputhatch",
+        "modularmachinery:blockmeitemoutputbus",
+        "modularmachinery:blockmefluidoutputbus",
+        "mmce_complement:output_assembly_hatch"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockmepatternmirrorimage",
+        "modularmachinery:blockenergyinputhatch",
+        "modularmachinery:blocksmartinterface",
+        "modularmachinery:blockupgradebus",
+        "whimcraft:blockmeaspectinputbus",
+        "modularmachinery:blockmegasinputbus",
+        "ceramics:clay_hard@4",
+        "mmceguiext:e_in",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus",
+        "mmce_complement:me_fluid_inventory_input_bus",
+        "mmce_complement:me_gas_inventory_input_bus",
+        "mmce_complement:flux_input_hatch",
+        "gugu-utils:aspecthatch@0",
+        "modularmachineryaddons:blockmeessentiainputbus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ceramics:lava_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 4,
+      "elements": [
+        "ceramics:clay_slab@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_wall@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:lava_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_slab@12"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "ceramics:lava_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_slab@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "ceramics:dragon_bricks_stairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:netherbrick@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:netherbrick@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "ceramics:clay_hard@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:lavastone1@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ceramics:clay_wall@5"
+      ]
+    }
+  ]
+}

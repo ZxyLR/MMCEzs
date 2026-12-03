@@ -1,0 +1,153 @@
+{
+  "registryname": "lx_gyzzj",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_lx_gyzzj_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFFFF3D4",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA2D190F",
+        "thumbColor": "FFEAB308"
+      },
+      "texts": [
+        {
+          "value": "§6§l◈ 大型工业加工机",
+          "x": 283,
+          "y": 130,
+          "scale": 0.74
+        },
+        {
+          "value": "§6热载 §8/ §e加工进度",
+          "x": 343,
+          "y": 193,
+          "scale": 0.62
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "lx_gyzzj_anim",
+          "x": 283,
+          "y": 143,
+          "width": 54,
+          "height": 54,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_lx_gyzzj.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "lx_gyzzj_energy_ring",
+          "x": 343,
+          "y": 145,
+          "width": 28,
+          "height": 28,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 6,
+            "backgroundColor": "9928170F",
+            "color": "FFEAB308"
+          }
+        },
+        {
+          "id": "lx_gyzzj_energy_wave",
+          "x": 375,
+          "y": 146,
+          "width": 33,
+          "height": 26,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "history": {
+            "enabled": true,
+            "sampleCount": 32,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB1F130E",
+            "lineColor": "FFEAB308",
+            "gridColor": "33EAB308",
+            "borderColor": "FFF97316",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "lx_gyzzj_res_fill",
+          "x": 343,
+          "y": 174,
+          "width": 65,
+          "height": 7,
+          "source": {
+            "type": "customData",
+            "key": "DXGYJGJheat",
+            "min": 0,
+            "max": 1000,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC24150F",
+            "fillColor": "FFF97316",
+            "borderColor": "FFEAB308"
+          }
+        },
+        {
+          "id": "lx_gyzzj_progress_bar",
+          "x": 343,
+          "y": 184,
+          "width": 65,
+          "height": 7,
+          "source": {
+            "type": "machine",
+            "metric": "recipeProgress",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC1F130E",
+            "fillColor": "FFEAB308",
+            "borderColor": "FFF97316"
+          }
+        }
+      ]
+    }
+  }
+}

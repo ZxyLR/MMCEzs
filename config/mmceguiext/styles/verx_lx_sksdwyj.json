@@ -1,0 +1,132 @@
+{
+  "registryname": "lx_sksdwyj",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_lx_sksdwyj_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFD9F7FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA062232",
+        "thumbColor": "FF22D3EE"
+      },
+      "texts": [
+        {
+          "value": "§3§l◈ 深空射电望远镜",
+          "x": 283,
+          "y": 130,
+          "scale": 0.74
+        },
+        {
+          "value": "§3讯号 §8/ §b扫描进度",
+          "x": 343,
+          "y": 191,
+          "scale": 0.65
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "lx_sksdwyj_anim",
+          "x": 283,
+          "y": 143,
+          "width": 54,
+          "height": 54,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_lx_sksdwyj.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "lx_sksdwyj_energy_ring",
+          "x": 343,
+          "y": 145,
+          "width": 28,
+          "height": 28,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 6,
+            "backgroundColor": "99061F2E",
+            "color": "FF22D3EE"
+          }
+        },
+        {
+          "id": "lx_sksdwyj_energy_wave",
+          "x": 375,
+          "y": 146,
+          "width": 33,
+          "height": 26,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "history": {
+            "enabled": true,
+            "sampleCount": 32,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB061925",
+            "lineColor": "FF22D3EE",
+            "gridColor": "3322D3EE",
+            "borderColor": "FF0EA5E9",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "lx_sksdwyj_progress_bar",
+          "x": 343,
+          "y": 178,
+          "width": 65,
+          "height": 9,
+          "source": {
+            "type": "machine",
+            "metric": "recipeProgress",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC061925",
+            "fillColor": "FF22D3EE",
+            "borderColor": "FF0EA5E9"
+          }
+        }
+      ]
+    }
+  }
+}

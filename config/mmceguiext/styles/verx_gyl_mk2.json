@@ -1,0 +1,173 @@
+{
+  "registryname": "gyl_mk2",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_gyl_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFE6F3FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA0C1A2E",
+        "thumbColor": "FF38BDF8"
+      },
+      "texts": [
+        {
+          "value": "§b§l◈ 超频感应控台 MKII",
+          "x": 284,
+          "y": 130,
+          "scale": 0.75
+        },
+        {
+          "value": "§b超频模式",
+          "x": 342,
+          "y": 140,
+          "scale": 0.72
+        },
+        {
+          "value": "§7点击切换 §8(§c×3耗电§8)",
+          "x": 342,
+          "y": 188,
+          "scale": 0.65
+        }
+      ],
+      "buttons": [
+        {
+          "id": "gyl_mk2_oc_toggle",
+          "x": 342,
+          "y": 152,
+          "width": 64,
+          "height": 18,
+          "action": "cycle",
+          "key": "overclock",
+          "cycleWrap": true,
+          "label": "标准 ×1.0",
+          "texture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+          "hoverTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+          "pressedTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+          "disabledTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+          "textureWidth": 128,
+          "textureHeight": 72,
+          "u": 0,
+          "v": 0,
+          "hoverU": 0,
+          "hoverV": 18,
+          "pressedU": 0,
+          "pressedV": 36,
+          "disabledU": 0,
+          "disabledV": 54,
+          "useNineSlice": false,
+          "textColor": "DFF2FF",
+          "hoverTextColor": "FFFFFF",
+          "disabledTextColor": "7A838E",
+          "charSpacing": -0.5,
+          "drawLabel": true,
+          "cycleStates": [
+            {
+              "value": 0,
+              "label": "标准 ×1.0",
+              "texture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "hoverTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "pressedTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "disabledTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "textureWidth": 128,
+              "textureHeight": 72,
+              "u": 0,
+              "v": 0,
+              "hoverU": 0,
+              "hoverV": 18,
+              "pressedU": 0,
+              "pressedV": 36,
+              "disabledU": 0,
+              "disabledV": 54,
+              "textColor": "DFF2FF",
+              "hoverTextColor": "FFFFFF",
+              "disabledTextColor": "7A838E",
+              "charSpacing": -0.5,
+              "drawLabel": true
+            },
+            {
+              "value": 1,
+              "label": "超频 ×1.5",
+              "texture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "hoverTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "pressedTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "disabledTexture": "modularmachinery:textures/gui/verx_btn_overclock_toggle.png",
+              "textureWidth": 128,
+              "textureHeight": 72,
+              "u": 64,
+              "v": 0,
+              "hoverU": 64,
+              "hoverV": 18,
+              "pressedU": 64,
+              "pressedV": 36,
+              "disabledU": 64,
+              "disabledV": 54,
+              "textColor": "FDE68A",
+              "hoverTextColor": "FFFFFF",
+              "disabledTextColor": "7A838E",
+              "charSpacing": -0.5,
+              "drawLabel": true
+            }
+          ]
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "gyl_mk2_vortex",
+          "x": 284,
+          "y": 144,
+          "width": 52,
+          "height": 52,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_gyl.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "gyl_mk2_oc_surge_bar",
+          "x": 342,
+          "y": 175,
+          "width": 64,
+          "height": 8,
+          "source": {
+            "type": "customData",
+            "key": "overclock",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "fillTexture": "modularmachinery:textures/gui/verx_bar_overclock.png",
+            "textureWidth": 64,
+            "textureHeight": 8,
+            "backgroundColor": "CC151B25",
+            "borderColor": "FF5E7187"
+          }
+        }
+      ]
+    }
+  }
+}

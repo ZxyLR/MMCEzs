@@ -1,0 +1,7477 @@
+{
+  "registryname": "KCZHQ",
+  "localizedname": "§b矿词研究所",
+  "require-blueprint": false,
+  "has-factory": true,
+  "color": "F0F8FF",
+  "failure-action": "still",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 11,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 5,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_button@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 13,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 13,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "minecraft:iron_trapdoor@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "minecraft:gray_glazed_terracotta@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "minecraft:iron_trapdoor@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarble@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "minecraft:gray_glazed_terracotta@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarble@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 5,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "minecraft:gray_glazed_terracotta@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:end_rod@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "modularmachinery:blockcasing@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:end_rod@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "minecraft:gray_glazed_terracotta@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    }
+  ]
+}

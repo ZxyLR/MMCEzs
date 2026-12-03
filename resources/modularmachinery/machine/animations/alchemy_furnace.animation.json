@@ -1,0 +1,58 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"plasma": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"1.0": [0, -1, 0],
+						"2.0": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"work": {
+			"loop": true,
+			"animation_length": 3,
+			"bones": {
+				"tower_0": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.5": ["-math.sin(q.anim_time * 3000) * 3", 0, "math.cos(q.anim_time * 2000) * 3"],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"tower_1": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.5": ["-math.sin(q.anim_time * 3000) * 3", 0, "math.cos(q.anim_time * 2000) * 3"],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"tower_2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.5": ["-math.sin(q.anim_time * 3000) * 3", 0, "math.cos(q.anim_time * 2000) * 3"],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"tower_3": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.5": ["-math.sin(q.anim_time * 3000) * 3", 0, "math.cos(q.anim_time * 2000) * 3"],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"plasma": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"3.0": [0, 360, 0]
+					}
+				}
+			}
+		}
+	}
+}

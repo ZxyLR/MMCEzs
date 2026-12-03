@@ -1,0 +1,11555 @@
+{
+  "registryname": "mekandlong",
+  "localizedname": "超级灌注机",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "color": "9999CC",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfactorycontroller"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mmce_complement:overclock_hatch",
+        "mekanism:basicblock@5",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 14,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "thermalfoundation:fluid_cryotheum@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "thermalfoundation:fluid_ender@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "thermalfoundation:fluid_cryotheum@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "minecraft:snow_layer@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 14,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "thermalfoundation:fluid_ender@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 14,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 14,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@6"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "draconicevolution:infused_obsidian@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 14,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "draconicevolution:crafting_injector@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 13,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:fluid_pyrotheum@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:fluid_pyrotheum@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "thaumcraft:metal_thaumium@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "draconicevolution:draconic_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:fluid_redstone@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:fluid_redstone@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:fluid_pyrotheum@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "thaumcraft:metal_thaumium@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "draconicevolution:draconic_block@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "thermalfoundation:fluid_cryotheum@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 13,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "thermalfoundation:fluid_ender@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:fluid_redstone@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "extrabotany:fluidedmana@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 9,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "botania:storage@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "extrabotany:fluidedmana@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "botania:storage@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "extrabotany:fluidedmana@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 6,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 15,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 15,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 15,
+      "elements": [
+        "chisel:factory1@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 3,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 6,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 14,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 14,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 13,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "sonarcore:clearstableglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "ic2:coolant@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "ic2:coolant@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 10,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 9,
+      "z": 1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 10,
+      "z": 12,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "ic2:coolant@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "appliedenergistics2:fluix_stairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "mekanismgenerators:reactorglass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:basalt@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 15,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    }
+  ]
+}

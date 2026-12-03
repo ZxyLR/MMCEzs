@@ -1,0 +1,468 @@
+{
+  "registryname": "jhalloy_furnace",
+  "localizedname": "匠魂炉",
+  "hide-components-when-formed": true,
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": false,
+  "color": "F0F0F0",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockmeitemoutputbus",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockfluidoutputhatch",
+        "modularmachinery:blockcasing@1",
+        "modularmachinery:blockmefluidoutputbus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockcasing@1",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockcasing@1",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockcasing@1",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@3"
+      ]
+    }
+  ]
+}

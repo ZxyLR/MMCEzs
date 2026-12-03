@@ -1,0 +1,1370 @@
+{
+  "registryname": "xkj",
+  "localizedname": "§1洗矿机",
+  "requires-blueprint": false,
+  "color": "4F4F4F",
+  "modifiers": [
+    {
+      "elements": "taiga:terrax_block",
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "description": "替换成§e地母块§f时会变为§a200%的矿物产出",
+      "modifier": {
+        "target": "modularmachinery:item",
+        "io": "output",
+        "operation": 1,
+        "multiplier": 2
+      }
+    },
+    {
+      "elements": "enderio:block_alloy_endergy@3",
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "description": "替换成§e恒星合金块§f时会变为§a400%的矿物产出",
+      "modifier": {
+        "target": "modularmachinery:item",
+        "io": "output",
+        "operation": 1,
+        "multiplier": 4
+      }
+    }
+  ],
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -3,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "minecraft:packed_ice@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -3,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:gravel@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "chisel:technical@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:ironpane@11"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:glass@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "chisel:factory@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:factory@11"
+      ]
+    }
+  ]
+}

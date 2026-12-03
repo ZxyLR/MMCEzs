@@ -1,0 +1,119 @@
+{
+  "registryname": "modular_tower",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_modular_tower_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFE0F4FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA0C1A2E",
+        "thumbColor": "FF38BDF8"
+      },
+      "texts": [
+        {
+          "value": "§b§l⚡ 通量能源高塔",
+          "x": 283,
+          "y": 130,
+          "scale": 0.72
+        },
+        {
+          "value": "§b充放速率 §7(0~9)",
+          "x": 342,
+          "y": 143,
+          "scale": 0.62
+        },
+        {
+          "value": "§7储量 §8/ §e9.2T/t",
+          "x": 342,
+          "y": 170,
+          "scale": 0.6
+        },
+        {
+          "value": "§80停机 §7| §b同步调速",
+          "x": 342,
+          "y": 193,
+          "scale": 0.56
+        }
+      ],
+      "sliders": [
+        {
+          "id": "modular_tower_rate_slider",
+          "x": 342,
+          "y": 154,
+          "width": 66,
+          "height": 10,
+          "key": "rate_tier",
+          "min": 0,
+          "max": 9,
+          "step": 1,
+          "initialValue": 5,
+          "direction": "horizontal",
+          "trackColor": "FF0E1B30",
+          "fillColor": "FF38BDF8",
+          "thumbColor": "FFFEF3C7",
+          "borderColor": "FFF59E0B",
+          "thumbWidth": 6,
+          "thumbHeight": 12,
+          "showText": false,
+          "textColor": "FFFFFFFF"
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "modular_tower_anim",
+          "x": 283,
+          "y": 143,
+          "width": 54,
+          "height": 54,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_modular_tower.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "modular_tower_pool_fill",
+          "x": 342,
+          "y": 180,
+          "width": 66,
+          "height": 8,
+          "source": {
+            "type": "customData",
+            "key": "energyFillPct",
+            "min": 0,
+            "max": 1000,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC0A1628",
+            "fillColor": "FF38BDF8",
+            "borderColor": "FFF59E0B"
+          }
+        }
+      ]
+    }
+  }
+}

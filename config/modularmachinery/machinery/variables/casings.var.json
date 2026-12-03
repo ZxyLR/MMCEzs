@@ -1,0 +1,69 @@
+{
+  "casings_all": [
+    "modularmachinery:blockcasing",
+    "modularmachinery:blockinputbus",
+    "modularmachinery:blockenergyinputhatch",
+    "modularmachinery:blockfluidinputhatch",
+    "modularmachinery:blockoutputbus",
+    "modularmachinery:blockenergyoutputhatch",
+    "modularmachinery:blockfluidoutputhatch",
+    "modularmachinery:blockmeiteminputbus",
+    "modularmachinery:blockmefluidinputbus",
+    "modularmachinery:blockmeitemoutputbus",
+    "modularmachinery:blockmefluidoutputbus",
+    "modularmachinery:blockparallelcontroller",
+    "modularmachinery:blockupgradebus",
+    "mmce_complement:me_data_pattern_provider_ii",
+    "modularmachinery:blockmepatternprovider",
+    "mmce_complement:me_pattern_provider_ii",
+    "mmce_complement:me_item_inventory_input_bus",
+    "mmce_complement:me_input_assembly",
+    "mmce_complement:me_inventory_input_assembly",
+    "mmce_complement:input_assembly_hatch",
+    "mmce_complement:data_input_assembly_hatch",
+    "mmce_complement:me_ore_dict_input_bus",
+    "mmce_complement:output_assembly_hatch",
+    "mmce_complement:me_fluid_inventory_input_bus",
+    "mmceguiext:e_in",
+    "mmce_complement:flux_input_hatch",
+    "mmceguiext:e_out",
+    "mmce_complement:flux_output_hatch",
+    "mmce_complement:overclock_hatch",
+    "modularmachinery:blocksmartinterface",
+    "mmce_complement:me_connection_share_hatch"
+  ],
+  "casings_decorative": [
+    "modularmachinery:blockcasing"
+  ],
+  "casings_fluid": [
+    "modularmachinery:blockfluidinputhatch",
+    "modularmachinery:blockfluidoutputhatch",
+    "modularmachinery:blockmefluidinputbus",
+    "mmce_complement:me_fluid_inventory_input_bus",
+    "modularmachinery:blockmefluidoutputbus"
+  ],
+  "casings_energy": [
+    "modularmachinery:blockenergyinputhatch",
+    "modularmachinery:blockenergyoutputhatch",
+    "mmceguiext:e_in",
+    "mmce_complement:flux_input_hatch",
+    "mmceguiext:e_out",
+    "mmce_complement:flux_output_hatch"
+  ],
+  "casings_item": [
+    "modularmachinery:blockinputbus",
+    "modularmachinery:blockoutputbus",
+    "mmce_complement:me_data_pattern_provider_ii",
+    "modularmachinery:blockmepatternprovider",
+    "mmce_complement:me_pattern_provider_ii",
+    "modularmachinery:blockmeiteminputbus",
+    "mmce_complement:me_item_inventory_input_bus",
+    "mmce_complement:me_input_assembly",
+    "mmce_complement:me_inventory_input_assembly",
+    "mmce_complement:input_assembly_hatch",
+    "mmce_complement:data_input_assembly_hatch",
+    "mmce_complement:me_ore_dict_input_bus",
+    "mmce_complement:output_assembly_hatch",
+    "modularmachinery:blockmeitemoutputbus"
+  ]
+}

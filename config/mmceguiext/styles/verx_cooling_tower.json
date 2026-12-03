@@ -1,0 +1,79 @@
+{
+  "registryname": "lx_lqt",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_cooling_tower_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFDDF3FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA131A36",
+        "thumbColor": "FF9CEBFF"
+      },
+      "texts": [
+        {
+          "value": "§b§l❄ §f§l极寒冷却塔",
+          "x": 284,
+          "y": 130,
+          "scale": 0.75
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "lqt_lantern_snow",
+          "x": 286,
+          "y": 142,
+          "width": 60,
+          "height": 60,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_cooling_tower.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "lqt_cryo_bar",
+          "x": 368,
+          "y": 144,
+          "width": 24,
+          "height": 54,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "up",
+            "fillTexture": "modularmachinery:textures/gui/verx_bar_cryo.png",
+            "textureWidth": 24,
+            "textureHeight": 54,
+            "backgroundColor": "CC151B25",
+            "borderColor": "FF577C96"
+          }
+        }
+      ]
+    }
+  }
+}

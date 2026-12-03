@@ -1,0 +1,3204 @@
+{
+  "registryname": "lx_jgskj",
+  "localizedname": "§7激光刻蚀机",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": false,
+  "color": "BE4A1A",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "chisel:factory@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chineseworkshop:small_white_gray_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chineseworkshop:small_white_gray_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chineseworkshop:small_white_gray_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass_pane@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarble@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chineseworkshop:small_white_gray_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chineseworkshop:small_white_gray_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chineseworkshop:small_white_gray_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarble@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass_pane@11"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass_pane@14"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarble@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": -2,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "minecraft:stained_glass_pane@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:blockaluminum@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    }
+  ]
+}

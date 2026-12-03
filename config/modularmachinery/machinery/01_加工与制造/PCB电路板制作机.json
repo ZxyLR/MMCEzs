@@ -1,0 +1,1337 @@
+{
+  "registryname": "pcb",
+  "localizedname": "§9PCB设备",
+  "requires-blueprint": false,
+  "color": "C1F3FF",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:pcb_controller@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidoutputhatch",
+        "modularmachinery:blockmefluidoutputbus"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:redstone_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:redstone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:redstone_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:redstone_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:glass_pane@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:glass@0"
+      ]
+    }
+  ]
+}

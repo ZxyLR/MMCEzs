@@ -1,0 +1,12422 @@
+{
+  "registryname": "pcbpro",
+  "localizedname": "§9§l电路板雕刻工厂",
+  "has-factory": true,
+  "factory-only": true,
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfactorycontroller@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 12,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockupgradebus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmceguiext:e_in",
+        "mmce_complement:flux_input_hatch"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 6,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 8,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 4,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 2,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "environmentaltech:modifier_speed@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "draconicevolution:particle_generator@2"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing2@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -21,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_stairs@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_block@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "minecraft:purpur_stairs@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 8,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -18,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "environmentaltech:modifier_accuracy@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "contenttweaker:casing3@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -17,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -22,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_block@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -20,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "ic2:resource@13"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 7,
+      "elements": [
+        "contenttweaker:casing5@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 13,
+      "elements": [
+        "contenttweaker:casing4@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 13,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -19,
+      "y": 8,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 5,
+      "z": 13,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 7,
+      "z": 13,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "thermalfoundation:glass@7"
+      ]
+    },
+    {
+      "x": -10,
+      "y": 6,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -16,
+      "y": 7,
+      "z": 11,
+      "elements": [
+        "minecraft:purpur_block@0"
+      ]
+    }
+  ]
+}

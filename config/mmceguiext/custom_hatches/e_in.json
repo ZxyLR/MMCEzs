@@ -1,0 +1,108 @@
+{
+  "id": "e_in",
+  "displayName": "§b§l虹穹能源输入仓 §6(1000T)",
+  "componentType": "energy",
+  "ioType": "input",
+  "components": [
+    {
+      "type": "energy",
+      "io": "input"
+    }
+  ],
+  "energyCapacity": 1000000000000000,
+  "energyTransfer": 50000000000000,
+  "block": {
+    "texture": "modularmachinery:blocks/e_in",
+    "material": "iron",
+    "hardness": 5.0,
+    "resistance": 2000.0,
+    "harvestTool": "pickaxe",
+    "harvestLevel": 2,
+    "soundType": "metal",
+    "lightLevel": 0.6
+  },
+  "tips": [
+    "§b容量：§e1,000 T FE §8(1.0 × 10^15 FE)",
+    "§a最大输入速率：§b50 T FE/t",
+    "§7适配全包模块化机械的能源输入仓位",
+    "§3虹彩矩阵能量接入界面"
+  ],
+  "guiStyleFile": "verx_energy_input_gui.json",
+  "inputSlot": {
+    "x": -9999,
+    "y": -9999
+  },
+  "outputSlot": {
+    "x": -9999,
+    "y": -9999
+  },
+  "tank": {
+    "x": 21,
+    "y": 39,
+    "width": 134,
+    "height": 16,
+    "content": "energy",
+    "renderMode": "solid",
+    "alpha": 0.95
+  },
+  "gui": {
+    "width": 176,
+    "height": 166,
+    "components": [
+      {
+        "type": "slot",
+        "role": "none",
+        "x": -9999,
+        "y": -9999
+      },
+      {
+        "type": "tank",
+        "content": "energy",
+        "x": 21,
+        "y": 39,
+        "width": 134,
+        "height": 16,
+        "renderMode": "solid",
+        "alpha": 0.95,
+        "color": "FF38BDF8",
+        "tips": [
+          "§b能量存储：§e{energy.amount_capacity_formatted} FE",
+          "§a最大输入速率：§b{energy.transfer_formatted} FE/t"
+        ]
+      },
+      {
+        "type": "text",
+        "x": 88,
+        "y": 11,
+        "align": "center",
+        "scale": 0.9,
+        "color": "FF38BDF8",
+        "value": "§b§l虹穹能源输入仓 §6(1000T)"
+      },
+      {
+        "type": "text",
+        "x": 88,
+        "y": 25,
+        "align": "center",
+        "scale": 0.8,
+        "color": "FFE2E8F0",
+        "value": "§7储能: §e{energy.amount_capacity_formatted} FE"
+      },
+      {
+        "type": "text",
+        "x": 88,
+        "y": 61,
+        "align": "center",
+        "scale": 0.8,
+        "color": "FF7DD3FC",
+        "value": "§a最大输入: §b{energy.transfer_formatted} FE/t"
+      },
+      {
+        "type": "player_inventory",
+        "x": 8,
+        "y": 84,
+        "hotbarY": 142
+      }
+    ]
+  }
+}

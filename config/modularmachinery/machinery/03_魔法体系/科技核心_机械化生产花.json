@@ -1,0 +1,1122 @@
+{
+  "registryname": "shengchanhua",
+  "localizedname": "[§a植魔§r]机械化生产花",
+  "requires-blueprint": false,
+  "failure-action": "still",
+  "has-factory": false,
+  "color": "36F5C5",
+  "parts": [
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 2,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 3,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 4,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 6,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 7,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 8,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 9,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 10,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": "modularmachinery:blockcontroller@2"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidoutputhatch",
+        "modularmachinery:blockmefluidoutputbus"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": "botania:pool@0"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 4,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:pool@0"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:pool@3"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:pool@0"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 6,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 6,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 7,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 7,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 7,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 8,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": "botania:pool@0"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 8,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 9,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 9,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 9,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 10,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 10,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 10,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 10,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 10,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 4,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 6,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 6,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 7,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 8,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 8,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 8,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 9,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 9,
+      "elements": "botania:managlass@0"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": "botania:alfheimportal@0"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": "botania:petalblock@4"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": "botania:petalblock@5"
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:livingrock@1"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:petalblock@0"
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:petalblock@1"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:petalblock@2"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:petalblock@3"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:petalblock@4"
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 5,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 6,
+      "elements": "botania:petalblock@7"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 7,
+      "elements": "botania:petalblock@8"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 9,
+      "elements": "botania:livingrock@4"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 5,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 7,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 8,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 9,
+      "elements": "botania:livingrock@0"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 5,
+      "elements": "botania:shimmerrock@0"
+    }
+  ]
+}

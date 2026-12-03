@@ -1,0 +1,1386 @@
+{
+  "registryname": "Computing_Matrix_t1",
+  "localizedname": "§bHyperNet §5科技算力矩阵§a（等级 1）",
+  "failure-action": "still",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": true,
+  "color": "2D2D2D",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockupgradebus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "immersivecables:coil_block@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "immersivecables:coil_block@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockupgradebus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockmefluidoutputbus",
+        "modularmachinery:blockfluidoutputhatch"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "immersivecables:coil_block@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "immersivecables:coil_block@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:futura@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "gugu-utils:environmenthatch@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    }
+  ]
+}

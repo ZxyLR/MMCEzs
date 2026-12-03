@@ -1,0 +1,8 @@
+{
+  "background": {
+    "texture": "modularmachinery:textures/gui/verx_energy_input_hatch_gui.png",
+    "textureWidth": 176,
+    "textureHeight": 166,
+    "useNineSlice": false
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "registryname": "lx_zzzs",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_starlight_sanctum_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFE2ECFF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA070D24",
+        "thumbColor": "FFFACC15"
+      },
+      "texts": [
+        {
+          "value": "§6§l✦ §b§l星辉星象仪",
+          "x": 284,
+          "y": 130,
+          "scale": 0.75
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "sanctum_orrery",
+          "x": 286,
+          "y": 142,
+          "width": 60,
+          "height": 60,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_starlight_sanctum.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "sanctum_energy_ring",
+          "x": 358,
+          "y": 150,
+          "width": 44,
+          "height": 44,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 13,
+            "backgroundColor": "FF203964",
+            "color": "FFFDE68A"
+          }
+        }
+      ]
+    }
+  }
+}

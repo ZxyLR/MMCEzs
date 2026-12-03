@@ -1,0 +1,595 @@
+{
+  "registryname": "luoxing",
+  "localizedname": "§9§l落星量产机",
+  "failure-action": "still",
+  "has-factory": true,
+  "requires-blueprint": false,
+  "color": "261415",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_stairs@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:obsidian@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmefluidoutputbus",
+        "modularmachinery:blockfluidoutputhatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:nether_brick_stairs@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockmeitemoutputbus",
+        "modularmachinery:blockoutputbus",
+        "mmce_complement:output_assembly_hatch"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmefluidinputbus",
+        "modularmachinery:blockfluidinputhatch",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 0,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:glowstone@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockblackmarble@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:stained_glass@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockmepatternprovider",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "chisel:factory@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "elements": [
+        "minecraft:nether_brick_stairs@5"
+      ]
+    }
+  ]
+}

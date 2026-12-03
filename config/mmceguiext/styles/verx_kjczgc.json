@@ -1,0 +1,70 @@
+{
+  "registryname": "kjczgc",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_kjczgc_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFF1E4FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA0E2635",
+        "thumbColor": "FFA855F7"
+      },
+      "texts": [
+        {
+          "value": "§b§l◈ 量子重组控台",
+          "x": 284,
+          "y": 130,
+          "scale": 0.75
+        },
+        {
+          "value": "§b量子重组阵",
+          "x": 342,
+          "y": 150,
+          "scale": 0.72
+        },
+        {
+          "value": "§7核心线程升级",
+          "x": 342,
+          "y": 166,
+          "scale": 0.65
+        }
+      ],
+      "buttons": [],
+      "dynamicVisuals": [
+        {
+          "id": "kjczgc_vortex",
+          "x": 284,
+          "y": 144,
+          "width": 52,
+          "height": 52,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_kjczgc.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        }
+      ]
+    }
+  }
+}

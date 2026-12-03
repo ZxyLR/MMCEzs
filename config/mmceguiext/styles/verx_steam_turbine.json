@@ -1,0 +1,154 @@
+{
+  "registryname": "verx_steam_turbine",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_steam_turbine_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFEAF2FF",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA141A24",
+        "thumbColor": "FFF59E0B"
+      },
+      "texts": [
+        {
+          "value": "§6§l◈ 超临界蒸汽涡轮",
+          "x": 283,
+          "y": 130,
+          "scale": 0.72
+        },
+        {
+          "value": "§e转速 §8/ §a润滑 §8/ §b档位",
+          "x": 342,
+          "y": 193,
+          "scale": 0.58
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "tb_blade_anim",
+          "x": 283,
+          "y": 143,
+          "width": 54,
+          "height": 54,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_steam_turbine.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 1,
+            "loop": true
+          }
+        },
+        {
+          "id": "tb_rpm_ring",
+          "x": 343,
+          "y": 144,
+          "width": 28,
+          "height": 28,
+          "source": {
+            "type": "customData",
+            "key": "tb_rpm",
+            "min": 0,
+            "max": 3600,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 6,
+            "backgroundColor": "99141C2B",
+            "color": "FFF59E0B"
+          }
+        },
+        {
+          "id": "tb_rpm_wave",
+          "x": 375,
+          "y": 144,
+          "width": 33,
+          "height": 28,
+          "source": {
+            "type": "customData",
+            "key": "tb_rpm",
+            "min": 0,
+            "max": 3600,
+            "clamp": true
+          },
+          "history": {
+            "enabled": true,
+            "samples": 32,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB0B1322",
+            "lineColor": "FFF59E0B",
+            "gridColor": "33F59E0B",
+            "borderColor": "FF22D3EE",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "tb_lube_bar",
+          "x": 343,
+          "y": 175,
+          "width": 65,
+          "height": 6,
+          "source": {
+            "type": "customData",
+            "key": "tb_lube_amt",
+            "min": 0,
+            "max": 200000,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC0D1F1A",
+            "fillColor": "FF10B981",
+            "borderColor": "FF34D399"
+          }
+        },
+        {
+          "id": "tb_tier_bar",
+          "x": 343,
+          "y": 184,
+          "width": 65,
+          "height": 6,
+          "source": {
+            "type": "customData",
+            "key": "tb_rotor_tier",
+            "min": 0,
+            "max": 9,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC0A182B",
+            "fillColor": "FF22D3EE",
+            "borderColor": "FF38BDF8"
+          }
+        }
+      ]
+    }
+  }
+}

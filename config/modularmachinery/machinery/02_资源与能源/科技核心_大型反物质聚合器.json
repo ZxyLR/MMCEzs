@@ -1,0 +1,1922 @@
+{
+    "registryname": "gongye_antimatter",
+    "localizedname": "[§f工业§r]大型反物质聚合器",
+    "requires-blueprint": false,
+    "has-factory": false,
+    "parts": [
+        {
+            "x": -2,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch",
+                "modularmachinery:blockmefluidinputbus",
+                "modularmachinery:blockmegasinputbus",
+                "modularmachinery:blockmepatternprovider",
+                "mmce_complement:me_data_pattern_provider_ii",
+                "mmce_complement:me_pattern_provider_ii",
+                "modularmachinery:blockmeiteminputbus",
+                "mmce_complement:me_item_inventory_input_bus",
+                "modularmachinery:blockinputbus",
+                "mmce_complement:me_input_assembly",
+                "mmce_complement:me_inventory_input_assembly",
+                "mmce_complement:input_assembly_hatch",
+                "mmce_complement:data_input_assembly_hatch",
+                "mmce_complement:me_ore_dict_input_bus",
+                "mmce_complement:me_fluid_inventory_input_bus",
+                "mmce_complement:me_gas_inventory_input_bus"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "elements": "modularmachinery:blockcontroller"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 6,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 6,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch",
+                "modularmachinery:blockmefluidinputbus",
+                "modularmachinery:blockmegasinputbus",
+                "modularmachinery:blockmepatternprovider",
+                "mmce_complement:me_data_pattern_provider_ii",
+                "mmce_complement:me_pattern_provider_ii",
+                "modularmachinery:blockmeiteminputbus",
+                "mmce_complement:me_item_inventory_input_bus",
+                "modularmachinery:blockinputbus",
+                "mmce_complement:me_input_assembly",
+                "mmce_complement:me_inventory_input_assembly",
+                "mmce_complement:input_assembly_hatch",
+                "mmce_complement:data_input_assembly_hatch",
+                "mmce_complement:me_ore_dict_input_bus",
+                "mmce_complement:me_fluid_inventory_input_bus",
+                "mmce_complement:me_gas_inventory_input_bus"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 6,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockenergyinputhatch",
+                "mmce_complement:flux_input_hatch",
+                "mmceguiext:e_in"
+            ]
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 2,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 6,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 5,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch",
+                "modularmachinery:blockmefluidinputbus",
+                "modularmachinery:blockmegasinputbus",
+                "modularmachinery:blockmepatternprovider",
+                "mmce_complement:me_data_pattern_provider_ii",
+                "mmce_complement:me_pattern_provider_ii",
+                "modularmachinery:blockmeiteminputbus",
+                "mmce_complement:me_item_inventory_input_bus",
+                "modularmachinery:blockinputbus",
+                "mmce_complement:me_input_assembly",
+                "mmce_complement:me_inventory_input_assembly",
+                "mmce_complement:input_assembly_hatch",
+                "mmce_complement:data_input_assembly_hatch",
+                "mmce_complement:me_ore_dict_input_bus",
+                "mmce_complement:me_fluid_inventory_input_bus",
+                "mmce_complement:me_gas_inventory_input_bus"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 2,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockinputbus",
+                "modularmachinery:blockmeiteminputbus",
+                "modularmachinery:blockmepatternprovider",
+                "mmce_complement:me_data_pattern_provider_ii",
+                "mmce_complement:me_pattern_provider_ii",
+                "mmce_complement:me_item_inventory_input_bus",
+                "mmce_complement:me_input_assembly",
+                "mmce_complement:me_inventory_input_assembly",
+                "mmce_complement:input_assembly_hatch",
+                "mmce_complement:data_input_assembly_hatch",
+                "mmce_complement:me_ore_dict_input_bus"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 4,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 5,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 4,
+            "elements": "mekanism:basicblock@10"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 2,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 5,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 1,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 4,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": -1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": -1,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 1,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 4,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 0,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 2,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 8,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 5,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 6,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 6,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 7,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 3,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 8,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 5,
+            "elements": [
+                "modularmachinery:blockfluidoutputhatch",
+                "modularmachinery:blockmefluidoutputbus",
+                "modularmachinery:blockmegasoutputbus"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 6,
+            "elements": "mekanism:basicblock@8"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 6,
+            "elements": "minecraft:stained_glass@10"
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 3,
+            "elements": "mekanism:reinforcedplasticblock@10"
+        }
+    ],
+    "color": "9B59FF"
+}

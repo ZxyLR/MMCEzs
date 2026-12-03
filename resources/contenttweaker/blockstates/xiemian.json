@@ -1,0 +1,19 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "textures": {
+      "texture": "contenttweaker:blocks/xiemian",
+      "particle": "contenttweaker:blocks/xiemian"
+    },
+    "model": "contenttweaker:xiemian",
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}],
+    "facing=north": [{}],
+    "facing=east": [{ "y": 180 }],
+    "facing=south": [{ "y": 270 }],
+    "facing=west": [{ "y": 90 }]
+  }
+}

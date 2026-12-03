@@ -1,0 +1,4184 @@
+{
+  "registryname": "uuwz",
+  "localizedname": "§l§5终极物质再造机",
+  "has-factory": true,
+  "requires-blueprint": false,
+  "color": "B3DEE9",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:quartz_stairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmefluidoutputbus",
+        "modularmachinery:blockfluidoutputhatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "minecraft:lever@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "moretcon:liquidfusionlava@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "minecraft:lever@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "minecraft:lever@11"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_stairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "minecraft:lever@12"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "minecraft:quartz_stairs@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "minecraft:lever@10"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "minecraft:lever@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 4,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 8,
+      "z": 2,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "minecraft:lever@11"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 9,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "elements": [
+        "minecraft:lever@12"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "moretcon:liquidfusionlava@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 4,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:ironpane@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "moretcon:liquidfusionlava@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:ironpane@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:quartz_stairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "air",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:beacon@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 7,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 6,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 7,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 8,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_marble_chiseled_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "minecraft:quartz_stairs@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:quartz_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 9,
+      "elements": [
+        "ic2:fence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:laboratory@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "moretcon:liquidfusionlava@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "z": 9,
+      "elements": [
+        "minecraft:iron_bars@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "z": 10,
+      "elements": [
+        "minecraft:redstone_torch@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 8,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:quartz_stairs@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "minecraft:quartz_stairs@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 8,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "chisel:laboratory@13"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 5,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "moretcon:liquidfusionlava@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "astralsorcery:blockblackmarble@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "chisel:futura@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:quartz_stairs@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "avaritia:block_resource@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:quartz_stairs@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "enderio:block_alloy_endergy@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "contenttweaker:items/HyperNet_wang_luo_mi_yao_ka"
+  }
+}

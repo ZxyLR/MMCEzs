@@ -1,0 +1,2288 @@
+{
+  "registryname": "engineering_inscriber",
+  "localizedname": "§6工程压印器",
+  "failure-action": "still",
+  "max-parallelism": 64,
+  "requires-blueprint": false,
+  "modifiers": [
+    {
+      "elements": "modularmachinery:blockenergyinputhatch@3",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "将能量输入仓换为§e强化能源输入仓§r\n降低§a25%§r加工时间,能量消耗 §cx4§r",
+      "modifier": [
+        {
+          "io": "input",
+          "target": "modularmachinery:duration",
+          "operation": 1,
+          "multiplier": 0.75
+        },
+        {
+          "io": "input",
+          "target": "modularmachinery:energy",
+          "operation": 1,
+          "multiplier": 4
+        }
+      ]
+    },
+    {
+      "elements": "modularmachinery:blockenergyinputhatch@4",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "将能量输入仓换为§e大型能源输入仓§r\n降低§a50%§r加工时间,能量消耗 §cx8§r",
+      "modifier": [
+        {
+          "io": "input",
+          "target": "modularmachinery:duration",
+          "operation": 1,
+          "multiplier": 0.5
+        },
+        {
+          "io": "input",
+          "target": "modularmachinery:energy",
+          "operation": 1,
+          "multiplier": 8
+        }
+      ]
+    },
+    {
+      "elements": "modularmachinery:blockenergyinputhatch@5",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "将能量输入仓换为§e巨型能源输入仓§r\n降低§a75%§r加工时间,能量消耗 §cx20§r",
+      "modifier": [
+        {
+          "io": "input",
+          "target": "modularmachinery:duration",
+          "operation": 1,
+          "multiplier": 0.25
+        },
+        {
+          "io": "input",
+          "target": "modularmachinery:energy",
+          "operation": 1,
+          "multiplier": 20
+        }
+      ]
+    },
+    {
+      "elements": "modularmachinery:blockenergyinputhatch@6",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "将能量输入仓换为§e超级能源输入仓§r\n降低§a85%§r加工时间,能量消耗 §cx50§r",
+      "modifier": [
+        {
+          "io": "input",
+          "target": "modularmachinery:duration",
+          "operation": 1,
+          "multiplier": 0.15
+        },
+        {
+          "io": "input",
+          "target": "modularmachinery:energy",
+          "operation": 1,
+          "multiplier": 50
+        }
+      ]
+    },
+    {
+      "elements": "modularmachinery:blockenergyinputhatch@7",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "将能量输入仓换为§e终极能源输入仓§r\n降低§a90%§r加工时间,能量消耗 §cx120§r",
+      "modifier": [
+        {
+          "io": "input",
+          "target": "modularmachinery:duration",
+          "operation": 1,
+          "multiplier": 0.1
+        },
+        {
+          "io": "input",
+          "target": "modularmachinery:energy",
+          "operation": 1,
+          "multiplier": 120
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "x": -4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@11"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:technical@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:technical@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:technical@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:technical@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "modularmachinery:blockmeitemoutputbus",
+        "mmce_complement:output_assembly_hatch"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:piston@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:piston@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:piston@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:piston@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:technical@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@10"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@3"
+      ]
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "mmce_complement:overclock_hatch",
+        "minecraft:iron_block@0",
+        "item_in",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:carpet_gray@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:blockaluminum@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_ore_dict_input_bus",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:iron_trapdoor@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:iron_trapdoor@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:iron_trapdoor@11"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "mekanism:basicblock@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "chisel:glowstone1@10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "registryname": "mzlt",
+  "localizedname": "§e梦蒸馏塔",
+  "requires-blueprint": false,
+  "color": "FFCC00",
+  "parts": [
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidoutputhatch",
+        "modularmachinery:blockmefluidoutputbus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": -1,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock2@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "mekanism:basicblock@2"
+      ]
+    }
+  ]
+}

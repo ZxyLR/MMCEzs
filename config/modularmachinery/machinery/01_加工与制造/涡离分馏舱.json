@@ -1,0 +1,1311 @@
+{
+  "registryname": "lx_olflc",
+  "localizedname": "§l§5涡离分馏舱",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "color": "FFFFFF",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockparallelcontroller",
+        "mmce_complement:overclock_hatch",
+        "modularmachinery:blockupgradebus",
+        "modularmachinery:blocksmartinterface",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_connection_share_hatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:antiblock@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:iron_trapdoor@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:lava@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "minecraft:end_rod@1"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:antiblock@6"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:lever@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:lava@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "futuremc:acacia_trapdoor@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:lava@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:quartz_vibrant_glass@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "extendedcrafting:lamp@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "futuremc:acacia_trapdoor@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:quartz_vibrant_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": -1,
+      "elements": [
+        "futuremc:acacia_trapdoor@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "extendedcrafting:lamp@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:lava@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:quartz_vibrant_glass@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:lava@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockmeitemoutputbus",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:quartz_vibrant_glass@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astraladditions:block_black_marble_engraved_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:antiblock@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmefluidoutputbus",
+        "modularmachinery:blockfluidoutputhatch"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "futuremc:acacia_trapdoor@5"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:antiblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarbleslab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:quartz_vibrant_glass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:iron_trapdoor@1"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockmarblestairs@3"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "minecraft:lava@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "astralsorcery:blockmarblestairs@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:laboratory@4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6309 @@
+{
+  "registryname": "lx_gyzzj",
+  "localizedname": "§7大型工业加工机",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": false,
+  "color": "AAAAAA",
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -2,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -2,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@12"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@12"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "chisel:cobblestone1@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -2,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockfluidoutputhatch",
+        "modularmachinery:blockmefluidoutputbus"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "prefab:block_andesite_stairs@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 10,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 9,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "prefab:block_andesite_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "chisel:cobblestone1@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 10,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockmeitemoutputbus",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -2,
+      "z": 10,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@3"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 5,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 8,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 8,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 6,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 6,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "appliedenergistics2:sky_stone_brick_stairs@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 12,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -2,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 2,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:sea_lantern@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "prefab:block_andesite_stairs@7"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 9,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 9,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 9,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 9,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 9,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 9,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -2,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 5,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@12"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:cobblestone1@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -2,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 12,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 11,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 1,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 4,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 4,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 8,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@12"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -2,
+      "z": 12,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "mmce_complement:me_item_inventory_input_bus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -2,
+      "z": 12,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "minecraft:log@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 2,
+      "z": 7,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "z": 8,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 10,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 10,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@6"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 12,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "minecraft:stonebrick@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -1,
+      "elements": [
+        "minecraft:lever@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -6,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "z": 10,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "extendedcrafting:pedestal@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "astraladditions:block_black_marble_runed_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 11,
+      "elements": [
+        "appliedenergistics2:smooth_sky_stone_stairs@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "elements": [
+        "chisel:stonebrick2@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 10,
+      "elements": [
+        "minecraft:log@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 11,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 7,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 10,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 2,
+      "elements": [
+        "immersiveengineering:metal_decoration0@7"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": [
+        "chisel:stonebrick2@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "prefab:block_andesite_stairs@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:antiblock@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 8,
+      "elements": [
+        "immersiveengineering:metal_decoration1_slab@6"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_glass@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:cobblestone1@6"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": 12,
+      "elements": [
+        "immersiveengineering:metal_decoration0@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "prefab:block_andesite_stairs@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 3,
+      "z": 6,
+      "elements": [
+        "tconstruct:clear_stained_glass@15"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 10,
+      "elements": [
+        "futuremc:stone_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -2,
+      "z": 11,
+      "elements": [
+        "mekanism:reinforcedplasticblock@15"
+      ]
+    }
+  ]
+}

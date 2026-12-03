@@ -1,0 +1,22 @@
+# 龙研聚合仪 —— 控制器显示名（registryname=lx_lyjhy）
+# 模组对每台机器注册的 {registryname}_controller 没有自带 lang，会退化成乱名
+# （包里 lx_hgljl_controller 就显示成「流体中子」）。这里补上。
+tile.modularmachinery.lx_lyjhy_controller.name=§5龙研聚合仪控制器
+tile.modularmachinery.lx_lyjhy_factory_controller.name=§5龙研聚合仪工厂控制器
+item.modularmachinery.lx_lyjhy_controller.name=§5龙研聚合仪控制器
+item.modularmachinery.lx_lyjhy_factory_controller.name=§5龙研聚合仪工厂控制器
+
+# 粉碎机 —— 控制器显示名（registryname=lx_fsj）
+tile.modularmachinery.lx_fsj_controller.name=§5粉碎机控制器
+tile.modularmachinery.lx_fsj_factory_controller.name=§5粉碎机工厂控制器
+item.modularmachinery.lx_fsj_controller.name=§5粉碎机控制器
+item.modularmachinery.lx_fsj_factory_controller.name=§5粉碎机工厂控制器
+
+# 高新科研场 / 元件制造仓 —— 控制器显示名
+# （不补的话这两个物品在 items.csv 里都显示成「流体中子」，是 tile.null.name 泄漏）
+tile.modularmachinery.lx_yjc_factory_controller.name=§5高新科研场集成控制器
+item.modularmachinery.lx_yjc_factory_controller.name=§5高新科研场集成控制器
+tile.modularmachinery.lx_yjzzc_controller.name=§5元件制造仓控制器
+tile.modularmachinery.lx_yjzzc_factory_controller.name=§5元件制造仓集成控制器
+item.modularmachinery.lx_yjzzc_controller.name=§5元件制造仓控制器
+item.modularmachinery.lx_yjzzc_factory_controller.name=§5元件制造仓集成控制器

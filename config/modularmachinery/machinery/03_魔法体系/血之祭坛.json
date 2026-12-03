@@ -1,0 +1,9435 @@
+{
+  "registryname": "lx_Blood_Altar",
+  "localizedname": "§4血之祭坛",
+  "failure-action": "still",
+  "color": "FF6666",
+  "requires-blueprint": false,
+  "has-factory": true,
+  "factory-only": true,
+  "parts": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcontroller@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "bloodmagic:altar@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -4,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -2,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "bloodmagic:decorative_brick@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": -5,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": -3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 4,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": -3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": 3,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@6"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -2,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 5,
+      "elements": [
+        "bloodmagic:decorative_brick@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -4,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": 6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": -5,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": -3,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "minecraft:beacon@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -4,
+      "z": -8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "minecraft:beacon@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": -3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": -3,
+      "elements": [
+        "astralsorcery:blockblackmarble@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "minecraft:stone_slab@6"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "bloodmagic:decorative_brick@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "botania:livingwood0wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -5,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": -3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -3,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -5,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -3,
+      "z": -3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -3,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "botania:livingwood0wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": -3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": 8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "minecraft:nether_brick_stairs@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 13,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": -6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": 8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "minecraft:nether_brick_stairs@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -4,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -5,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -5,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -5,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "minecraft:nether_brick_stairs@3"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -1,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -3,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -2,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -2,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -3,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -4,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -4,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -5,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": -7,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "mmce_complement:output_assembly_hatch",
+        "modularmachinery:blockmeitemoutputbus",
+        "modularmachinery:blockoutputbus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "minecraft:nether_brick_stairs@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -4,
+      "z": 8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -5,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "astralsorcery:blockblackmarble@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": -6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": -3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": -6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "minecraft:beacon@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": -6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": -7,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -2,
+      "z": -2,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 13,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": -6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": -3,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -5,
+      "z": -6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": 6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -5,
+      "z": -1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -2,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -3,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": 6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -5,
+      "z": -8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -3,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": 6,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -3,
+      "z": -1,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockenergyinputhatch",
+        "mmce_complement:flux_input_hatch",
+        "mmceguiext:e_in"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -1,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -5,
+      "z": -1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -5,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -5,
+      "elements": [
+        "bloodmagic:decorative_brick@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 6,
+      "elements": [
+        "minecraft:stone_slab@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": [
+        "botania:livingwood0wall@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -3,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -5,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -4,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": -3,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": 3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": -3,
+      "elements": [
+        "minecraft:nether_brick_stairs@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 5,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -5,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": -3,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "minecraft:glowstone@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -5,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -5,
+      "elements": [
+        "bloodmagic:decorative_brick@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -5,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -3,
+      "z": 3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -3,
+      "elements": [
+        "botania:livingwood0wall@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -3,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": -6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -3,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockblackmarble@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": -3,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -3,
+      "z": 3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -2,
+      "z": -5,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": -3,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "minecraft:glowstone@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": -7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockblackmarble@2"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -5,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": -3,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 1,
+      "z": -11,
+      "elements": [
+        "bloodmagic:decorative_brick@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -5,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": 8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": -3,
+      "elements": [
+        "minecraft:glowstone@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": -3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -5,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -3,
+      "z": -3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "botania:livingwood0wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 14,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "botania:livingwood0wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -3,
+      "z": -3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -5,
+      "z": 1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": -3,
+      "elements": [
+        "minecraft:glowstone@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "astralsorcery:blockblackmarble@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -2,
+      "z": -3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": -6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 7,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -6,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": -8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 1,
+      "z": 11,
+      "elements": [
+        "bloodmagic:decorative_brick@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": -3,
+      "elements": [
+        "moretcon:blockbloodstone@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 1,
+      "z": -11,
+      "elements": [
+        "bloodmagic:decorative_brick@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 4,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": -11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": 6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 4,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -4,
+      "z": 3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -5,
+      "z": 1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": 3,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -7,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 11,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -5,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared_stairs_brick@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 9,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "minecraft:beacon@0"
+      ]
+    },
+    {
+      "x": 11,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -10,
+      "y": -6,
+      "z": -4,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -6,
+      "z": -9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus",
+        "mmce_complement:me_fluid_inventory_input_bus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": -6,
+      "elements": [
+        "minecraft:nether_brick_stairs@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": 2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -6,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": -6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 7,
+      "z": -2,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -4,
+      "z": -8,
+      "elements": [
+        "enderio:block_enlightened_fused_quartz@14"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -3,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 3,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -5,
+      "z": 6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -1,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -2,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -8,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": -7,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -4,
+      "z": -6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -2,
+      "z": -1,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 3,
+      "elements": [
+        "tconstruct:seared_stairs_brick@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": -2,
+      "elements": [
+        "futuremc:soul_fire_lantern@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 5,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 12,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": -6,
+      "elements": [
+        "minecraft:stone_slab@6"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": 6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -2,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -4,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -3,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -3,
+      "z": 1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": 2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -6,
+      "z": -6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -3,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 3,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 10,
+      "y": -7,
+      "z": 10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 4,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared_stairs_brick@3"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "minecraft:nether_brick_stairs@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -11,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -6,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": 6,
+      "elements": [
+        "futuremc:red_nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -6,
+      "z": 9,
+      "elements": [
+        "futuremc:netherite_block@0"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": -1,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -9,
+      "y": -7,
+      "z": -4,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -6,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 7,
+      "y": -7,
+      "z": 9,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -6,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -7,
+      "z": 8,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 8,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -5,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -6,
+      "z": -1,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": 7,
+      "elements": [
+        "bloodmagic:life_essence@1"
+      ]
+    },
+    {
+      "x": -7,
+      "y": -5,
+      "z": -2,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:carpet_purple@1"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -4,
+      "z": -8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -7,
+      "z": 6,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
+        "modularmachinery:blockmeiteminputbus",
+        "modularmachinery:blockinputbus",
+        "mmce_complement:me_input_assembly",
+        "mmce_complement:me_inventory_input_assembly",
+        "mmce_complement:input_assembly_hatch",
+        "mmce_complement:data_input_assembly_hatch",
+        "mmce_complement:me_data_pattern_provider_ii",
+        "mmce_complement:me_item_inventory_input_bus",
+        "mmce_complement:me_ore_dict_input_bus"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -7,
+      "z": -7,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": -2,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 1,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -5,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": 6,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blocklifeessenceprovideroutput@0"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 10,
+      "z": -1,
+      "elements": [
+        "tconstruct:clear_stained_glass@14"
+      ]
+    },
+    {
+      "x": -3,
+      "y": -7,
+      "z": -10,
+      "elements": [
+        "bloodmagic:life_essence@0"
+      ]
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 11,
+      "elements": [
+        "chisel:voidstone@5"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -6,
+      "z": -11,
+      "elements": [
+        "tconstruct:seared_stairs_brick@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockcasing@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": -7,
+      "elements": [
+        "tconstruct:seared@8"
+      ]
+    },
+    {
+      "x": 8,
+      "y": -7,
+      "z": 0,
+      "elements": [
+        "tconstruct:seared@2"
+      ]
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": 0,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": -8,
+      "elements": [
+        "bloodmagic:blood_rune"
+      ]
+    },
+    {
+      "x": 6,
+      "y": -5,
+      "z": 8,
+      "elements": [
+        "futuremc:nether_brick_wall@0"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": -6,
+      "elements": [
+        "minecraft:nether_brick_stairs@1"
+      ]
+    }
+  ]
+}
