@@ -134,7 +134,26 @@ recipes.addShaped("verx_r_49_36", <contenttweaker:casing5:0> * 3, [[<contenttwea
 // §d铂铱合金机壳
 recipes.remove(<contenttweaker:casing4:0>);
 recipes.addShaped("verx_r_49_37", <contenttweaker:casing4:0> * 3, [[<contenttweaker:wxdlb3>, <contenttweaker:casing5:0>, <contenttweaker:wxdlb3>], [<contenttweaker:casing5:0>, <contenttweaker:meng_zujian>, <contenttweaker:casing5:0>],[<contenttweaker:wxdlb3>, <contenttweaker:casing5:0>, <contenttweaker:wxdlb3>]]);
+// 活体纳米机壳
+recipes.addShaped("verx_casing_6", <contenttweaker:casing6:0> * 3, [
+    [<contenttweaker:wxdlb6>, <contenttweaker:casing4:0>, <contenttweaker:wxdlb6>],
+    [<contenttweaker:casing4:0>, <mets:living_circuit>, <contenttweaker:casing4:0>],
+    [<contenttweaker:wxdlb6>, <contenttweaker:casing4:0>, <contenttweaker:wxdlb6>]
+]);
 
+// 奇异物质机壳
+recipes.addShaped("verx_casing_7", <contenttweaker:casing7:0> * 3, [
+    [<contenttweaker:wxdlb5>, <contenttweaker:casing6:0>, <contenttweaker:wxdlb5>],
+    [<contenttweaker:casing6:0>, <contenttweaker:nls1>, <contenttweaker:casing6:0>],
+    [<contenttweaker:wxdlb5>, <contenttweaker:casing6:0>, <contenttweaker:wxdlb5>]
+]);
+
+// 深空合金机壳
+recipes.addShaped("verx_casing_8", <contenttweaker:casing8:0> * 3, [
+    [<contenttweaker:wxdlb2>, <contenttweaker:casing7:0>, <contenttweaker:wxdlb2>],
+    [<contenttweaker:casing7:0>, <contenttweaker:nls3>, <contenttweaker:casing7:0>],
+    [<contenttweaker:wxdlb2>, <contenttweaker:casing7:0>, <contenttweaker:wxdlb2>]
+]);
 // P2P通道 - ME接口
 recipes.remove(<nae2:part:1>);
 recipes.addShaped("verx_r_49_38", <nae2:part:1> * 1, [[null, null, null], [null, <appliedenergistics2:part:460>, null],[null, <appliedenergistics2:interface>, null]]);

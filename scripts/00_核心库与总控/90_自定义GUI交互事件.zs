@@ -33,3 +33,12 @@ MMEvents.onControllerGUIRender("lx_zzzs", function(event as ControllerGUIRenderE
     ];
     event.extraInfo = verxLib.appendTorchHud(verxParallel.appendHud(info, ctrl, "lx_zzzs"), ctrl);
 });
+
+MMEvents.onControllerGUIRender("lx_yjc", function(event as ControllerGUIRenderEvent) {
+    val ctrl = event.controller;
+    var info as string[] = [
+        "§b§l高新科研场",
+        "§7工作状态: " + liveStatus(event)
+    ];
+    event.extraInfo = verxLib.appendTorchHud(verxParallel.appendHud(info, ctrl, "lx_yjc"), ctrl);
+});

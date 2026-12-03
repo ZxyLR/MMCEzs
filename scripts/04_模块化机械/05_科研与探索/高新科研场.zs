@@ -63,20 +63,6 @@ RecipeBuilder.newBuilder("lx_yjc" + counter, MACHINE, 20)
 })
 .build();
 counter += 1;
-//
-//【已迁移】光能研究站控制器配方已迁至「元件制造仓」（元件制作仓.zs 末尾，
-// 配方名 lx_yjzzc*）。原因：该机器 factory-only，其集成控制器应由元件制造仓产出，
-// 且元件制造仓无流体仓/HyperNet 算力代理，故新配方仅保留物品 + 电力输入。
-//RecipeBuilder.newBuilder("lx_yjc" + counter, MACHINE, 20)
-//.requireComputationPoint(24.0F)
-//.addEnergyPerTickInput(2560000)
-//.addFluidPerTickInput(<liquid:dlbsky_liquid> * 50)  
-//.addInputs([<contenttweaker:dlb4>,<ic2:crafting:2>,<ic2:plate:13>])
-//.addOutput(<modularmachinery:lx_gnyjz_controller>)    
-//    .setThreadName("§6科研")
-//.build();
-//⚠ 此自增必须保留：注释掉会让下游 lx_yjc2、lx_yjc3… 全部前移一位，导致旧存档配方失效。
-counter += 1;
 
 RecipeBuilder.newBuilder("lx_yjc" + counter, MACHINE, 20)
 .requireComputationPoint(24.0F)
@@ -400,13 +386,11 @@ RecipeBuilder.newBuilder("lx_yjc" + counter, MACHINE, 200)
     <contenttweaker:item47> * 4,
     <contenttweaker:lh7> * 4,
     <contenttweaker:nls9> * 4,
-    <avaritia:block_resource:1> * 8,
     <tconevo:metal:10> * 36,
     <contenttweaker:mk7> * 4,
     <contenttweaker:zujian6> * 4
 ])
 .addOutput(<modularmachinery:lx_cqyjs_factory_controller>)
-.addRecipeTooltip("§b终局科研巨构：§f解锁苍穹深度套娃体系与「奥秘法球·虹晶天穹」前置链")
 .setMaxThreads(1)
 .addPreCheckHandler(function(event as RecipeCheckEvent) {
     verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");
@@ -432,7 +416,7 @@ RecipeBuilder.newBuilder("lx_yjc" + counter, MACHINE, 100)
     <contenttweaker:energy_core> * 8
 ])
 .addOutput(<modularmachinery:pcbpro_factory_controller>)
-.addRecipeTooltip("§9精密光刻工厂：§f高吞吐全系电路板与精细电路元件雕刻巨构")
+.addRecipeTooltip("§9精密光刻工厂")
 .setMaxThreads(1)
 .addPreCheckHandler(function(event as RecipeCheckEvent) {
     verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");
@@ -457,7 +441,7 @@ RecipeBuilder.newBuilder("lx_yjc" + counter, MACHINE, 120)
     <contenttweaker:dlb4> * 16
 ])
 .addOutput(<modularmachinery:research_station_t2_factory_controller>)
-.addRecipeTooltip("§bHyperNet T2 升级：§f研究站科技等级上限提升至 §a9.9§f，开启苍穹与星云终局科研树")
+.addRecipeTooltip("§bHyperNet T2 升级：§f研究站科技等级上限提升至 §a9.9§f，")
 .setMaxThreads(1)
 .addPreCheckHandler(function(event as RecipeCheckEvent) {
     verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");
@@ -485,7 +469,6 @@ RecipeBuilder.newBuilder("lx_yjc_cyan_triad_chamber", MACHINE, 120)
     <thermalfoundation:material:1024> * 64
 ])
 .addOutput(<modularmachinery:cyan_triad_chamber_factory_controller>)
-.addRecipeTooltip("§b三舱液相巨构：§f高吞吐冰火温差联产与极寒末影精炼中心（支持 1.5× 滑块超频）")
 .setMaxThreads(1)
 .addPreCheckHandler(function(event as RecipeCheckEvent) {
     verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");
@@ -605,7 +588,7 @@ RecipeBuilder.newBuilder("lx_yjc_jbfyd", MACHINE, 300)
     <mekanismecoenergistics:morecontrolcircuit:7> * 8
 ])
 .addOutput(<modularmachinery:lx_jbfyd_factory_controller>)
-.addRecipeTooltip("§b磁约束聚变反应堆：§f六大核心线程，最高 243M RF/t")
+.addRecipeTooltip("§b磁约束聚变反应堆,最高 243M RF/t")
 .setMaxThreads(1)
 .addPreCheckHandler(function(event as RecipeCheckEvent) {
     verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");

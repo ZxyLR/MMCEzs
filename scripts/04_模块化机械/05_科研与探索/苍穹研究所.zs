@@ -10,17 +10,7 @@ val MACHINE = "lx_cqyjs";
 // ===================== 线程 =====================
 MachineModifier.addCoreThread(MACHINE, FactoryRecipeThread.createCoreThread("§b苍穹科研"));
 //接入 HyperNet 网络：注册节点类型 + 支持白名单 + 自动挂「HyperNet 代理网络」GUI 面板
-//★ 不 proxy 的话，下面所有 .requireResearch / .requireComputationPoint 都会在
-//  NetNodeCache.getCache 里抛 IllegalStateException → 配方**永不出现**（且日志无提示）
 HyperNetHelper.proxyMachineForHyperNet(MACHINE);
-
-
-// ===================== 苍穹科研 · 终局套娃体系 =====================
-// 约束：本机无流体输出仓，全部配方只用 .addItemOutput(...)，不产出任何流体。
-// 研究门槛：T0~T2 → Research_VOID_CORE（128 T FloPS）
-//           T3    → Research_CHRONO_SYNC（256 T FloPS）
-//           T4    → Research_ARCANE_ORB（512 T FloPS）
-
 
 // ── T1 · 湮灭星核 ──
 RecipeBuilder.newBuilder("cqyjs_bs7", MACHINE, 300)
@@ -131,7 +121,6 @@ RecipeBuilder.newBuilder("cqyjs_jn3", MACHINE, 600)
     .addItemInput(<contenttweaker:jn1> * 2)
     .addItemInput(<contenttweaker:jn2> * 2)
     .addItemInput(<contenttweaker:jn4> * 2)
-    .addItemInput(<super_solar_panels:machines:9> * 1)
     .addItemInput(<contenttweaker:mk7> * 4)
     .addItemInput(<contenttweaker:zujian6> * 4)
     .addFluidInput(<liquid:cryotheum> * 32000)
@@ -269,4 +258,21 @@ RecipeBuilder.newBuilder("cqyjs_singularity_collider_controller", MACHINE, 800)
     .setThreadName("§b苍穹科研")
     .setMaxThreads(1)
     .addRecipeTooltip("§b§l终局奇点巨构：§f汇聚时空核心、超级同步器与反物质，铸造「奇点对撞器」集成控制器")
+    .build();
+// ── 苍穹高阶制造 · 完美无瑕天体水晶（五星座无瑕水晶融合） ──
+RecipeBuilder.newBuilder("cqyjs_wxsj6", MACHINE, 400)
+    .requireResearch("Research_CHRONO_SYNC")
+    .requireComputationPoint(256.0F)
+    .addEnergyPerTickInput(50000000L)
+    .addItemInput(<contenttweaker:wxsj1> * 1)    // 无暇天体水晶-生息
+    .addItemInput(<contenttweaker:wxsj2> * 1)    // 无暇天体水晶-盾甲
+    .addItemInput(<contenttweaker:wxsj3> * 1)    // 无暇天体水晶-解离
+    .addItemInput(<contenttweaker:wxsj4> * 1)    // 无暇天体水晶-攻烈
+    .addItemInput(<contenttweaker:wxsj5> * 1)    // 无暇天体水晶-御虚
+    .addFluidInput(<liquid:molten_supercritical_infinity_liquid> * 1000)
+    .addItemOutput(<contenttweaker:wxsj6> * 1)
+    .setThreadName("§b苍穹科研")
+    .setMaxThreads(1)
+    .addRecipeTooltip("§d§l五星座归一：§7汇聚生息/盾甲/解离/攻烈/御虚五种无瑕天体水晶")
+    .addRecipeTooltip("§7消耗 §b超临界无尽熔体 1,000 mB §8| §7能耗 §e50M FE/t §8| §7耗时 §f20 秒")
     .build();

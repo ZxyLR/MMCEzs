@@ -1,0 +1,57 @@
+{
+  "registryname": "lx_jnljl",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "buttons": [
+        {
+          "id": "verx_parallel_refund_toggle",
+          "x": 350,
+          "y": 200,
+          "width": 64,
+          "height": 12,
+          "action": "cycle",
+          "key": "parallel_refund",
+          "cycleWrap": true,
+          "label": "退回：关",
+          "drawLabel": true,
+          "cycleStates": [
+            {
+              "value": 0,
+              "label": "退回：关",
+              "textColor": "DFF2FF"
+            },
+            {
+              "value": 1,
+              "label": "退回：开",
+              "textColor": "FDE68A"
+            }
+          ]
+        },
+        {
+          "id": "verx_parallel_refund_policy_0",
+          "x": 350,
+          "y": 200,
+          "label": "退回",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "parallel_refund",
+          "value": 0
+        },
+        {
+          "id": "verx_parallel_refund_policy_1",
+          "x": 350,
+          "y": 200,
+          "label": "退回",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "parallel_refund",
+          "value": 1
+        }
+      ]
+    }
+  }
+}

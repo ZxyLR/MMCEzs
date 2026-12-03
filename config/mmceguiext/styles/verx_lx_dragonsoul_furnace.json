@@ -1,0 +1,186 @@
+{
+  "registryname": "lx_dragonsoul_furnace",
+  "mmce_gui_ext": {
+    "factoryController": {
+      "backgroundTexture": "modularmachinery:textures/gui/verx_lx_dragonsoul_furnace_factory.png",
+      "guiWidth": 420,
+      "guiHeight": 213,
+      "backgroundTextureWidth": 420,
+      "backgroundTextureHeight": 213,
+      "useNineSlice": false,
+      "customPanels": [
+        "main,114,10,296,112"
+      ],
+      "specialThreadBackgroundColor": "FFFCF0F8",
+      "threadScrollbar": {
+        "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
+        "thumbTextureWidth": 12,
+        "thumbTextureHeight": 48,
+        "thumbMinHeight": 24,
+        "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
+        "textureWidth": 12,
+        "textureHeight": 192,
+        "trackColor": "AA180E24",
+        "thumbColor": "FFE11D48"
+      },
+      "texts": [
+        {
+          "value": "§c§l◈ 龙魂工程 · §6§l龙魂熔炉",
+          "x": 283,
+          "y": 130,
+          "scale": 0.72
+        },
+        {
+          "value": "§d能流 §8/ §6锻造进度",
+          "x": 343,
+          "y": 191,
+          "scale": 0.62
+        }
+      ],
+      "dynamicVisuals": [
+        {
+          "id": "dsf_core_anim",
+          "x": 283,
+          "y": 143,
+          "width": 54,
+          "height": 54,
+          "renderer": {
+            "type": "animatedTexture",
+            "texture": "modularmachinery:textures/gui/anim_lx_dragonsoul_furnace.png",
+            "textureWidth": 256,
+            "textureHeight": 256,
+            "frameWidth": 64,
+            "frameHeight": 64,
+            "frameCount": 16,
+            "columns": 4,
+            "ticksPerFrame": 2,
+            "loop": true
+          }
+        },
+        {
+          "id": "dsf_energy_ring",
+          "x": 343,
+          "y": 145,
+          "width": 28,
+          "height": 28,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 6,
+            "backgroundColor": "991A0E26",
+            "color": "FFE11D48"
+          }
+        },
+        {
+          "id": "dsf_energy_wave",
+          "x": 375,
+          "y": 145,
+          "width": 33,
+          "height": 28,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "history": {
+            "enabled": true,
+            "sampleCount": 32,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB140A1E",
+            "lineColor": "FFA855F7",
+            "gridColor": "33E11D48",
+            "borderColor": "FFE11D48",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "dsf_progress_bar",
+          "x": 343,
+          "y": 178,
+          "width": 65,
+          "height": 9,
+          "source": {
+            "type": "machine",
+            "metric": "recipeProgress",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC140A1E",
+            "fillColor": "FFFACC15",
+            "borderColor": "FFE11D48"
+          }
+        }
+      ],
+      "playerInventory": {
+        "x": 114,
+        "y": 132,
+        "hotbarX": 114,
+        "hotbarY": 190
+      },
+      "buttons": [
+        {
+          "id": "verx_parallel_refund_toggle",
+          "x": 350,
+          "y": 200,
+          "width": 64,
+          "height": 12,
+          "action": "cycle",
+          "key": "parallel_refund",
+          "cycleWrap": true,
+          "label": "退回：关",
+          "drawLabel": true,
+          "cycleStates": [
+            {
+              "value": 0,
+              "label": "退回：关",
+              "textColor": "DFF2FF"
+            },
+            {
+              "value": 1,
+              "label": "退回：开",
+              "textColor": "FDE68A"
+            }
+          ]
+        },
+        {
+          "id": "verx_parallel_refund_policy_0",
+          "x": 350,
+          "y": 200,
+          "label": "退回",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "parallel_refund",
+          "value": 0
+        },
+        {
+          "id": "verx_parallel_refund_policy_1",
+          "x": 350,
+          "y": 200,
+          "label": "退回",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "parallel_refund",
+          "value": 1
+        }
+      ]
+    }
+  }
+}

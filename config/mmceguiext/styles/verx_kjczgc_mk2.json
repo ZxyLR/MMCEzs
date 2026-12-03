@@ -25,29 +25,23 @@
       },
       "texts": [
         {
-          "value": "§b§l◈ 量子重组控台 MKII",
-          "x": 284,
-          "y": 130,
-          "scale": 0.75
-        },
-        {
-          "value": "§e超频模式",
-          "x": 342,
-          "y": 140,
+          "value": "§b§l◈ 量子重组 §e§lMKII",
+          "x": 283,
+          "y": 129,
           "scale": 0.72
         },
         {
-          "value": "§7点击切换 §8(§c×3耗电§8)",
-          "x": 342,
-          "y": 188,
-          "scale": 0.65
+          "value": "§7超频 §8(§c×3耗电§8)",
+          "x": 284,
+          "y": 198,
+          "scale": 0.56
         }
       ],
       "buttons": [
         {
           "id": "kjczgc_mk2_oc_toggle",
-          "x": 342,
-          "y": 152,
+          "x": 343,
+          "y": 140,
           "width": 64,
           "height": 18,
           "action": "cycle",
@@ -122,15 +116,37 @@
               "drawLabel": true
             }
           ]
+        },
+        {
+          "id": "kjczgc_mk2_oc_policy_0",
+          "x": 343,
+          "y": 140,
+          "label": "超频",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "overclock",
+          "value": 0
+        },
+        {
+          "id": "kjczgc_mk2_oc_policy_1",
+          "x": 343,
+          "y": 140,
+          "label": "超频",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "overclock",
+          "value": 1
         }
       ],
       "dynamicVisuals": [
         {
           "id": "kjczgc_mk2_vortex",
-          "x": 284,
-          "y": 144,
-          "width": 52,
-          "height": 52,
+          "x": 283,
+          "y": 141,
+          "width": 54,
+          "height": 54,
           "renderer": {
             "type": "animatedTexture",
             "texture": "modularmachinery:textures/gui/anim_kjczgc.png",
@@ -140,16 +156,16 @@
             "frameHeight": 64,
             "frameCount": 16,
             "columns": 4,
-            "ticksPerFrame": 2,
+            "ticksPerFrame": 1,
             "loop": true
           }
         },
         {
           "id": "kjczgc_mk2_oc_surge_bar",
-          "x": 342,
-          "y": 175,
+          "x": 343,
+          "y": 160,
           "width": 64,
-          "height": 8,
+          "height": 6,
           "source": {
             "type": "customData",
             "key": "overclock",
@@ -166,8 +182,83 @@
             "backgroundColor": "CC151B25",
             "borderColor": "FF5E7187"
           }
+        },
+        {
+          "id": "kjczgc_mk2_energy_ring",
+          "x": 343,
+          "y": 169,
+          "width": 18,
+          "height": 18,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 4,
+            "backgroundColor": "99131126",
+            "color": "FF38BDF8"
+          }
+        },
+        {
+          "id": "kjczgc_mk2_energy_wave",
+          "x": 364,
+          "y": 169,
+          "width": 43,
+          "height": 18,
+          "source": {
+            "type": "machine",
+            "metric": "energyRatio",
+            "min": 0,
+            "max": 1
+          },
+          "history": {
+            "enabled": true,
+            "sampleCount": 32,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB0E1022",
+            "lineColor": "FFFACC15",
+            "gridColor": "33A855F7",
+            "borderColor": "FFA855F7",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "kjczgc_mk2_progress_bar",
+          "x": 343,
+          "y": 190,
+          "width": 64,
+          "height": 6,
+          "source": {
+            "type": "machine",
+            "metric": "recipeProgress",
+            "min": 0,
+            "max": 1,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC120E22",
+            "fillColor": "FF38BDF8",
+            "borderColor": "FFA855F7"
+          }
         }
-      ]
+      ],
+      "playerInventory": {
+        "x": 114,
+        "y": 132,
+        "hotbarX": 114,
+        "hotbarY": 190
+      }
     }
   }
 }

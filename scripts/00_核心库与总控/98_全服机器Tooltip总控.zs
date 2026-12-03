@@ -620,7 +620,7 @@ regCtrlTip(<modularmachinery:lx_lyjhy_factory_controller>, "§8┃ §b集成控�
     "§7火把升级：普通 +5%、压缩 +30%、超级压缩 +80%；累计加速最高 +100%。"
 ]);
 
-regCtrlTip(<modularmachinery:lx_dragonsoul_furnace_factory_controller>, "§8┃ §b仅集成控制器 §8| §7并行 §e1§8→§b2048 §8| §7线程 §f10", "§8┃ §7加速火把 §7不支持 §8| §7并行升级 §a支持", [
+regCtrlTip(<modularmachinery:lx_dragonsoul_furnace_factory_controller>, "§8┃ §b仅集成控制器 §8| §7并行 §e1§8→§b2048 §8| §7线程 §f10", "§8┃ §7加速火把 §a支持 §8| §7并行升级 §a支持", [
     "§7龙魂熔炉可在指定接口换装并行仓；保留足够的能源与输入输出仓。",
     "§7结构有 14 个可放并行控制器的位置；单个终极并行控制器额定 512。",
     "§7能源接口可选通量输入仓，接入无线供能网络。"

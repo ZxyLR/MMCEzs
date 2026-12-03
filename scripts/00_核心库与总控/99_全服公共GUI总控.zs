@@ -83,7 +83,7 @@ registerPublicGui("extendable_fabricator_subsystem_l6", "ECO - §bF6 §e可扩�
 registerPublicGui("extendable_fabricator_subsystem_l9", "ECO - §bF9 §e可扩展合成子系统", false, false);
 
 // ---- 模块化建筑 ----
-registerPublicGui("lx_dragonsoul_furnace", "[§c龙魂工程§8]§7龙魂熔炉", false, true);
+// registerPublicGui("lx_dragonsoul_furnace", "[§c龙魂工程§8]§7龙魂熔炉", false, true);  // 已迁至 龙魂熔炉.zs 专属龙炎 HUD
 registerPublicGui("lx_dragonvein_hub", "[§d龙脉工程§8]§7四相龙脉枢纽", false, true);
 // registerPublicGui("lx_zzzs", "机械星辉圣殿", false, true);  // 已迁至 verx_mmceme_gui_events.zs 多视图交互 HUD
 // registerPublicGui("lx_jbfyd", "磁约束聚变反应堆", false, true);  // 已迁至 磁约束聚变反应堆.zs 定制遥测 HUD

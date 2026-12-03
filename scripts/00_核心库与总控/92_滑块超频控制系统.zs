@@ -6,7 +6,7 @@ import mods.modularmachinery.MachineTickEvent;
 import mods.modularmachinery.RecipeModifierBuilder;
 import mods.modularmachinery.IMachineController;
 
-val machines = ["kjczgc_mk2", "gyl", "gyl_mk2", "lx_hxclq", "lx_hxclq_mk2", "lx_gdkc", "pcbpro"] as string[];
+val machines = ["kjczgc_mk2", "gyl", "gyl_mk2", "lx_hxclq", "lx_hxclq_mk2", "lx_gdkc", "pcbpro", "cyan_triad_chamber"] as string[];
 
 for machine in machines {
     MMEvents.onMachinePostTick(machine, function(event as MachineTickEvent) {

@@ -122,6 +122,28 @@
               "drawLabel": true
             }
           ]
+        },
+        {
+          "id": "pcbpro_oc_policy_0",
+          "x": 342,
+          "y": 152,
+          "label": "超频",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "overclock",
+          "value": 0
+        },
+        {
+          "id": "pcbpro_oc_policy_1",
+          "x": 342,
+          "y": 152,
+          "label": "超频",
+          "visible": false,
+          "hotkeys": [],
+          "action": "smart_set",
+          "key": "overclock",
+          "value": 1
         }
       ],
       "dynamicVisuals": [
