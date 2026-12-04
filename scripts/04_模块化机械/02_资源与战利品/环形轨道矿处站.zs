@@ -184,12 +184,7 @@ RecipeBuilder.newBuilder("GDHXZparallel_upgrade", MACHINE_ID, 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map = data.asMap();
-        var current = (isNull(map["GDHXZparallelUpgrades"]) ? 0 : map["GDHXZparallelUpgrades"]) as int;
-        map["GDHXZparallelUpgrades"] = current + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "GDHXZparallelUpgrades", 2, true);
     })
     .addRecipeTooltip("[并行安装] 消耗 1 个终极并行控制器，为机器增加 512 并行")
     .addRecipeTooltip("[并行安装] 最多 2 次，并行封顶 1024")

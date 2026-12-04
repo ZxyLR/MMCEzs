@@ -126,11 +126,7 @@ RecipeBuilder.newBuilder("kjczgc_parallel_upgrade", "kjczgc", 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map  = data.asMap();
-        map["kjBonusParallel"] = 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "kjBonusParallel", 1, true);
     })
     .setMaxThreads(1)
     .setThreadName("并行安装线程")
@@ -148,10 +144,7 @@ function checkKjOcUpgrade(event as RecipeCheckEvent, requiredLevel as int) as vo
 }
 
 function installKjOc(ctrl as IMachineController, level as int) as void {
-    val data = ctrl.customData;
-    val map = data.asMap();
-    map["kjOcLevel"] = level;
-    ctrl.customData = data;
+    verxParallel.safeAdvanceCustomLevel(ctrl, "kjOcLevel", level - 1, level, true);
 }
 
 RecipeBuilder.newBuilder("kjczgc_oc_upgrade_mk1", "kjczgc", 1)

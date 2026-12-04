@@ -138,12 +138,7 @@ RecipeBuilder.newBuilder("BloodAltarparallel_upgrade", MACHINE, 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map = data.asMap();
-        var current = (isNull(map["BloodAltarparallelUpgrades"]) ? 0 : map["BloodAltarparallelUpgrades"]) as int;
-        map["BloodAltarparallelUpgrades"] = current + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "BloodAltarparallelUpgrades", 4, true);
     })
     .addRecipeTooltip("[并行安装] 消耗并行控制器，为机器增加并行数量")
     .addRecipeTooltip("[并行安装] 该配方只有集成控制器才能使用！！！")

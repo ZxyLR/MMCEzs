@@ -153,12 +153,7 @@ RecipeBuilder.newBuilder("tree_parallel_upgrade", "xiangjiao_zhongzhi", 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map  = data.asMap();
-        var bonus = (isNull(map["treeBonusParallel"]) ? 0 : map["treeBonusParallel"]) as int;
-        map["treeBonusParallel"] = bonus + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "treeBonusParallel", 1, true);
     })
     .setMaxThreads(1)
     .setThreadName("特殊并行安装线程")

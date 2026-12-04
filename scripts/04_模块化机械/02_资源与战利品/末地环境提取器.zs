@@ -134,12 +134,7 @@ RecipeBuilder.newBuilder("mdtc_parallel_upgrade", "MDTC", 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map  = data.asMap();
-        var bonus = (isNull(map["mdtcBonusParallel"]) ? 0 : map["mdtcBonusParallel"]) as int;
-        map["mdtcBonusParallel"] = bonus + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "mdtcBonusParallel", 18, true);
     })
     .setMaxThreads(1)
     .setThreadName("§d并行安装线程")

@@ -327,6 +327,74 @@ zenClass VerxParallelLib {
         return false;
     }
 
+    // ===== v2.4 主线程安全写档（供手写并行升级机器 / 恒星熔炼场 MK3 / 模块化数字组装机复用） =====
+    // 统一在主线程执行：结构校验 + 客户端过滤 + 上限二次校验 + 即时落盘同步，杜绝吞件或超上限吃件。
+    function safeIncrementCustomCap(ctrl as IMachineController, key as string, maxVal as int, requireFactory as bool) as void {
+        if (isNull(ctrl) || isNull(ctrl.world) || ctrl.world.remote) { return; }
+        if (!(ctrl instanceof TileMultiblockMachineController)) { return; }
+        if (requireFactory && !isFactoryController(ctrl)) { return; }
+        val tile = ctrl as TileMultiblockMachineController;
+        val lib = this;
+        Sync.addSyncTask(function() {
+            if (tile.isInvalid() || !tile.isStructureFormed() || ctrl.world.remote) { return; }
+            if (requireFactory && !lib.isFactoryController(ctrl)) { return; }
+            val data = ctrl.customData;
+            val map = data.asMap();
+            val cur = lib.readCount(map, key);
+            if (cur >= maxVal) { return; }
+            map[key] = (cur + 1) as IData;
+            ctrl.customData = data;
+            tile.markForUpdateSync();
+        });
+    }
+
+    // 顺序等级升级（如超频仓 0->1->2->3）：仅当当前等级仍等于 expectedCur 时写入 nextVal。
+    function safeAdvanceCustomLevel(ctrl as IMachineController, key as string, expectedCur as int, nextVal as int, requireFactory as bool) as void {
+        if (isNull(ctrl) || isNull(ctrl.world) || ctrl.world.remote) { return; }
+        if (!(ctrl instanceof TileMultiblockMachineController)) { return; }
+        if (requireFactory && !isFactoryController(ctrl)) { return; }
+        val tile = ctrl as TileMultiblockMachineController;
+        val lib = this;
+        Sync.addSyncTask(function() {
+            if (tile.isInvalid() || !tile.isStructureFormed() || ctrl.world.remote) { return; }
+            if (requireFactory && !lib.isFactoryController(ctrl)) { return; }
+            val data = ctrl.customData;
+            val map = data.asMap();
+            val cur = lib.readCount(map, key);
+            if (cur != expectedCur) { return; }
+            map[key] = nextVal as IData;
+            ctrl.customData = data;
+            tile.markForUpdateSync();
+        });
+    }
+
+    // 顺序等级升级 + 旧键镜像（如粉碎机 FSJocLevel 与 FSJoverclockParallel 同步写入）。
+    function safeAdvanceCustomLevelMirror(ctrl as IMachineController, key as string, expectedCur as int, nextVal as int, mirrorKey as string, mirrorVal as int, requireFactory as bool) as void {
+        if (isNull(ctrl) || isNull(ctrl.world) || ctrl.world.remote) { return; }
+        if (!(ctrl instanceof TileMultiblockMachineController)) { return; }
+        if (requireFactory && !isFactoryController(ctrl)) { return; }
+        val tile = ctrl as TileMultiblockMachineController;
+        val lib = this;
+        Sync.addSyncTask(function() {
+            if (tile.isInvalid() || !tile.isStructureFormed() || ctrl.world.remote) { return; }
+            if (requireFactory && !lib.isFactoryController(ctrl)) { return; }
+            val data = ctrl.customData;
+            val map = data.asMap();
+            var cur = lib.readCount(map, key);
+            if (isNull(map[key]) && mirrorKey != "") {
+                val legacy = lib.readCount(map, mirrorKey);
+                if (legacy >= 3584) { cur = 3; }
+                else if (legacy >= 1536) { cur = 2; }
+                else if (legacy >= 512) { cur = 1; }
+            }
+            if (cur != expectedCur) { return; }
+            map[key] = nextVal as IData;
+            if (mirrorKey != "") { map[mirrorKey] = mirrorVal as IData; }
+            ctrl.customData = data;
+            tile.markForUpdateSync();
+        });
+    }
+
     function getInstallFailure(ctrl as IMachineController, machineId as string, add as int) as string {
         if (!isFactoryController(ctrl)) { return "§c并行安装仅限集成控制器！"; }
         if (isRefundMode(ctrl)) { return "§e当前处于并行退回模式，已暂停安装！"; }

@@ -30,16 +30,6 @@ MMEvents.onControllerGUIRender(MACHINE, function(event as ControllerGUIRenderEve
     event.extraInfo = verxLib.appendDiagAndTorchHud(verxParallel.appendHud(info, ctrl, MACHINE), ctrl, true);
 });
 
-RecipeAdapter.create(MACHINE, "immersiveengineering:crusher")
-    .addModifier(RecipeModifierBuilder.create("modularmachinery:duration", "input", 0.6, 1, false).build())
-    .addModifier(RecipeModifierBuilder.create("modularmachinery:energy",   "input", 10, 1, false).build())
-    .addRecipeTooltip("§b➡️粉碎")
-    .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        verxParallel.sync(event.controller, event.activeRecipe, MACHINE);
-    })
-    .setMaxThreads(1)
-    .build();
-
 // 碱
 RecipeBuilder.newBuilder("lx_fsj_mk2_" + counter, MACHINE, 20)
     .addEnergyPerTickInput(1000)
@@ -70,7 +60,6 @@ counter += 1;
 RecipeBuilder.newBuilder("lx_fsj_rare_earth_mk2", MACHINE, 20)
     .addEnergyPerTickInput(2000)
     .addInput(<thaumcraft:stone_arcane>)
-    .addOutput(<thaumcraft:nugget:10>)
     .addOutput(<thaumcraft:nugget:10>).setChance(0.4)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         verxParallel.sync(event.controller, event.activeRecipe, MACHINE);

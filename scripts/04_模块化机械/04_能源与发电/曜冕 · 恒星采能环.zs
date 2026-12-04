@@ -25,8 +25,16 @@ import mods.modularmachinery.FactoryRecipeThread;
 import mods.modularmachinery.SmartInterfaceType;
 import mods.modularmachinery.IMachineController;
 import mods.modularmachinery.RecipeCheckEvent;
-import mods.modularmachinery.FactoryRecipeStartEvent;
+import mods.modularmachinery.FactoryRecipeTickEvent;
+import mods.modularmachinery.FactoryRecipeFinishEvent;
 import mods.modularmachinery.ControllerGUIRenderEvent;
+import mods.modularmachinery.Sync;
+import native.hellfirepvp.modularmachinery.common.lib.ComponentTypesMM;
+import native.hellfirepvp.modularmachinery.common.machine.IOType;
+import native.hellfirepvp.modularmachinery.common.tiles.base.TileMultiblockMachineController;
+import native.hellfirepvp.modularmachinery.common.util.ItemUtils;
+import native.net.minecraft.nbt.NBTTagCompound;
+import native.net.minecraftforge.items.IItemHandlerModifiable;
 
 // ===================== 控制器本体与逐级升级配方 =====================
 
@@ -115,6 +123,38 @@ function vsolarAddCount(ctrl as IMachineController, key as string, delta as int)
     }
     map[key] = next;
     ctrl.customData = data;
+    if (ctrl instanceof TileMultiblockMachineController) {
+        (ctrl as TileMultiblockMachineController).markForUpdateSync();
+    }
+}
+
+// 主线程内原子批量转账：单次最多 64 张，返回真实转移数量（物品仓与物品流体混合仓均支持）。
+function vsolarTransferBatch(tile as TileMultiblockMachineController, item as IItemStack, maxCount as int, direction as IOType) as int {
+    if (maxCount <= 0) { return 0; }
+    val limit = maxCount > 64 ? 64 : maxCount;
+    var moved = 0;
+    for group in tile.getFoundComponents().values {
+        for componentTile, processing in group {
+            if (moved >= limit) { return moved; }
+            if (componentTile.isInvalid()) { continue; }
+            val component = processing.getComponent();
+            val componentType = component.getComponentType();
+            if (component.getIOType() != direction
+                || (componentType != ComponentTypesMM.COMPONENT_ITEM && componentType != ComponentTypesMM.COMPONENT_ITEM_FLUID_GAS)) {
+                continue;
+            }
+            val provided = processing.getProvidedComponent();
+            if (isNull(provided) || !(provided instanceof IItemHandlerModifiable)) { continue; }
+            val handler = provided as IItemHandlerModifiable;
+            val stack = ItemUtils.copyStackWithSize(item.native, limit - moved);
+            if (direction == IOType.OUTPUT) {
+                moved += ItemUtils.insertAll(stack, handler, limit - moved);
+            } else {
+                moved += ItemUtils.consumeAll(handler, stack, null as NBTTagCompound);
+            }
+        }
+    }
+    return moved;
 }
 
 function vsolarGetMode(ctrl as IMachineController) as int {
@@ -173,58 +213,84 @@ function registerSolarTier(
     maxPanels as int,
     loadJei as bool
 ) as void {
-    // 1. 并行收录（自动按剩余容量与输入仓物品数动态并行，最高 maxPanels，2t 完成，绝不超容吞板）
+    // 1. 并行收录（原生并行关闭；完成期主线程原子批量入账，最高 64 张/次，绝不超容吞板）
     RecipeBuilder.newBuilder(machineId + "_absorb_t" + tier, machineId, 2, 5)
         .setLoadJEI(loadJei)
         .addItemInput(solarItem * 1)
-        .setParallelized(true)
+        .setParallelized(false)
         .setMaxThreads(1)
         .setThreadName("§a§l阵列收录与卸载")
-        .addRecipeTooltip("§a并行收录：§f投入 " + tierLabel + " §7转为虚拟太阳能（支持并行批量收录）")
+        .addItemModifier(function(ctrl as IMachineController, stack as IItemStack) as IItemStack {
+            return null;
+        })
+        .addRecipeTooltip("§a并行收录：§f投入 " + tierLabel + " §7转为虚拟太阳能（完成期批量原子收录）")
         .addRecipeTooltip("§7单张产能：§e" + euPerPanel + " EU/t §8(§b" + feNormal + " FE/t§8)")
         .addRecipeTooltip("§7需智能数据接口 mode = §a0")
         .addPreCheckHandler(function(event as RecipeCheckEvent) {
             if (vsolarGetMode(event.controller) != 0) {
                 event.setFailed("§c当前为提取模式，请将数据接口设为 0 以收录！");
-            } else {
-                val rem = maxPanels - vsolarTotalInstalled(event.controller);
-                if (rem <= 0) {
-                    event.setFailed("§c阵列容量已满（上限 " + maxPanels + " 台），请先取出低阶或升级控制器！");
-                } else {
-                    verxParallel.syncRecipeLimit(event.activeRecipe, rem);
-                }
+                return;
+            }
+            if (maxPanels - vsolarTotalInstalled(event.controller) <= 0) {
+                event.setFailed("§c阵列容量已满（上限 " + maxPanels + " 台），请先取出低阶或升级控制器！");
             }
         })
-        .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
-            val bx = event.factoryRecipeThread.activeRecipe.parallelism;
-            vsolarAddCount(event.controller, key, bx);
+        .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
+            if (vsolarGetMode(event.controller) != 0) {
+                event.setFailed(true, "§c当前为提取模式，已停止收录");
+            }
+        })
+        .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
+            val ctrl = event.controller;
+            val tile = ctrl as TileMultiblockMachineController;
+            Sync.addSyncTask(function() {
+                if (tile.isInvalid() || !tile.isStructureFormed() || ctrl.world.remote || vsolarGetMode(ctrl) != 0) { return; }
+                val rem = maxPanels - vsolarTotalInstalled(ctrl);
+                if (rem <= 0) { return; }
+                val moved = vsolarTransferBatch(tile, solarItem, rem, IOType.INPUT);
+                if (moved <= 0) { return; }
+                vsolarAddCount(ctrl, key, moved);
+            });
         })
         .build();
 
-    // 2. 并行无损取出（自动按已收录数量与输出仓空余空间动态并行，先在 Start 扣数再输出，杜绝刷板）
+    // 2. 并行无损取出（原生并行关闭；完成期主线程原子批量弹出，真吐几张扣几张）
     RecipeBuilder.newBuilder(machineId + "_extract_t" + tier, machineId, 2, 5)
         .setLoadJEI(loadJei)
         .addItemOutput(solarItem * 1)
-        .setParallelized(true)
+        .setParallelized(false)
         .setMaxThreads(1)
         .setThreadName("§a§l阵列收录与卸载")
-        .addRecipeTooltip("§e并行卸载：§f无损取出 " + tierLabel + " §7（支持并行批量弹出）")
+        .addItemModifier(function(ctrl as IMachineController, stack as IItemStack) as IItemStack {
+            return null;
+        })
+        .addRecipeTooltip("§e并行卸载：§f无损取出 " + tierLabel + " §7（完成期批量原子弹出）")
         .addRecipeTooltip("§7需将智能数据接口设为 §e" + tier + " §7并留出输出总线空间")
         .addPreCheckHandler(function(event as RecipeCheckEvent) {
             if (vsolarGetMode(event.controller) != tier) {
                 event.setFailed("§7需将数据接口设为 " + tier + " 才可取出 " + tierLabel);
-            } else {
-                val cnt = vsolarGetCount(event.controller, key);
-                if (cnt <= 0) {
-                    event.setFailed("§c尚未收录 " + tierLabel);
-                } else {
-                    verxParallel.syncRecipeLimit(event.activeRecipe, cnt);
-                }
+                return;
+            }
+            if (vsolarGetCount(event.controller, key) <= 0) {
+                event.setFailed("§c尚未收录 " + tierLabel);
             }
         })
-        .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
-            val bx = event.factoryRecipeThread.activeRecipe.parallelism;
-            vsolarAddCount(event.controller, key, -bx);
+        .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
+            if (vsolarGetMode(event.controller) != tier) {
+                event.setFailed(true, "§7提取模式已切换，已停止卸载");
+            }
+        })
+        .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
+            val ctrl = event.controller;
+            val tile = ctrl as TileMultiblockMachineController;
+            Sync.addSyncTask(function() {
+                if (tile.isInvalid() || !tile.isStructureFormed() || ctrl.world.remote || vsolarGetMode(ctrl) != tier) { return; }
+                val cnt = vsolarGetCount(ctrl, key);
+                if (cnt <= 0) { return; }
+                val moved = vsolarTransferBatch(tile, solarItem, cnt, IOType.OUTPUT);
+                if (moved <= 0) { return; }
+                vsolarAddCount(ctrl, key, -moved);
+            });
         })
         .build();
 
@@ -276,8 +342,15 @@ function registerVirtualSolarMachine(machineId as string, displayName as string,
     MachineModifier.setInternalParallelism(machineId, maxPanels);
     MachineModifier.setMaxParallelism(machineId, maxPanels);
 
-    // 7 条专属核心线程
-    MachineModifier.addCoreThread(machineId, FactoryRecipeThread.createCoreThread("§a§l阵列收录与卸载"));
+    // 7 条专属核心线程；「阵列收录与卸载」显式绑定全部 12 条收录/提取配方
+    var ioThread = FactoryRecipeThread.createCoreThread("§a§l阵列收录与卸载");
+    var ioIdx = 1;
+    while (ioIdx <= 6) {
+        ioThread = ioThread.addRecipe(machineId + "_absorb_t" + ioIdx);
+        ioThread = ioThread.addRecipe(machineId + "_extract_t" + ioIdx);
+        ioIdx += 1;
+    }
+    MachineModifier.addCoreThread(machineId, ioThread);
     MachineModifier.addCoreThread(machineId, FactoryRecipeThread.createCoreThread("§7§l光谱虚拟阵列"));
     MachineModifier.addCoreThread(machineId, FactoryRecipeThread.createCoreThread("§b§l质子虚拟阵列"));
     MachineModifier.addCoreThread(machineId, FactoryRecipeThread.createCoreThread("§9§l奇异虚拟阵列"));

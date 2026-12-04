@@ -1,6 +1,7 @@
 import mods.modularmachinery.RecipeFinishEvent;
 import mods.modularmachinery.FactoryRecipeFinishEvent;
 import mods.modularmachinery.RecipeBuilder;
+import mods.modularmachinery.FactoryRecipeThread;
 import mods.modularmachinery.MachineModifier;
 import mods.modularmachinery.MMEvents;
 import mods.modularmachinery.IMachineController;
@@ -34,12 +35,21 @@ function syncMkmekParallel(ctrl as IMachineController, recipe as ActiveMachineRe
     verxParallel.syncCustom(ctrl, recipe, newParallel);
 }
 
+// ===================== 核心线程：并行安装 =====================
+MachineModifier.addCoreThread(MACHINE,
+    FactoryRecipeThread.createCoreThread("并行安装").addRecipe("mkmek_parallel_upgrade"));
+
 // ===================== 并行升级配方 =====================
 RecipeBuilder.newBuilder("mkmek_parallel_upgrade", MACHINE, 1)
     .setParallelized(false)
     .setMaxThreads(1)
+    .setThreadName("并行安装")
     .addItemInput(<modularmachinery:blockparallelcontroller:4>)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
+        if (!verxLib.isFactoryCtrl(event.controller)) {
+            event.setFailed("§c并行安装仅限集成控制器！");
+            return;
+        }
         val MKMEK_MAX_UPGRADES = 1;
         val ctrl = event.controller;
         val map = ctrl.customData.asMap();
@@ -48,21 +58,8 @@ RecipeBuilder.newBuilder("mkmek_parallel_upgrade", MACHINE, 1)
             event.setFailed("§c已达并行升级上限！无法继续升级。");
         }
     })
-    .addFinishHandler(function(event as RecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map = data.asMap();
-        var current = (isNull(map["MKMEKparallelUpgrades"]) ? 0 : map["MKMEKparallelUpgrades"]) as int;
-        map["MKMEKparallelUpgrades"] = current + 1;
-        ctrl.customData = data;
-    })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map = data.asMap();
-        var current = (isNull(map["MKMEKparallelUpgrades"]) ? 0 : map["MKMEKparallelUpgrades"]) as int;
-        map["MKMEKparallelUpgrades"] = current + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "MKMEKparallelUpgrades", 1, true);
     })
     .addRecipeTooltip("[并行安装] 消耗终极并行控制器，为模块化数字组装机增加 512 并行（上限 513）")
     .build();

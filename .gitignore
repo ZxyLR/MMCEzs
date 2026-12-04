@@ -8,6 +8,7 @@
 
 # --- 仓库自身 ---
 !/.gitignore
+!/.gitattributes
 
 # --- config ---
 !/config/

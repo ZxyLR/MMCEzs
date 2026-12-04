@@ -76,8 +76,7 @@ counter += 1;
 RecipeBuilder.newBuilder("lx_fsj_rare_earth", MACHINE, 20)
     .addEnergyPerTickInput(2000)
     .addInput(<thaumcraft:stone_arcane>)
-    .addOutput(<thaumcraft:nugget:10>)
-    .addOutput(<thaumcraft:nugget:10>).setChance(0.4)
+    .addOutput(<thaumcraft:nugget:10>).setChance(0.1)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         verxParallel.sync(event.controller, event.activeRecipe, MACHINE);
     })

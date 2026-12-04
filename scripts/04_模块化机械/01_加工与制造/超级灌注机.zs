@@ -188,12 +188,7 @@ RecipeBuilder.newBuilder("mekandlong_parallel_upgrade", MACHINE, 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map  = data.asMap();
-        var bonus = (isNull(map["mekandlongBonusParallel"]) ? 0 : map["mekandlongBonusParallel"]) as int;
-        map["mekandlongBonusParallel"] = bonus + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "mekandlongBonusParallel", 2, true);
     })
     .addRecipeTooltip("[并行安装] 消耗一个并行控制器增加集成并行")
     .addRecipeTooltip("[并行安装] 最多安装 2 次")

@@ -2749,9 +2749,6 @@
         "enderio:block_alloy_endergy@3",
         "modularmachinery:blocksmartinterface",
         "mmce_complement:data_input_assembly_hatch",
-        "mmce_complement:overclock_hatch",
-        "modularmachinery:blockupgradebus",
-        "modularmachinery:blockparallelcontroller",
         "mmce_complement:me_connection_share_hatch"
       ]
     },

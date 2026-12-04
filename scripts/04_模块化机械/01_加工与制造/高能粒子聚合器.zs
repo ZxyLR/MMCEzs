@@ -137,12 +137,7 @@ RecipeBuilder.newBuilder("gnlz_parallel_upgrade", "GNLZ", 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map  = data.asMap();
-        var bonus = (isNull(map["gnlzBonusParallel"]) ? 0 : map["gnlzBonusParallel"]) as int;
-        map["gnlzBonusParallel"] = bonus + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "gnlzBonusParallel", 1, true);
     })
     .setMaxThreads(1)
     .setThreadName("§d§l并行安装线程")

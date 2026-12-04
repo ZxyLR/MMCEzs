@@ -156,12 +156,7 @@ RecipeBuilder.newBuilder("mekfactory_parallel_upgrade", "mekFactory", 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map  = data.asMap();
-        var bonus = (isNull(map["mekBonusParallel"]) ? 0 : map["mekBonusParallel"]) as int;
-        map["mekBonusParallel"] = bonus + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "mekBonusParallel", 1, true);
     })
     .setMaxThreads(1)
     .setThreadName("并行安装线程")

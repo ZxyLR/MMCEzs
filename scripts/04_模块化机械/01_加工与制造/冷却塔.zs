@@ -313,12 +313,7 @@ RecipeBuilder.newBuilder("LQTparallel_upgrade", MACHINE, 1)
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val ctrl = event.controller;
-        val data = ctrl.customData;
-        val map = data.asMap();
-        var current = (isNull(map["LQTparallelUpgrades"]) ? 0 : map["LQTparallelUpgrades"]) as int;
-        map["LQTparallelUpgrades"] = current + 1;
-        ctrl.customData = data;
+        verxParallel.safeIncrementCustomCap(event.controller, "LQTparallelUpgrades", 1, true);
     })
     .addRecipeTooltip("[并行安装] 消耗 终极并行控制器，为冷却塔增加 512 并行")
     .addRecipeTooltip("[并行安装] 该配方只有集成控制器才能使用！！！")

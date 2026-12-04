@@ -1,6 +1,5 @@
 #loader crafttweaker reloadable
 
-import mods.modularmachinery.RecipeFinishEvent;
 import mods.modularmachinery.FactoryRecipeFinishEvent;
 import mods.modularmachinery.RecipeBuilder;
 import mods.modularmachinery.RecipePrimer;
@@ -44,22 +43,14 @@ function mk3SyncParallel(ctrl as IMachineController) as void {
     for thread in ctrl.recipeThreadList {
         val recipe = thread.activeRecipe;
         if (!isNull(recipe)) {
-            verxParallel.syncRecipeLimit(recipe, p);
+            verxParallel.syncCustom(ctrl, recipe, p);
         }
     }
 }
 
-// 安装成功一次：安装次数 +1（封顶 9）
+// 安装成功一次：安装次数 +1（封顶 9，主线程安全写档）
 function mk3Install(ctrl as IMachineController) as void {
-    val data = ctrl.customData;
-    val map = data.asMap();
-    var n = (isNull(map["MK3_INSTALL"]) ? 0 : map["MK3_INSTALL"]) as int;
-    if (n < 9) {
-        map["MK3_INSTALL"] = n + 1;
-        ctrl.customData = data;
-        // 安装当 tick 立刻把新并行同步给正在跑的配方（不必等 postTick 的 1 秒节流）
-        mk3SyncParallel(ctrl);
-    }
+    verxParallel.safeIncrementCustomCap(ctrl, "MK3_INSTALL", 9, true);
 }
 
 // ==================== 工厂线程 / 并行 ====================
@@ -76,14 +67,15 @@ RecipeBuilder.newBuilder("hxrlcmk3_parallel_upgrade", MACHINE, 1)
     .setMaxThreads(1)
     .addItemInput(<modularmachinery:blockparallelcontroller:4>)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
+        if (!verxLib.isFactoryCtrl(event.controller)) {
+            event.setFailed("§c并行安装仅限集成控制器！");
+            return;
+        }
         val map = event.controller.customData.asMap();
         var n = (isNull(map["MK3_INSTALL"]) ? 0 : map["MK3_INSTALL"]) as int;
         if (n >= 9) {
             event.setFailed("§c并行安装已达上限（5120）！");
         }
-    })
-    .addFinishHandler(function(event as RecipeFinishEvent) {
-        mk3Install(event.controller);
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         mk3Install(event.controller);
@@ -107,7 +99,7 @@ function mk3Recipe(id as string, input as IIngredient, output as IIngredient, th
         .addRecipeTooltip("§7⇛ 输入/输出：§a64×")
         .addRecipeTooltip("§7⇛ 并行：基础 512，最高 5120")
         .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        verxParallel.syncRecipeLimit(event.activeRecipe, mk3Parallel(event.controller));
+        verxParallel.syncCustom(event.controller, event.activeRecipe, mk3Parallel(event.controller));
     })
     .build();
 }
@@ -119,7 +111,7 @@ RecipeAdapterBuilder.create(MACHINE, "minecraft:furnace")
     .addModifier(RecipeModifierBuilder.create("modularmachinery:duration", "input", 0.02, 1, false).build())
     .addModifier(RecipeModifierBuilder.create("modularmachinery:energy", "input", 12000, 1, false).build())
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        verxParallel.syncRecipeLimit(event.activeRecipe, mk3Parallel(event.controller));
+        verxParallel.syncCustom(event.controller, event.activeRecipe, mk3Parallel(event.controller));
     })
     .build();
 

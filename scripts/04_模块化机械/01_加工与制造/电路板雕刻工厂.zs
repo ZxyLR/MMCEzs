@@ -52,16 +52,6 @@ function pcbBegin(id as string, tick as int) as RecipePrimer {
         });
 }
 
-function pcbInstall(ctrl as IMachineController) as void {
-    val data = ctrl.customData;
-    val map = data.asMap();
-    var n = (isNull(map["PCBPRO_INSTALL"]) ? 0 : map["PCBPRO_INSTALL"]) as int;
-    if (n < 10) {
-        map["PCBPRO_INSTALL"] = n + 1;
-        ctrl.customData = data;
-    }
-}
-
 // ==================== 工厂线程 / 并行 ====================
 MachineModifier.setInternalParallelism("pcbpro", 0);
 MachineModifier.setMaxParallelism("pcbpro", 5120);
@@ -111,17 +101,18 @@ RecipeBuilder.newBuilder("pcbpro_parallel_upgrade", "pcbpro", 20)
     .addItemInput(<contenttweaker:dlb5> * 100)
     .addItemInput(<modularmachinery:blockparallelcontroller:4>)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
+        if (!verxLib.isFactoryCtrl(event.controller)) {
+            event.setFailed("§c并行安装仅限集成控制器！");
+            return;
+        }
         val map = event.controller.customData.asMap();
         var n = (isNull(map["PCBPRO_INSTALL"]) ? 0 : map["PCBPRO_INSTALL"]) as int;
         if (n >= 10) {
             event.setFailed("§c并行安装已达上限（5120）！");
         }
     })
-    .addFinishHandler(function(event as RecipeFinishEvent) {
-        pcbInstall(event.controller);
-    })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        pcbInstall(event.controller);
+        verxParallel.safeIncrementCustomCap(event.controller, "PCBPRO_INSTALL", 10, true);
     })
     .setThreadName("§d并行安装")
     .addRecipeTooltip("§b➡️并行安装")
