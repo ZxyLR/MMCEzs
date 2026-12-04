@@ -33,6 +33,10 @@ import mod.mekanism.gas.IGasStack;
 import mods.astralsorcery.Altar;
 import crafttweaker.item.IWeightedIngredient;
 import novaeng.hypernet.HyperNetHelper;
+import mods.modularmachinery.MachineTickEvent;
+import native.hellfirepvp.modularmachinery.common.machine.IOType;
+import native.hellfirepvp.modularmachinery.common.tiles.TileFactoryController;
+import native.hellfirepvp.modularmachinery.common.util.IEnergyHandler;
 
 // 每 1,000 mB 冷媒折算为 1 点。两种储液各自最多保存 10,000,000 点。
 function lqtReadStore(ctrl as IMachineController, key as string) as long {
@@ -320,6 +324,59 @@ RecipeBuilder.newBuilder("LQTparallel_upgrade", MACHINE, 1)
     .addRecipeTooltip("[并行安装] 该配方只有集成控制器才能使用！！！")
     .setThreadName("并行安装")
     .build();
+
+// 为冷却塔 GUI 按波形采样间隔同步仓口储能比和冷却线程进度。
+MMEvents.onMachinePostTick(MACHINE, function(event as MachineTickEvent) {
+    val ctrl = event.controller;
+    if (isNull(ctrl) || ctrl.world.remote || ctrl.ticksExisted % 4 != 0 || !(ctrl instanceof TileFactoryController)) {
+        return;
+    }
+    val factory = ctrl as TileFactoryController;
+    var stored as double = 0.0;
+    var capacity as double = 0.0;
+    for group in factory.getFoundComponents().values {
+        for tile, processing in group {
+            if (tile.isInvalid() || processing.getComponent().getIOType() != IOType.INPUT) {
+                continue;
+            }
+            val provided = processing.getProvidedComponent();
+            if (provided instanceof IEnergyHandler) {
+                val hatch = provided as IEnergyHandler;
+                val maximum = hatch.getMaxEnergy();
+                if (maximum > 0L) {
+                    stored += hatch.getCurrentEnergy() as double;
+                    capacity += maximum as double;
+                }
+            }
+        }
+    }
+
+    var progress as int = 0;
+    for threadName, thread in factory.getCoreRecipeThreads() {
+        if (threadName != "§6冷却") {
+            continue;
+        }
+        val recipe = thread.activeRecipe;
+        if (!isNull(recipe) && recipe.totalTick > 0) {
+            progress = ((recipe.tick as double) / recipe.totalTick * 10000.0) as int;
+        }
+        break;
+    }
+
+    val energy = capacity > 0.0 ? ((stored / capacity) * 10000.0) as int : 0;
+    val data = ctrl.customData;
+    val map = data.asMap();
+    val oldEnergy = map["lqtGuiEnergy"];
+    val oldProgress = map["lqtGuiCoolingProgress"];
+    if (!isNull(oldEnergy) && oldEnergy.asInt() == energy
+        && !isNull(oldProgress) && oldProgress.asInt() == progress) {
+        return;
+    }
+    map["lqtGuiEnergy"] = energy as IData;
+    map["lqtGuiCoolingProgress"] = progress as IData;
+    ctrl.customData = data;
+    factory.markForUpdateSync();
+});
 
 MMEvents.onControllerGUIRender(MACHINE, function(event as ControllerGUIRenderEvent) {
     val ctrl = event.controller;

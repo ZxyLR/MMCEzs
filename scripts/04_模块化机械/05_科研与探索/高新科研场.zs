@@ -618,3 +618,24 @@ RecipeBuilder.newBuilder("lx_yjc_steam_turbine", MACHINE, 260)
     verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");
 })
 .build();
+// 粉碎机 MKII 集成控制器
+RecipeBuilder.newBuilder("lx_yjc_fsj_mk2", MACHINE, 140)
+.requireResearch("Research_GXKY")
+.requireComputationPoint(40.0F)
+.addEnergyPerTickInput(5120000)
+.addFluidPerTickInput(<liquid:dlbsky_liquid> * 60)
+.addInputs([
+    <modularmachinery:lx_fsj_factory_controller> * 1,
+    <mekanism:cosmicalloy> * 8,
+    <contenttweaker:energy_core> * 8,
+    <contenttweaker:dlb4> * 8,
+    <modularmachinery:blockparallelcontroller:4> * 2,
+    <contenttweaker:casing4> * 4
+])
+.addOutput(<modularmachinery:lx_fsj_mk2_factory_controller>)
+.addRecipeTooltip("§5粉碎机 MKII：§f4× 粉碎速率，24 线程，并行 1024–8192，支持超频")
+.setMaxThreads(1)
+.addPreCheckHandler(function(event as RecipeCheckEvent) {
+    verxParallel.sync(event.controller, event.activeRecipe, "lx_yjc");
+})
+.build();

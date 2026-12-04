@@ -1,6 +1,6 @@
 {
   "id": "e_in",
-  "displayName": "§b§l虹穹能源输入仓 §6(1000T)",
+  "displayName": "§b§l虹穹能源输入仓",
   "componentType": "energy",
   "ioType": "input",
   "components": [
@@ -9,8 +9,8 @@
       "io": "input"
     }
   ],
-  "energyCapacity": 1000000000000000,
-  "energyTransfer": 50000000000000,
+  "energyCapacity": 9000000000000000000,
+  "energyTransfer": 9000000000000000000,
   "block": {
     "texture": "modularmachinery:blocks/e_in",
     "material": "iron",
@@ -22,8 +22,8 @@
     "lightLevel": 0.6
   },
   "tips": [
-    "§b容量：§e1,000 T FE §8(1.0 × 10^15 FE)",
-    "§a最大输入速率：§b50 T FE/t",
+    "§b容量：§e9.0 E FE §8(9.0 × 10^18 FE)",
+    "§a最大输入速率：§b9.0 E FE/t",
     "§7适配全包模块化机械的能源输入仓位",
     "§3虹彩矩阵能量接入界面"
   ],
@@ -66,8 +66,8 @@
         "alpha": 0.95,
         "color": "FF38BDF8",
         "tips": [
-          "§b能量存储：§e{energy.amount_capacity_formatted} FE",
-          "§a最大输入速率：§b{energy.transfer_formatted} FE/t"
+          "§b能量存储上限：§e9.0 E FE",
+          "§a最大输入速率：§b9.0 E FE/t"
         ]
       },
       {
@@ -77,7 +77,7 @@
         "align": "center",
         "scale": 0.9,
         "color": "FF38BDF8",
-        "value": "§b§l虹穹能源输入仓 §6(1000T)"
+        "value": "§b§l虹穹能源输入仓"
       },
       {
         "type": "text",
@@ -86,7 +86,7 @@
         "align": "center",
         "scale": 0.8,
         "color": "FFE2E8F0",
-        "value": "§7储能: §e{energy.amount_capacity_formatted} FE"
+        "value": "§7储能上限: §e9.0 E FE"
       },
       {
         "type": "text",
@@ -95,7 +95,7 @@
         "align": "center",
         "scale": 0.8,
         "color": "FF7DD3FC",
-        "value": "§a最大输入: §b{energy.transfer_formatted} FE/t"
+        "value": "§a最大输入: §b9.0 E FE/t"
       },
       {
         "type": "player_inventory",

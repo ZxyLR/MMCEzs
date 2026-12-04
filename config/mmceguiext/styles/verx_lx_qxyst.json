@@ -2,6 +2,12 @@
   "registryname": "lx_qxyst",
   "mmce_gui_ext": {
     "factoryController": {
+      "playerInventory": {
+        "x": 113,
+        "y": 132,
+        "hotbarX": 113,
+        "hotbarY": 190
+      },
       "backgroundTexture": "modularmachinery:textures/gui/verx_lx_qxyst_factory.png",
       "guiWidth": 420,
       "guiHeight": 213,

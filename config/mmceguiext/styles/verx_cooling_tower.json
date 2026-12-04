@@ -11,7 +11,7 @@
       "customPanels": [
         "main,114,10,296,112"
       ],
-      "specialThreadBackgroundColor": "FFDDF3FF",
+      "specialThreadBackgroundColor": "FF90ACC8",
       "threadScrollbar": {
         "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
         "thumbTextureWidth": 12,
@@ -20,24 +20,30 @@
         "trackTexture": "modularmachinery:textures/gui/verx_scroll_track.png",
         "textureWidth": 12,
         "textureHeight": 192,
-        "trackColor": "AA131A36",
-        "thumbColor": "FF9CEBFF"
+        "trackColor": "AA0A1628",
+        "thumbColor": "FF67E8F9"
       },
       "texts": [
         {
           "value": "§b§l❄ §f§l极寒冷却塔",
-          "x": 284,
-          "y": 130,
-          "scale": 0.75
+          "x": 283,
+          "y": 129,
+          "scale": 0.74
+        },
+        {
+          "value": "§b凛冰 §a末影 §7冷却进度",
+          "x": 344,
+          "y": 197,
+          "scale": 0.56
         }
       ],
       "dynamicVisuals": [
         {
           "id": "lqt_lantern_snow",
-          "x": 286,
-          "y": 142,
-          "width": 60,
-          "height": 60,
+          "x": 282,
+          "y": 141,
+          "width": 56,
+          "height": 56,
           "renderer": {
             "type": "animatedTexture",
             "texture": "modularmachinery:textures/gui/anim_cooling_tower.png",
@@ -52,16 +58,17 @@
           }
         },
         {
-          "id": "lqt_cryo_bar",
-          "x": 368,
-          "y": 144,
-          "width": 24,
-          "height": 54,
+          "id": "lqt_cryo_tank",
+          "x": 344,
+          "y": 142,
+          "width": 15,
+          "height": 42,
           "source": {
-            "type": "machine",
-            "metric": "energyRatio",
+            "type": "customData",
+            "key": "lqtCryoStore",
             "min": 0,
-            "max": 1
+            "max": 10000000,
+            "clamp": true
           },
           "renderer": {
             "type": "fill",
@@ -69,11 +76,108 @@
             "fillTexture": "modularmachinery:textures/gui/verx_bar_cryo.png",
             "textureWidth": 24,
             "textureHeight": 54,
-            "backgroundColor": "CC151B25",
-            "borderColor": "FF577C96"
+            "backgroundColor": "CC0A1628",
+            "borderColor": "FF38BDF8"
+          }
+        },
+        {
+          "id": "lqt_ender_tank",
+          "x": 362,
+          "y": 142,
+          "width": 15,
+          "height": 42,
+          "source": {
+            "type": "customData",
+            "key": "lqtEnderiumStore",
+            "min": 0,
+            "max": 10000000,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "up",
+            "backgroundColor": "CC091D1A",
+            "fillColor": "FF10B981",
+            "borderColor": "FF34D399"
+          }
+        },
+        {
+          "id": "lqt_energy_ring",
+          "x": 382,
+          "y": 142,
+          "width": 24,
+          "height": 24,
+          "source": {
+            "type": "customData",
+            "key": "lqtGuiEnergy",
+            "min": 0,
+            "max": 10000,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "pie",
+            "mode": "ring",
+            "innerRadius": 5,
+            "backgroundColor": "990B1A30",
+            "color": "FF67E8F9"
+          }
+        },
+        {
+          "id": "lqt_energy_wave",
+          "x": 381,
+          "y": 169,
+          "width": 26,
+          "height": 15,
+          "source": {
+            "type": "customData",
+            "key": "lqtGuiEnergy",
+            "min": 0,
+            "max": 10000,
+            "clamp": true
+          },
+          "history": {
+            "enabled": true,
+            "sampleCount": 24,
+            "intervalTicks": 4
+          },
+          "renderer": {
+            "type": "lineChart",
+            "backgroundColor": "BB081424",
+            "lineColor": "FF38BDF8",
+            "gridColor": "3367E8F9",
+            "borderColor": "FF38BDF8",
+            "lineWidth": 2,
+            "showGrid": true
+          }
+        },
+        {
+          "id": "lqt_progress_bar",
+          "x": 344,
+          "y": 187,
+          "width": 63,
+          "height": 7,
+          "source": {
+            "type": "customData",
+            "key": "lqtGuiCoolingProgress",
+            "min": 0,
+            "max": 10000,
+            "clamp": true
+          },
+          "renderer": {
+            "type": "fill",
+            "direction": "right",
+            "backgroundColor": "CC0A1628",
+            "fillColor": "FF67E8F9",
+            "borderColor": "FF38BDF8"
           }
         }
-      ]
+      ],
+      "playerInventory": {
+        "x": 114,
+        "y": 132,
+        "hotbarX": 114,
+        "hotbarY": 190
+      }
     }
   }
 }

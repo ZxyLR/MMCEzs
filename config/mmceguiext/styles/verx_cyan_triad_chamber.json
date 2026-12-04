@@ -2,6 +2,12 @@
   "registryname": "cyan_triad_chamber",
   "mmce_gui_ext": {
     "factoryController": {
+      "playerInventory": {
+        "x": 113,
+        "y": 131,
+        "hotbarX": 113,
+        "hotbarY": 189
+      },
       "backgroundTexture": "modularmachinery:textures/gui/verx_cyan_triad_factory.png",
       "guiWidth": 420,
       "guiHeight": 213,

@@ -7,8 +7,8 @@
 //
 // 核心亮点（集百家之所长 + 聚变堆蒸汽级联联动）：
 //   1. 【双级蒸汽级联】
-//      - 低压缸：吃 8,000 mB/s 普通蒸汽 (<liquid:steam>) → 发电 ×1.0，冷凝回收 4,000 mB/s 水（回流聚变堆水冷闭环）
-//      - 高压缸：直吃聚变堆主腔 4,000 mB/s 过热蒸汽 (<liquid:ic2superheated_steam>) → 发电 ×2.0，排出 4,000 mB/s 普通蒸汽（可接二号机二次发电！）
+//      - 低压缸：每 tick 消耗 100,000 mB 普通蒸汽，冷凝回收 50,000 mB 水；有效转速上限 2,400 RPM。
+//      - 高压缸：每 tick 消耗 50,000 mB 聚变过热蒸汽，排出等量普通蒸汽；与聚变主腔 1:1。
 //   2. 【转速惯性 + 超临界共振区】
 //      - RPM 从 0 平滑爬升至 3,600 RPM；达到 ≥3,000 RPM 进入「超临界共振区」，额外触发 ×1.25 发电增效
 //   3. 【三档润滑油箱（次元科技12 思路）】
@@ -47,6 +47,7 @@ zenClass TurbineConfig {
     static T_LP_STEAM  as string = "§3§l④ 低压冷凝缸 (普通蒸汽)";
 
     static MAX_RPM         as int  = 3600;
+    static LP_MAX_RPM      as int  = 2400;
     static RESONANCE_RPM   as int  = 3000;      // ≥3000 RPM 触发超临界共振 ×1.25
     static SAFE_UNLOAD_RPM as int  = 600;       // 转速低于 600 RPM 才允许安全拆下转子
     static LUBE_MAX        as int  = 200000;    // 内部润滑油箱上限 (mB)
@@ -253,7 +254,7 @@ function tbCalcCurrentRF(ctrl as IMachineController, isSuperheated as bool) as l
     if (tier < 1 || tier > ROTOR_BASE_MRF.length) {
         return 0L;
     }
-    val rpm = tbReadInt(ctrl, "tb_rpm", 0);
+    val rpm = tbClamp(tbReadInt(ctrl, "tb_rpm", 0), 0, isSuperheated ? TurbineConfig.MAX_RPM : TurbineConfig.LP_MAX_RPM);
     val lubeType = tbReadInt(ctrl, "tb_lube_type", 0);
     val lubeAmt  = tbReadInt(ctrl, "tb_lube_amt", 0);
 
@@ -261,7 +262,7 @@ function tbCalcCurrentRF(ctrl as IMachineController, isSuperheated as bool) as l
     // 转速效率：最低 15% 起步，满速 3600 RPM 为 100%
     val rpmFactor as double = 0.15 + 0.85 * ((rpm as double) / (TurbineConfig.MAX_RPM as double));
     val steamMul as double = isSuperheated ? 2.0 : 1.0;
-    val resMul as double = rpm >= TurbineConfig.RESONANCE_RPM ? 1.25 : 1.0;
+    val resMul as double = isSuperheated && rpm >= TurbineConfig.RESONANCE_RPM ? 1.25 : 1.0;
     var lubeMul as double = 1.0;
     if (lubeAmt >= TurbineConfig.LUBE_PER_CYCLE && lubeType > 0 && lubeType < LUBE_POWER_MUL.length) {
         lubeMul = LUBE_POWER_MUL[lubeType] as double;
@@ -320,8 +321,13 @@ function tbFormatRF(rf as long) as string {
 }
 
 // ============================================================================
-// 四、转速惯性心跳（每秒执行 1 次：停机惯性减速）
+// 四、转速惯性心跳
 // ============================================================================
+function tbHasRecentDrive(ctrl as IMachineController, key as string, tick as int) as bool {
+    val lastTick = tbReadInt(ctrl, key, -1);
+    return lastTick >= 0 && tick >= lastTick && tick - lastTick < 20;
+}
+
 MMEvents.onMachinePostTick(TurbineConfig.MACHINE, function(event as MachineTickEvent) {
     val ctrl = event.controller;
     if (ctrl.world.remote) {
@@ -337,8 +343,11 @@ MMEvents.onMachinePostTick(TurbineConfig.MACHINE, function(event as MachineTickE
     }
 
     val rpm = tbReadInt(ctrl, "tb_rpm", 0);
-    if (!ctrl.isWorking && rpm > 0) {
-        tbWriteInt(ctrl, "tb_rpm", tbClamp(rpm - 180, 0, TurbineConfig.MAX_RPM));
+    if (!tbHasRecentDrive(ctrl, "tb_hp_last_work_tick", tick)) {
+        val target = tbHasRecentDrive(ctrl, "tb_lp_last_work_tick", tick) ? TurbineConfig.LP_MAX_RPM : 0;
+        if (rpm > target) {
+            tbWriteInt(ctrl, "tb_rpm", tbClamp(rpm - 180, target, TurbineConfig.MAX_RPM));
+        }
     }
     val alert = tbReadInt(ctrl, "tb_broken_alert", 0);
     if (alert > 0) {
@@ -372,19 +381,15 @@ MMEvents.onControllerGUIRender(TurbineConfig.MACHINE, function(event as Controll
         lubeInfo = LUBE_NAMES[lubeType] + " §7" + lubeAmt + "mB " + verxLib.makeProgressBar(lubePct, 6);
     }
 
-    val hpStart = tbReadInt(ctrl, "tb_hp_start_tick", -100);
-    val hpActive = ctrl.isWorking && ctrl.ticksExisted - hpStart <= 25 && ctrl.ticksExisted >= hpStart;
-    var estRF = 0L;
-    if (ctrl.isWorking) {
-        val startEstimate = hpActive ? (tbReadInt(ctrl, "tb_hp_rf_100k", 0) as long) * 100000L : 0L;
-        estRF = tbReadInt(ctrl, "tb_output_rf", startEstimate as int) as long;
-    }
+    val hpActive = ctrl.isWorking && tbHasRecentDrive(ctrl, "tb_hp_last_work_tick", ctrl.ticksExisted);
+    val estRF = ctrl.isWorking ? (tbReadInt(ctrl, "tb_output_rf", 0) as long) : 0L;
 
     var info as string[] = [
         "§8╔═══ §b§l超临界磁悬浮蒸汽涡轮 §8═══╗",
         "§7 ▸ 诊断状态: " + verxLib.diagnoseStatusLine(ctrl, true),
         "§7 ▸ 当前转子: " + rotorInfo,
-        "§7 ▸ 转子转速: §e" + rpm + " RPM " + verxLib.makeProgressBar(rpmPct, 10) + (rpm >= TurbineConfig.RESONANCE_RPM ? " §6[共振×1.25]" : ""),
+        "§7 ▸ 转子转速: §e" + rpm + " RPM " + verxLib.makeProgressBar(rpmPct, 10) + (hpActive && rpm >= TurbineConfig.RESONANCE_RPM ? " §6[高压共振×1.25]" : ""),
+        "§7 ▸ 低压有效转速: §b" + tbClamp(rpm, 0, TurbineConfig.LP_MAX_RPM) + " RPM",
         "§7 ▸ 轴承润滑: " + lubeInfo,
         "§7 ▸ 当前发电: §a" + (tier > 0 ? tbFormatRF(estRF) : "§80 RF/t") + " §8(封顶 5.00 亿 RF/t)"
     ];
@@ -521,20 +526,17 @@ function tbLimitTickOutput(event as FactoryRecipeTickEvent, isSuperheated as boo
     }
     val tick = ctrl.ticksExisted;
     val sameTick = tbReadInt(ctrl, "tb_output_tick", -1) == tick;
-    val reserved = sameTick ? (tbReadInt(ctrl, "tb_reserved_rf", 0) as long) : 0L;
-    var budgetUsed = reserved;
-    if (!isSuperheated) {
+    var budgetUsed = sameTick ? (tbReadInt(ctrl, "tb_delivered_rf", 0) as long) : 0L;
+    if (!isSuperheated && !sameTick && tbReadInt(ctrl, "tb_hp_last_work_tick", -2) == tick - 1) {
+        // 存档线程顺序若先跑低压，给上一 tick 正常供汽的高压缸留出功率。
         for active in ctrl.activeRecipeList {
-            if (active.registryName == "modularmachinery:tb_hp_superheated_steam" && active.tick < active.totalTick) {
-                val hpRF = tbReadInt(ctrl, "tb_hp_requested_rf", tbCalcCurrentRF(ctrl, true) as int) as long;
-                if (hpRF > budgetUsed) {
-                    budgetUsed = hpRF;
-                }
+            if (!isNull(active) && active.registryName == "modularmachinery:tb_hp_superheated_steam" && active.tick < active.totalTick) {
+                budgetUsed = tbCalcCurrentRF(ctrl, true);
+                break;
             }
         }
     }
-    val requestKey = isSuperheated ? "tb_hp_requested_rf" : "tb_lp_requested_rf";
-    val requested = tbReadInt(ctrl, requestKey, tbCalcCurrentRF(ctrl, isSuperheated) as int) as long;
+    val requested = tbCalcCurrentRF(ctrl, isSuperheated);
     val headroom = TurbineConfig.MAX_RF_PER_TICK - budgetUsed;
     val limited = requested < headroom ? requested : headroom;
     // 32 RF 的整数倍在此功率范围内可经 MMCE 的 float 转换精确表示。
@@ -542,7 +544,6 @@ function tbLimitTickOutput(event as FactoryRecipeTickEvent, isSuperheated as boo
     val data = ctrl.customData;
     val state = data.asMap();
     state["tb_output_tick"] = tick as IData;
-    state["tb_reserved_rf"] = ((reserved + output) as int) as IData;
     state["tb_pending_rf"] = (output as int) as IData;
     if (!sameTick) {
         state["tb_delivered_rf"] = 0 as IData;
@@ -557,96 +558,72 @@ function tbLimitTickOutput(event as FactoryRecipeTickEvent, isSuperheated as boo
     );
 }
 
-function tbRecordTickOutput(ctrl as IMachineController) as void {
+function tbRecordTickOutput(ctrl as IMachineController, driveKey as string) as void {
+    val data = ctrl.customData;
+    val state = data.asMap();
     val delivered = tbReadInt(ctrl, "tb_delivered_rf", 0);
-    tbWriteInt(ctrl, "tb_delivered_rf", delivered + tbReadInt(ctrl, "tb_pending_rf", 0));
+    state["tb_delivered_rf"] = (delivered + tbReadInt(ctrl, "tb_pending_rf", 0)) as IData;
+    state[driveKey] = ctrl.ticksExisted as IData;
+    ctrl.customData = data;
 }
 
-// 高压缸：直吃聚变堆主发电腔产出的 4,000 mB/s 过热蒸汽 → 发电 ×2.0，排出 4,000 mB/s 普通蒸汽
+// 高压缸：只使用磁约束聚变主腔产出的聚变过热蒸汽。
 RecipeBuilder.newBuilder("tb_hp_superheated_steam", TurbineConfig.MACHINE, 20, 10, false)
     .setThreadName(TurbineConfig.T_HP_STEAM)
     .setMaxThreads(1)
     .setParallelized(false)
-    .addFluidInput(<liquid:ic2superheated_steam> * 4000)
-    .addFluidOutput(<liquid:steam> * 4000)
+    .addFluidPerTickInput(<liquid:verx_fusion_steam> * 50000)
+    .addFluidPerTickOutput(<liquid:steam> * 50000)
     .addEnergyPerTickOutput(TurbineConfig.BASE_RF_UNIT)
     .addRecipeTooltip("§6【高压超临界缸 · 聚变堆直连】")
-    .addRecipeTooltip("§7消耗 4,000 mB/s 过热蒸汽（完美匹配磁约束聚变堆主腔产出），发电倍率 §e×2.0")
-    .addRecipeTooltip("§7降温排出 4,000 mB/s 普通蒸汽，可串接低压缸或二号涡轮实现二次余热发电！")
+    .addRecipeTooltip("§7每 tick 消耗 §650,000 mB §7聚变过热蒸汽，与一台聚变主腔匹配，蒸汽倍率 §e×2.0")
+    .addRecipeTooltip("§7每 tick 排出 50,000 mB 普通蒸汽；高压轴速 ≥3,000 RPM 时触发共振 §e×1.25")
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         if (tbReadInt(event.controller, "tb_rotor_tier", 0) <= 0) {
             event.setFailed("请先在转子仓安装涡轮转子");
         }
-    })
-    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
-        val rf = tbCalcCurrentRF(event.controller, true);
-        tbWriteInt(event.controller, "tb_hp_rf_100k", (rf / 100000L) as int);
-        tbWriteInt(event.controller, "tb_hp_start_tick", event.controller.ticksExisted);
-        tbWriteInt(event.controller, "tb_hp_requested_rf", rf as int);
-        val mult = (rf as float) / (TurbineConfig.BASE_RF_UNIT as float);
-        event.factoryRecipeThread.addModifier(
-            "tb_hp_rf_scale",
-            RecipeModifierBuilder.create("modularmachinery:energy", "output", mult, 1, false).build()
-        );
     })
     .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
         tbLimitTickOutput(event, true);
     })
     .addFactoryPostTickHandler(function(event as FactoryRecipeTickEvent) {
-        tbRecordTickOutput(event.controller);
+        tbRecordTickOutput(event.controller, "tb_hp_last_work_tick");
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         val ctrl = event.controller;
-        tbWriteInt(ctrl, "tb_last_hp", 1);
         tbWriteInt(ctrl, "tb_rpm", tbClamp(tbReadInt(ctrl, "tb_rpm", 0) + 240, 0, TurbineConfig.MAX_RPM));
         tbApplyWearAndLube(ctrl, true);
     })
     .build();
 
-// 低压缸：吃 8,000 mB/s 普通蒸汽（匹配聚变水冷模式或高压缸尾气）→ 发电 ×1.0，冷凝回收 4,000 mB/s 水
+// 低压缸：回收普通蒸汽的冷凝水，有效转速限制为 2,400 RPM。
 RecipeBuilder.newBuilder("tb_lp_steam", TurbineConfig.MACHINE, 20, 8, false)
     .setThreadName(TurbineConfig.T_LP_STEAM)
     .setMaxThreads(1)
     .setParallelized(false)
-    .addFluidInput(<liquid:steam> * 8000)
-    .addFluidOutput(<liquid:water> * 4000)
+    .addFluidPerTickInput(<liquid:steam> * 100000)
+    .addFluidPerTickOutput(<liquid:water> * 50000)
     .addEnergyPerTickOutput(TurbineConfig.BASE_RF_UNIT)
     .addRecipeTooltip("§3【低压冷凝缸 · 闭环回水】")
-    .addRecipeTooltip("§7消耗 8,000 mB/s 普通蒸汽（匹配聚变堆水冷产出），发电倍率 §b×1.0")
-    .addRecipeTooltip("§7冷凝回收 4,000 mB/s 水，可直接回输聚变堆水冷端口形成零耗水闭环")
+    .addRecipeTooltip("§7每 tick 消耗 §b100,000 mB §7普通蒸汽，匹配一个水冷回热线程或两台高压缸的尾汽")
+    .addRecipeTooltip("§7每 tick 回收 50,000 mB 水；低压有效转速最高 2,400 RPM")
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         if (tbReadInt(event.controller, "tb_rotor_tier", 0) <= 0) {
             event.setFailed("请先在转子仓安装涡轮转子");
         }
     })
-    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
-        val ctrl = event.controller;
-        var lpRF = tbCalcCurrentRF(ctrl, false);
-        tbWriteInt(ctrl, "tb_lp_requested_rf", lpRF as int);
-        val hpStart = tbReadInt(ctrl, "tb_hp_start_tick", -100);
-        if (ctrl.ticksExisted - hpStart <= 25 && ctrl.ticksExisted >= hpStart) {
-            val hpRF = (tbReadInt(ctrl, "tb_hp_rf_100k", 0) as long) * 100000L;
-            val headroom = TurbineConfig.MAX_RF_PER_TICK - hpRF;
-            if (lpRF > headroom) {
-                lpRF = headroom > 0L ? headroom : 0L;
-            }
-        }
-        val mult = (lpRF as float) / (TurbineConfig.BASE_RF_UNIT as float);
-        event.factoryRecipeThread.addModifier(
-            "tb_lp_rf_scale",
-            RecipeModifierBuilder.create("modularmachinery:energy", "output", mult, 1, false).build()
-        );
-    })
     .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
         tbLimitTickOutput(event, false);
     })
     .addFactoryPostTickHandler(function(event as FactoryRecipeTickEvent) {
-        tbRecordTickOutput(event.controller);
+        tbRecordTickOutput(event.controller, "tb_lp_last_work_tick");
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         val ctrl = event.controller;
-        tbWriteInt(ctrl, "tb_last_hp", 0);
-        tbWriteInt(ctrl, "tb_rpm", tbClamp(tbReadInt(ctrl, "tb_rpm", 0) + 150, 0, TurbineConfig.MAX_RPM));
+        val rpm = tbReadInt(ctrl, "tb_rpm", 0);
+        if (rpm < TurbineConfig.LP_MAX_RPM) {
+            tbWriteInt(ctrl, "tb_rpm", tbClamp(rpm + 150, 0, TurbineConfig.LP_MAX_RPM));
+        }
         tbApplyWearAndLube(ctrl, false);
     })
     .build();

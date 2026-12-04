@@ -10,6 +10,7 @@
 // 平衡机制：
 //   - 基础 100% 全天候等值发电（1 EU = 4 FE），不受昼夜/阴雨衰减
 //   - 通入凛冰流体 <liquid:cryotheum> 自动无缝切换 120% 冷却超频模式，断液平滑回落 100%
+//   - [平衡调整 2026-12-03] 凛冰单张消耗 ×2：T1~T6 = 4 / 10 / 30 / 80 / 200 / 500 mB/t
 //   - 智能数据接口 mode=0 正常收录与发电；mode=1~6 无损取出对应 T1~T6 太阳能板（先扣数后输出，防刷）
 //   - 不接入加速火把升级，杜绝白嫖倍速刷电
 // 注意：本文件注册事件处理器，不加 #loader reloadable，改动后需重启生效。
@@ -295,12 +296,12 @@ function registerVirtualSolarMachine(machineId as string, displayName as string,
     );
 
     // 注册 6 档太阳能（T1 光谱 ~ T6 中子）
-    registerSolarTier(machineId, 1, "vs1", "§7光谱太阳能", "§7§l光谱虚拟阵列", <super_solar_panels:machines:5>,  8192,      32768,      39322,      2,   maxPanels, loadJei);
-    registerSolarTier(machineId, 2, "vs2", "§b质子太阳能", "§b§l质子虚拟阵列", <super_solar_panels:machines:11>, 187500,    750000,     900000,     5,   maxPanels, loadJei);
-    registerSolarTier(machineId, 3, "vs3", "§9奇异太阳能", "§9§l奇异虚拟阵列", <super_solar_panels:machines:6>,  1000000,   4000000,    4800000,    15,  maxPanels, loadJei);
-    registerSolarTier(machineId, 4, "vs4", "§c管理太阳能", "§c§l管理员虚拟阵列", <super_solar_panels:machines:7>,  5000000,   20000000,   24000000,   40,  maxPanels, loadJei);
-    registerSolarTier(machineId, 5, "vs5", "§e光子太阳能", "§e§l光子虚拟阵列", <super_solar_panels:machines:8>,  25000000,  100000000,  120000000,  100, maxPanels, loadJei);
-    registerSolarTier(machineId, 6, "vs6", "§5中子太阳能", "§5§l中子虚拟阵列", <super_solar_panels:machines:9>,  275000000, 1100000000, 1320000000, 250, maxPanels, loadJei);
+    registerSolarTier(machineId, 1, "vs1", "§7光谱太阳能", "§7§l光谱虚拟阵列", <super_solar_panels:machines:5>,  8192,      32768,      39322,      4,     maxPanels, loadJei);
+    registerSolarTier(machineId, 2, "vs2", "§b质子太阳能", "§b§l质子虚拟阵列", <super_solar_panels:machines:11>, 187500,    750000,     900000,     10,    maxPanels, loadJei);
+    registerSolarTier(machineId, 3, "vs3", "§9奇异太阳能", "§9§l奇异虚拟阵列", <super_solar_panels:machines:6>,  1000000,   4000000,    4800000,    30,    maxPanels, loadJei);
+    registerSolarTier(machineId, 4, "vs4", "§c管理太阳能", "§c§l管理员虚拟阵列", <super_solar_panels:machines:7>,  5000000,   20000000,   24000000,   80,    maxPanels, loadJei);
+    registerSolarTier(machineId, 5, "vs5", "§e光子太阳能", "§e§l光子虚拟阵列", <super_solar_panels:machines:8>,  25000000,  100000000,  120000000,  200,   maxPanels, loadJei);
+    registerSolarTier(machineId, 6, "vs6", "§5中子太阳能", "§5§l中子虚拟阵列", <super_solar_panels:machines:9>,  275000000, 1100000000, 1320000000, 500,   maxPanels, loadJei);
 
     // 实时 VerX 科技风 HUD
     MMEvents.onControllerGUIRender(machineId, function(event as ControllerGUIRenderEvent) {

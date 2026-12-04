@@ -324,10 +324,11 @@ RecipeBuilder.newBuilder("lx1111_cool_water", TokamakConfig.MACHINE, 20, 3, fals
     .setThreadName(TokamakConfig.T_COOL)
     .setMaxThreads(1)
     .setParallelized(false)
-    .addFluidInput(<liquid:water> * 4000)
-    .addFluidOutput(<liquid:steam> * 8000)
+    .addFluidPerTickInput(<liquid:water> * 50000)
+    .addFluidPerTickOutput(<liquid:steam> * 100000)
     .addRecipeTooltip("§9【水冷回热模式】")
-    .addRecipeTooltip("§7温度 ≥ 5.2 亿°C 启动，每周期降温 §b-1,500 万°C §7并副产蒸汽")
+    .addRecipeTooltip("§7温度 ≥ 5.2 亿°C 启动，每周期降温 §b-1,500 万°C")
+    .addRecipeTooltip("§7每 tick 消耗 50,000 mB 水，产出 100,000 mB 普通蒸汽，匹配一台低压缸")
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         if (tkReadInt(event.controller, "tk_temp", 0) < 52000) {
             event.setFailed("堆芯温度低于 5.2 亿°C，无需水冷");
@@ -413,13 +414,14 @@ RecipeBuilder.newBuilder(TokamakConfig.POWER_RECIPE, TokamakConfig.MACHINE, Toka
     .setThreadName(TokamakConfig.T_POWER)
     .setMaxThreads(1)
     .setParallelized(false)
+    .addFluidPerTickOutput(<liquid:verx_fusion_steam> * 50000)
     .addEnergyPerTickOutput(TokamakConfig.BASE_RF_TICK)
-    .addFluidOutput(<liquid:ic2superheated_steam> * 4000)
     .addItemOutput(<mekanism:poloniumpellet> * 1).setChance(0.08)
     .addRecipeTooltip("§e【聚变主发电腔】")
     .addRecipeTooltip("§7点火门槛：§a≥ 1.0 亿°C §7| 满效门槛：§6≥ 5.0 亿°C §7| 磁约束：§d≥ 20%")
     .addRecipeTooltip("§7基础输出 §e40M RF/t§7，随温度(×3)、磁约束(×1.5)、凛冰超导(×1.35) 最高动态攀升至 §b243M RF/t")
-    .addRecipeTooltip("§7每周期消耗内部燃料 2,000 点，升温 +1,200 万°C，磁约束微量衰减 -0.5%")
+    .addRecipeTooltip("§7每 tick 产出 §b50,000 mB §7聚变过热蒸汽，匹配一台高压缸")
+    .addRecipeTooltip("§7每个完成的 tick 消耗燃料 100 点；完整周期升温 +1,200 万°C、磁约束 -0.5%")
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         val ctrl = event.controller;
         val temp = tkReadInt(ctrl, "tk_temp", 0);
@@ -445,13 +447,23 @@ RecipeBuilder.newBuilder(TokamakConfig.POWER_RECIPE, TokamakConfig.MACHINE, Toka
         );
     })
     .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
-        if (!tkHasCycleFuel(event.controller, TokamakConfig.FUEL_PER_CYCLE, TokamakConfig.OVERLOAD_RECIPE, TokamakConfig.OVERLOAD_FUEL_PER_CYCLE)) {
+        val ctrl = event.controller;
+        if (tkReadInt(ctrl, "tk_temp", 0) < TokamakConfig.TEMP_IGNITION
+            || tkReadInt(ctrl, "tk_mag", 500) < TokamakConfig.MAG_MIN_RUN) {
+            event.setFailed(false, "堆芯温度或磁约束不足，主腔已暂停供汽");
+            return;
+        }
+        val tickFuel = TokamakConfig.FUEL_PER_CYCLE / TokamakConfig.POWER_DURATION;
+        if (!tkHasCycleFuel(ctrl, tickFuel, TokamakConfig.OVERLOAD_RECIPE, TokamakConfig.OVERLOAD_FUEL_PER_CYCLE)) {
             event.setFailed(false, "内部燃料不足（含并行锻造预留）");
         }
     })
+    .addFactoryPostTickHandler(function(event as FactoryRecipeTickEvent) {
+        // 逐 tick 出汽；完成一次流体和能源处理后结算对应燃料。
+        tkAddFuel(event.controller, -(TokamakConfig.FUEL_PER_CYCLE / TokamakConfig.POWER_DURATION));
+    })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         val ctrl = event.controller;
-        tkAddFuel(ctrl, -TokamakConfig.FUEL_PER_CYCLE);
         tkAddTemp(ctrl, 1200);
         tkAddMag(ctrl, -5);
     })

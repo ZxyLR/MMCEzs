@@ -2,6 +2,12 @@
   "registryname": "lx_jbfyd",
   "mmce_gui_ext": {
     "factoryController": {
+      "playerInventory": {
+        "x": 115,
+        "y": 132,
+        "hotbarX": 115,
+        "hotbarY": 190
+      },
       "backgroundTexture": "modularmachinery:textures/gui/verx_tokamak_factory.png",
       "guiWidth": 420,
       "guiHeight": 213,

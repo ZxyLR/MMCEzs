@@ -1,6 +1,6 @@
 {
   "id": "e_out",
-  "displayName": "§6§l虹穹能源输出仓 §e(1000T)",
+  "displayName": "§6§l虹穹能源输出仓",
   "componentType": "energy",
   "ioType": "output",
   "components": [
@@ -9,8 +9,8 @@
       "io": "output"
     }
   ],
-  "energyCapacity": 1000000000000000,
-  "energyTransfer": 50000000000000,
+  "energyCapacity": 9000000000000000000,
+  "energyTransfer": 9000000000000000000,
   "block": {
     "texture": "modularmachinery:blocks/e_out",
     "material": "iron",
@@ -22,8 +22,8 @@
     "lightLevel": 0.65
   },
   "tips": [
-    "§6容量：§e1,000 T FE §8(1.0 × 10^15 FE)",
-    "§a最大输出速率：§e50 T FE/t",
+    "§6容量：§e9.0 E FE §8(9.0 × 10^18 FE)",
+    "§a最大输出速率：§e9.0 E FE/t",
     "§7适配全包模块化机械的能源输出仓位（含曜冕采能环）",
     "§6虹彩矩阵能量输出界面"
   ],
@@ -66,8 +66,8 @@
         "alpha": 0.95,
         "color": "FFF59E0B",
         "tips": [
-          "§6能量存储：§e{energy.amount_capacity_formatted} FE",
-          "§a最大输出速率：§e{energy.transfer_formatted} FE/t"
+          "§6能量存储上限：§e9.0 E FE",
+          "§a最大输出速率：§e9.0 E FE/t"
         ]
       },
       {
@@ -77,7 +77,7 @@
         "align": "center",
         "scale": 0.9,
         "color": "FFF59E0B",
-        "value": "§6§l虹穹能源输出仓 §e(1000T)"
+        "value": "§6§l虹穹能源输出仓"
       },
       {
         "type": "text",
@@ -86,7 +86,7 @@
         "align": "center",
         "scale": 0.8,
         "color": "FFE2E8F0",
-        "value": "§7储能: §e{energy.amount_capacity_formatted} FE"
+        "value": "§7储能上限: §e9.0 E FE"
       },
       {
         "type": "text",
@@ -95,7 +95,7 @@
         "align": "center",
         "scale": 0.8,
         "color": "FFFDE68A",
-        "value": "§a最大输出: §e{energy.transfer_formatted} FE/t"
+        "value": "§a最大输出: §e9.0 E FE/t"
       },
       {
         "type": "player_inventory",

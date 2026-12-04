@@ -11,7 +11,7 @@
       "customPanels": [
         "main,114,10,296,112"
       ],
-      "specialThreadBackgroundColor": "FFEAF2FF",
+      "specialThreadBackgroundColor": "FFFFF3DC",
       "threadScrollbar": {
         "thumbTexture": "modularmachinery:textures/gui/verx_scroll_thumb.png",
         "thumbTextureWidth": 12,
@@ -93,7 +93,7 @@
           },
           "history": {
             "enabled": true,
-            "samples": 32,
+            "sampleCount": 32,
             "intervalTicks": 4
           },
           "renderer": {
@@ -148,7 +148,13 @@
             "borderColor": "FF38BDF8"
           }
         }
-      ]
+      ],
+      "playerInventory": {
+        "x": 114,
+        "y": 132,
+        "hotbarX": 114,
+        "hotbarY": 190
+      }
     }
   }
 }

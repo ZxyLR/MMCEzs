@@ -1,15 +1,15 @@
 #priority 50
 #loader crafttweaker
 // ============================================================================
-// [终极]通量能源存储高塔 (modular_tower) —— VerX 终局全服电网储能中枢 (单滑块 9 档版)
+// [终极]通量能源存储高塔 (modular_tower) —— VerX 终局全服电网储能中枢 (单滑块 20 档版)
 // ----------------------------------------------------------------------------
 // 核心特性：
-//   1. GUI 内置单滑块同步控制输入与输出速率（rate_tier，0=停机，1~9 档）：
-//      最高 9 档 = 9.2 TRF/t（9,200,000,000,000 RF/t），每降 1 档按 ÷10 严格比例下降
-//      (9.2T -> 920G -> 92G -> 9.2G -> 920M -> 92M -> 9.2M -> 920K -> 92K RF/t)
+//   1. GUI 内置单滑块同步控制输入与输出速率（rate_tier，0=停机，1~20 档）：
+//      最高 20 档 = 460 PRF/t（4.6e17 RF/t = 9.2 ERF/s），每 2 档一个数量级（×3.1623）
+//      (145M -> 460M -> 1.45G -> 4.6G -> ... -> 46P -> 145P -> 460P RF/t)
 //   2. 1 tick 周期；高档能量需求拆为可由 MMCE 精确处理的整数。
-//   3. 原生双 long 大数电容池（energyHi * 10^12 + energyLo），支持 100 PRF ~ 100 ZRF 无溢出。
-//   4. 三核心线程并发（充能 / 放能 / 5 级电容矩阵扩容），全部 9 档出厂即解锁可用。
+//   3. 原生双 long 大数电容池（energyHi * 10^12 + energyLo），出厂 1 PRF，3 级扩容至 1 ZRF 无溢出。
+//   4. 三核心线程并发（充能 / 放能 / 3 级电容矩阵扩容），全部 20 档出厂即解锁可用。
 // ============================================================================
 
 import crafttweaker.data.IData;
@@ -38,37 +38,42 @@ static THREAD_UPGRADE as string   = "§d✦ 电容矩阵扩容";
 // 每 1 单位 energyHi = 1,000,000,000,000 RF (1 TRF)
 static TRF_UNIT as long = 1000000000000L;
 
-// 9 档比例速率表（索引 0=暂停，1..9 按 ×10 递增至约 9.2 TRF/t）。
-// MMCE 2.3.2 的每 tick 能源需求会经过 float；T7~T9 使用最接近的
-// 可精确表示的整数，使配方实际 I/O 与储量账本完全一致。
+// 20 档速率表（索引 0=暂停，1..20 每档 ×3.1623，即每 2 档一个数量级）。
+// 最高 20 档 = 4.6e17 RF/t = 9.2 ERF/s。
+// MMCE 2.3.2 的每 tick 能源需求会经过 float；表内全部取 float 可精确表示值，
+// 使配方实际 I/O 与储量账本逐 tick 完全一致。
 static TIER_RATES as long[] = [
-    0L,                // 0档: 暂停
-    92000L,            // 1档: 92 KRF/t
-    920000L,           // 2档: 920 KRF/t
-    9200000L,          // 3档: 9.2 MRF/t
-    92000000L,         // 4档: 92 MRF/t
-    920000000L,        // 5档: 920 MRF/t
-    9200000000L,       // 6档: 9.2 GRF/t
-    92000002048L,      // 7档: 约 92 GRF/t
-    920000004096L,     // 8档: 约 920 GRF/t
-    9200000303104L     // 9档: 约 9.2 TRF/t
+    0L,                     // 0档: 暂停
+    145464768L,             // 1档: 约 145.5 MRF/t
+    460000000L,             // 2档: 460 MRF/t
+    1454647680L,            // 3档: 约 1.45 GRF/t
+    4600000000L,            // 4档: 4.6 GRF/t
+    14546477056L,           // 5档: 约 14.5 GRF/t
+    46000001024L,           // 6档: 46 GRF/t
+    145464770560L,          // 7档: 约 145 GRF/t
+    460000002048L,          // 8档: 460 GRF/t
+    1454647672832L,         // 9档: 约 1.45 TRF/t
+    4600000151552L,         // 10档: 4.6 TRF/t
+    14546477514752L,        // 11档: 约 14.5 TRF/t
+    46000001515520L,        // 12档: 46 TRF/t
+    145464770953216L,       // 13档: 约 145 TRF/t
+    459999989989376L,       // 14档: 约 460 TRF/t
+    1454647709532160L,      // 15档: 约 1.45 PRF/t
+    4600000168329216L,      // 16档: 4.6 PRF/t
+    14546477632192512L,     // 17档: 约 14.5 PRF/t
+    46000001683292160L,     // 18档: 46 PRF/t
+    145464769879474176L,    // 19档: 约 145 PRF/t
+    459999999653052416L     // 20档: 460 PRF/t = 9.2 ERF/s
 ];
 
 // ============================================================================
-// 一、控制器合成配方（普通控制器 + 集成工厂控制器）
+// 一、控制器合成配方（factory-only）：只注册集成工厂控制器，不再有普通控制器
 // ============================================================================
-recipes.remove(<modularmachinery:modular_tower_controller>);
-recipes.addShaped("verx_r_27_1", <modularmachinery:modular_tower_controller>, [
-    [<avaritia:block_resource:2>, <fluxnetworks:gargantuanfluxstorage>, <avaritia:block_resource:2>],
-    [<avaritia:block_resource:0>, <contenttweaker:meng_hexin>, <avaritia:block_resource:0>],
-    [<fluxnetworks:gargantuanfluxstorage>, <avaritia:resource:5>, <fluxnetworks:gargantuanfluxstorage>]
-]);
-
 recipes.remove(<modularmachinery:modular_tower_factory_controller>);
 recipes.addShaped("verx_modular_tower_factory", <modularmachinery:modular_tower_factory_controller> * 1, [
-    [<modularmachinery:modular_tower_controller>, <contenttweaker:meng_kp1>, null],
-    [null, null, null],
-    [null, null, null]
+    [<avaritia:block_resource:2>, <fluxnetworks:gargantuanfluxstorage>, <avaritia:block_resource:2>],
+    [<avaritia:block_resource:0>, <contenttweaker:meng_hexin>, <avaritia:block_resource:0>],
+    [<fluxnetworks:gargantuanfluxstorage>, <contenttweaker:meng_kp1>, <fluxnetworks:gargantuanfluxstorage>]
 ]);
 
 // ============================================================================
@@ -83,9 +88,9 @@ MachineModifier.addCoreThread(MACHINE_ID, FactoryRecipeThread.createCoreThread(T
 
 // 单一滑块键 rate_tier 同时控制输入与输出速率（兼容 GUI 滑块与可选实体智数接口）
 MachineModifier.addSmartInterfaceType(MACHINE_ID,
-    SmartInterfaceType.create("rate_tier", 5)
+    SmartInterfaceType.create("rate_tier", 10)
         .setHeaderInfo("§b⚡ 充放同步速率滑块 (rate_tier)")
-        .setValueInfo("§70=暂停 | 1~9档按 10× 比例递增，9档=9.2 TRF/t")
+        .setValueInfo("§70=暂停 | 1~20档按 3.16× 递增（两档一个数量级），20档=9.2 ERF/s")
         .setFooterInfo("§8集成控制器右下角的滑块优先，统一调节充放速率")
         .setNotEqualMessage("§b能源速率档位已更新")
 );
@@ -94,23 +99,19 @@ MachineModifier.addSmartInterfaceType(MACHINE_ID,
 // 三、工具函数：读取单滑块档位 / 电容容量表 / 电量格式化
 // ============================================================================
 function getCapHiByLevel(level as int) as long {
-    // 单位：TRF (10^12 RF)，适配最高 9.2 TRF/t 终局吞吐
-    // Lv0(默认):   100,000 TRF         = 100 PRF
-    // Lv1:         1,000,000 TRF       = 1 ERF
-    // Lv2:         10,000,000 TRF      = 10 ERF
-    // Lv3:         100,000,000 TRF     = 100 ERF
-    // Lv4:         1,000,000,000 TRF   = 1 ZRF
-    // Lv5(终极):   100,000,000,000 TRF = 100 ZRF
-    if (level <= 0) { return 100000L; }
-    if (level == 1) { return 1000000L; }
-    if (level == 2) { return 10000000L; }
-    if (level == 3) { return 100000000L; }
-    if (level == 4) { return 1000000000L; }
-    return 100000000000L;
+    // 单位：TRF (10^12 RF)
+    //     1,000 TRF         = 1.0 PRF     （Lv.0 出厂）
+    //   100,000 TRF         = 100.0 PRF   （Lv.1）
+    // 1,000,000 TRF         = 1.0 ERF     （Lv.2）
+    // 1,000,000,000 TRF     = 1.0 ZRF     （Lv.3 · 终局）
+    if (level <= 0) { return 1000L; }
+    if (level == 1) { return 100000L; }
+    if (level == 2) { return 1000000L; }
+    return 1000000000L;
 }
 
 function getRateTier(ctrl as IMachineController) as int {
-    var v = 5;
+    var v = 10;
     // 与 mmceguiext 滑块使用相同的读取优先级。
     val selected = ctrl.customData.asMap()["rate_tier"];
     if (!isNull(selected)) {
@@ -122,21 +123,32 @@ function getRateTier(ctrl as IMachineController) as int {
         }
     }
     if (v < 0) { v = 0; }
-    if (v > 9) { v = 9; }
+    if (v > 20) { v = 20; }
     return v;
 }
 
 function formatTierRate(tier as int) as string {
     if (tier <= 0) { return "0 RF/t (暂停)"; }
-    if (tier == 1) { return "92 KRF/t"; }
-    if (tier == 2) { return "920 KRF/t"; }
-    if (tier == 3) { return "9.2 MRF/t"; }
-    if (tier == 4) { return "92 MRF/t"; }
-    if (tier == 5) { return "920 MRF/t"; }
-    if (tier == 6) { return "9.2 GRF/t"; }
-    if (tier == 7) { return "92 GRF/t"; }
-    if (tier == 8) { return "920 GRF/t"; }
-    return "9.2 TRF/t";
+    if (tier == 1) { return "145.5 MRF/t"; }
+    if (tier == 2) { return "460 MRF/t"; }
+    if (tier == 3) { return "1.45 GRF/t"; }
+    if (tier == 4) { return "4.6 GRF/t"; }
+    if (tier == 5) { return "14.5 GRF/t"; }
+    if (tier == 6) { return "46 GRF/t"; }
+    if (tier == 7) { return "145 GRF/t"; }
+    if (tier == 8) { return "460 GRF/t"; }
+    if (tier == 9) { return "1.45 TRF/t"; }
+    if (tier == 10) { return "4.6 TRF/t"; }
+    if (tier == 11) { return "14.5 TRF/t"; }
+    if (tier == 12) { return "46 TRF/t"; }
+    if (tier == 13) { return "145 TRF/t"; }
+    if (tier == 14) { return "460 TRF/t"; }
+    if (tier == 15) { return "1.45 PRF/t"; }
+    if (tier == 16) { return "4.6 PRF/t"; }
+    if (tier == 17) { return "14.5 PRF/t"; }
+    if (tier == 18) { return "46 PRF/t"; }
+    if (tier == 19) { return "145 PRF/t"; }
+    return "460 PRF/t (9.2 ERF/s)";
 }
 
 function formatEnergyPair(hi as long, lo as long) as string {
@@ -175,7 +187,9 @@ function syncFillPermille(ctrl as IMachineController) as void {
     val map = data.asMap();
     val hi = isNull(map["energyHi"]) ? 0L : map["energyHi"].asLong();
     val lo = isNull(map["energyLo"]) ? 0L : map["energyLo"].asLong();
-    val lv = isNull(map["capLevel"]) ? 0 : map["capLevel"].asInt();
+    var lv = isNull(map["capLevel"]) ? 0 : map["capLevel"].asInt();
+    if (lv < 0) { lv = 0; }
+    if (lv > 3) { lv = 3; }
     val capHi = getCapHiByLevel(lv);
     // 各级容量均为 1000 TRF 的整数倍，低位不会改变整千分位。
     var pct = 0;
@@ -210,7 +224,7 @@ MMEvents.onMachinePostTick(MACHINE_ID, function(event as MachineTickEvent) {
 });
 
 // ============================================================================
-// 四、批量注册 9 档充能 & 9 档放能配方（由同一滑块 rate_tier 同步控制）
+// 四、批量注册 20 档充能 & 20 档放能配方（由同一滑块 rate_tier 同步控制）
 // ============================================================================
 function towerCanCharge(ctrl as IMachineController, rate as long) as bool {
     val map = ctrl.customData.asMap();
@@ -254,7 +268,7 @@ function registerTowerRateTier(tier as int) as void {
     val rateLo = rate % TRF_UNIT;
 
     val charge = RecipeBuilder.newBuilder("modular_tower_charge_t" ~ tier, MACHINE_ID, 1)
-        .setLoadJEI(tier == 9)
+        .setLoadJEI(tier == 20)
         .setParallelized(false)
         .setThreadName(THREAD_CHARGE)
         .addEnergyPerTickInput(rate);
@@ -305,7 +319,7 @@ function registerTowerRateTier(tier as int) as void {
         .build();
 
     val discharge = RecipeBuilder.newBuilder("modular_tower_discharge_t" ~ tier, MACHINE_ID, 1)
-        .setLoadJEI(tier == 9)
+        .setLoadJEI(tier == 20)
         .setParallelized(false)
         .setThreadName(THREAD_DISCHARGE)
         .addEnergyPerTickOutput(rate);
@@ -360,7 +374,7 @@ function registerTowerRateTier(tier as int) as void {
             val ctrl = event.controller;
             val reserved = ctrl.customData.asMap()["towerDischargeTier"];
             if (isNull(reserved) || reserved.asInt() != tier) {
-                event.setFailed(true, "§7放能未扣款，请等待重新检查");
+                event.setFailed(true, "§7放能未扣减，请等待重新检查");
                 return;
             }
             if (getRateTier(ctrl) == 0) {
@@ -380,133 +394,53 @@ function registerTowerRateTier(tier as int) as void {
 }
 
 var t = 1;
-while (t <= 9) {
+while (t <= 20) {
     registerTowerRateTier(t);
     t += 1;
 }
 
 // ============================================================================
-// 五、核心线程 3：5 级电容矩阵扩容（100 PRF -> 100 ZRF）
+// 五、核心线程 3：3 级电容矩阵扩容（Lv.1 → Lv.3，1 PRF 起步到 1 ZRF）
 // ============================================================================
-RecipeBuilder.newBuilder("modular_tower_cap_up_1", MACHINE_ID, 100)
-    .setParallelized(false)
-    .setThreadName(THREAD_UPGRADE)
-    .addItemInput(<fluxnetworks:gargantuanfluxstorage> * 4)
-    .addItemInput(<avaritia:block_resource:0> * 4)
-    .addRecipeTooltip("§d电容矩阵扩容 Lv.1：储能上限升至 §b1.0 ERF")
-    .addPreCheckHandler(function(event as RecipeCheckEvent) {
+function registerTowerCapUpgrade(
+    targetLv as int, ticks as int,
+    redstoneCnt as int, draconiumCnt as int, awakenedCnt as int,
+    stabilizerCnt as int, fluxStorageCnt as int, tip as string
+) as void {
+    val reqLv = targetLv - 1;
+    val b = RecipeBuilder.newBuilder("modular_tower_cap_up_" ~ targetLv, MACHINE_ID, ticks)
+        .setParallelized(false)
+        .setThreadName(THREAD_UPGRADE)
+        .addRecipeTooltip(tip);
+    if (redstoneCnt > 0)    { b.addItemInput(<minecraft:redstone_block> * redstoneCnt); }
+    if (draconiumCnt > 0)   { b.addItemInput(<draconicevolution:draconium_block> * draconiumCnt); }
+    if (awakenedCnt > 0)    { b.addItemInput(<draconicevolution:draconic_block> * awakenedCnt); }
+    if (stabilizerCnt > 0)  { b.addItemInput(<draconicevolution:particle_generator:2> * stabilizerCnt); }
+    if (fluxStorageCnt > 0) { b.addItemInput(<fluxnetworks:gargantuanfluxstorage> * fluxStorageCnt); }
+    b.addPreCheckHandler(function(event as RecipeCheckEvent) {
         if (!verxLib.isFactoryCtrl(event.controller)) {
             event.setFailed("§e请先升级为集成控制器");
             return;
         }
         val lv = isNull(event.controller.customData.asMap()["capLevel"]) ? 0 : event.controller.customData.asMap()["capLevel"].asInt();
-        if (lv != 0) { event.setFailed("§7需当前为 Lv.0 才可执行 Lv.1 扩容"); }
+        if (lv != reqLv) {
+            event.setFailed(reqLv == 0 ? "§7当前已完成 Lv.1 或更高扩容" : "§7需先完成 Lv." ~ reqLv ~ " 扩容");
+        }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         val data = event.controller.customData;
         val map = data.asMap();
-        map["capLevel"] = 1 as IData;
+        map["capLevel"] = targetLv as IData;
         map["towerEnergyChangeTick"] = event.controller.ticksExisted as IData;
         event.controller.customData = data;
         syncFillPermille(event.controller);
     })
     .build();
+}
 
-RecipeBuilder.newBuilder("modular_tower_cap_up_2", MACHINE_ID, 120)
-    .setParallelized(false)
-    .setThreadName(THREAD_UPGRADE)
-    .addItemInput(<fluxnetworks:gargantuanfluxstorage> * 8)
-    .addItemInput(<avaritia:block_resource:0> * 8)
-    .addRecipeTooltip("§d电容矩阵扩容 Lv.2：储能上限升至 §b10.0 ERF")
-    .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        if (!verxLib.isFactoryCtrl(event.controller)) {
-            event.setFailed("§e请先升级为集成控制器");
-            return;
-        }
-        val lv = isNull(event.controller.customData.asMap()["capLevel"]) ? 0 : event.controller.customData.asMap()["capLevel"].asInt();
-        if (lv != 1) { event.setFailed("§7需先完成 Lv.1 扩容"); }
-    })
-    .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val data = event.controller.customData;
-        val map = data.asMap();
-        map["capLevel"] = 2 as IData;
-        map["towerEnergyChangeTick"] = event.controller.ticksExisted as IData;
-        event.controller.customData = data;
-        syncFillPermille(event.controller);
-    })
-    .build();
-
-RecipeBuilder.newBuilder("modular_tower_cap_up_3", MACHINE_ID, 140)
-    .setParallelized(false)
-    .setThreadName(THREAD_UPGRADE)
-    .addItemInput(<fluxnetworks:gargantuanfluxstorage> * 16)
-    .addItemInput(<avaritia:block_resource:2> * 4)
-    .addRecipeTooltip("§d电容矩阵扩容 Lv.3：储能上限升至 §b100.0 ERF")
-    .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        if (!verxLib.isFactoryCtrl(event.controller)) {
-            event.setFailed("§e请先升级为集成控制器");
-            return;
-        }
-        val lv = isNull(event.controller.customData.asMap()["capLevel"]) ? 0 : event.controller.customData.asMap()["capLevel"].asInt();
-        if (lv != 2) { event.setFailed("§7需先完成 Lv.2 扩容"); }
-    })
-    .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val data = event.controller.customData;
-        val map = data.asMap();
-        map["capLevel"] = 3 as IData;
-        map["towerEnergyChangeTick"] = event.controller.ticksExisted as IData;
-        event.controller.customData = data;
-        syncFillPermille(event.controller);
-    })
-    .build();
-
-RecipeBuilder.newBuilder("modular_tower_cap_up_4", MACHINE_ID, 160)
-    .setParallelized(false)
-    .setThreadName(THREAD_UPGRADE)
-    .addItemInput(<fluxnetworks:gargantuanfluxstorage> * 32)
-    .addItemInput(<avaritia:resource:5> * 2)
-    .addRecipeTooltip("§d电容矩阵扩容 Lv.4：储能上限升至 §61.0 ZRF")
-    .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        if (!verxLib.isFactoryCtrl(event.controller)) {
-            event.setFailed("§e请先升级为集成控制器");
-            return;
-        }
-        val lv = isNull(event.controller.customData.asMap()["capLevel"]) ? 0 : event.controller.customData.asMap()["capLevel"].asInt();
-        if (lv != 3) { event.setFailed("§7需先完成 Lv.3 扩容"); }
-    })
-    .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val data = event.controller.customData;
-        val map = data.asMap();
-        map["capLevel"] = 4 as IData;
-        map["towerEnergyChangeTick"] = event.controller.ticksExisted as IData;
-        event.controller.customData = data;
-        syncFillPermille(event.controller);
-    })
-    .build();
-
-RecipeBuilder.newBuilder("modular_tower_cap_up_5", MACHINE_ID, 200)
-    .setParallelized(false)
-    .setThreadName(THREAD_UPGRADE)
-    .addItemInput(<fluxnetworks:gargantuanfluxstorage> * 64)
-    .addItemInput(<avaritia:block_resource:1> * 2)
-    .addRecipeTooltip("§6§l终极电容矩阵 Lv.5：储能上限跃升至 §c100.0 ZRF")
-    .addPreCheckHandler(function(event as RecipeCheckEvent) {
-        if (!verxLib.isFactoryCtrl(event.controller)) {
-            event.setFailed("§e请先升级为集成控制器");
-            return;
-        }
-        val lv = isNull(event.controller.customData.asMap()["capLevel"]) ? 0 : event.controller.customData.asMap()["capLevel"].asInt();
-        if (lv != 4) { event.setFailed("§7需先完成 Lv.4 扩容"); }
-    })
-    .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val data = event.controller.customData;
-        val map = data.asMap();
-        map["capLevel"] = 5 as IData;
-        map["towerEnergyChangeTick"] = event.controller.ticksExisted as IData;
-        event.controller.customData = data;
-        syncFillPermille(event.controller);
-    })
-    .build();
+registerTowerCapUpgrade(1, 140, 7800, 15000,   128, 36, 64, "§d储能上限升至 §b100.0 PRF");
+registerTowerCapUpgrade(2, 180, 15250,  60000,   512,  36, 256, "§d储能上限升至 §b1.0 ERF");
+registerTowerCapUpgrade(3, 240, 31000, 120000, 2048,  36, 1024, "§d储能上限跃升至 §c1.0 ZRF");
 
 // ============================================================================
 // 六、实时中文 HUD 监控面板
@@ -514,13 +448,15 @@ RecipeBuilder.newBuilder("modular_tower_cap_up_5", MACHINE_ID, 200)
 MMEvents.onControllerGUIRender(MACHINE_ID, function(event as ControllerGUIRenderEvent) {
     val ctrl = event.controller;
     if (!verxLib.isFactoryCtrl(ctrl)) {
-        event.extraInfo = ["§b§l◈ 通量能源存储高塔", "§e使用梦想卡片升级为集成控制器"];
+        event.extraInfo = ["§b§l◈ 通量能源存储高塔"];
         return;
     }
     val map = ctrl.customData.asMap();
     val hi = isNull(map["energyHi"]) ? 0L : map["energyHi"].asLong();
     val lo = isNull(map["energyLo"]) ? 0L : map["energyLo"].asLong();
-    val lv = isNull(map["capLevel"]) ? 0 : map["capLevel"].asInt();
+    var lv = isNull(map["capLevel"]) ? 0 : map["capLevel"].asInt();
+    if (lv < 0) { lv = 0; }
+    if (lv > 3) { lv = 3; }
     val capHi = getCapHiByLevel(lv);
     val rTier = getRateTier(ctrl);
     val pctPermille = isNull(map["energyFillPct"]) ? 0 : map["energyFillPct"].asInt();
@@ -543,9 +479,9 @@ MMEvents.onControllerGUIRender(MACHINE_ID, function(event as ControllerGUIRender
     event.extraInfo = [
         "§b§l◈ 通量能源存储高塔",
         "§7诊断: " ~ verxLib.diagnoseStatusLine(ctrl, true),
-        "§7当前储量: §e" ~ formatEnergyPair(hi, lo) ~ " §8/ §b" ~ formatEnergyPair(capHi, 0L) ~ " §8(§dLv." ~ lv ~ "§8)",
+        "§7当前储量: §e" ~ formatEnergyPair(hi, lo) ~ " §8/ §b" ~ formatEnergyPair(capHi, 0L) ~ " §8(§dLv." ~ lv ~ "/3§8)",
         bar,
         "§b同步档位: §fT" ~ rTier ~ " §8| §7吞吐: §e" ~ formatTierRate(rTier),
-        "§8右下滑块 · 0 暂停 / 9 满速"
+        "§8右下滑块 · 0 暂停 / 20 满速"
     ];
 });

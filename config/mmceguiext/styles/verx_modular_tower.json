@@ -2,6 +2,12 @@
   "registryname": "modular_tower",
   "mmce_gui_ext": {
     "factoryController": {
+      "playerInventory": {
+        "x": 114,
+        "y": 132,
+        "hotbarX": 114,
+        "hotbarY": 190
+      },
       "backgroundTexture": "modularmachinery:textures/gui/verx_modular_tower_factory.png",
       "guiWidth": 420,
       "guiHeight": 213,
@@ -31,13 +37,13 @@
           "scale": 0.72
         },
         {
-          "value": "§b充放速率 §7(0~9)",
+          "value": "§b充放速率 §7(0~20)",
           "x": 342,
           "y": 143,
           "scale": 0.62
         },
         {
-          "value": "§7储量 §8/ §e9.2T/t",
+          "value": "§7储量 §8/ §e9.2E/s",
           "x": 342,
           "y": 170,
           "scale": 0.6
@@ -58,9 +64,9 @@
           "height": 10,
           "key": "rate_tier",
           "min": 0,
-          "max": 9,
+          "max": 20,
           "step": 1,
-          "initialValue": 5,
+          "initialValue": 10,
           "direction": "horizontal",
           "trackColor": "FF0E1B30",
           "fillColor": "FF38BDF8",

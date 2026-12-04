@@ -14,6 +14,8 @@ import mods.modularmachinery.FactoryRecipeThread;
 import mods.modularmachinery.ActiveMachineRecipe;
 import mods.modularmachinery.MMEvents;
 import mods.modularmachinery.ControllerGUIRenderEvent;
+import crafttweaker.item.IIngredient;
+import crafttweaker.item.IItemStack;
 
 
 // §l§5环聚矩阵MKII集成控制器
@@ -206,3 +208,94 @@ RecipeBuilder.newBuilder("jhjz_9", "jhjz", 20)        //充能龙块
     })
     .setMaxThreads(1)
     .build();
+
+// 能量水晶升级：每批保留八个对应等级的注入器，聚合核心和材料按并行数消耗。
+function registerEnergyCrystalUpgrade(recipeName as string, previous as IItemStack, result as IItemStack,
+    energyPerTick as long, materials as IIngredient[],
+    injector as IItemStack = <draconicevolution:crafting_injector:3>) as void {
+    RecipeBuilder.newBuilder(recipeName, "jhjz", 20)
+        .addEnergyPerTickInput(energyPerTick)
+        .addItemInput(injector * 8).setChance(0.0).setParallelizeUnaffected(true)
+        .addItemInput(previous)
+        .addItemInputs(materials)
+        .addItemOutput(result)
+        .addPreCheckHandler(function(event as RecipeCheckEvent) {
+            verxParallel.sync(event.controller, event.activeRecipe, "jhjz");
+        })
+        .setMaxThreads(1)
+        .build();
+}
+
+// 混沌级：102,400,000 RF / 个
+val chaosCrystalMaterials as IIngredient[] = [
+    <draconicevolution:chaotic_core> * 2,
+    <draconicevolution:chaos_shard> * 2,
+    <draconicevolution:draconic_ingot> * 4
+];
+registerEnergyCrystalUpgrade("jhjz_crystal_relay_chaos",
+    <draconicevolution:energy_crystal:2>, <techadditions:energy_crystal_pro:0>,
+    5120000, chaosCrystalMaterials);
+registerEnergyCrystalUpgrade("jhjz_crystal_io_chaos",
+    <draconicevolution:energy_crystal:5>, <techadditions:energy_crystal_pro:3>,
+    5120000, chaosCrystalMaterials);
+registerEnergyCrystalUpgrade("jhjz_crystal_wireless_chaos",
+    <draconicevolution:energy_crystal:8>, <techadditions:energy_crystal_pro:6>,
+    5120000, chaosCrystalMaterials);
+
+// 星核级：512,000,000 RF / 个
+val stellarCrystalMaterials as IIngredient[] = [
+    <contenttweaker:bs9>,
+    <contenttweaker:star_limpid_ingot> * 2,
+    <contenttweaker:star_limpid_shard> * 3,
+    <draconicevolution:chaotic_core> * 2
+];
+registerEnergyCrystalUpgrade("jhjz_crystal_relay_stellar",
+    <techadditions:energy_crystal_pro:0>, <techadditions:energy_crystal_pro:1>,
+    25600000, stellarCrystalMaterials);
+registerEnergyCrystalUpgrade("jhjz_crystal_io_stellar",
+    <techadditions:energy_crystal_pro:3>, <techadditions:energy_crystal_pro:4>,
+    25600000, stellarCrystalMaterials);
+registerEnergyCrystalUpgrade("jhjz_crystal_wireless_stellar",
+    <techadditions:energy_crystal_pro:6>, <techadditions:energy_crystal_pro:7>,
+    25600000, stellarCrystalMaterials);
+
+// 寰宇级：2,048,000,000 RF / 个
+val cosmicCrystalMaterials as IIngredient[] = [
+    <contenttweaker:hx1>,
+    <avaritia:resource:5> * 2,
+    <avaritia:resource:6> * 2,
+    <contenttweaker:star_limpid_ingot> * 3
+];
+registerEnergyCrystalUpgrade("jhjz_crystal_relay_cosmic",
+    <techadditions:energy_crystal_pro:1>, <techadditions:energy_crystal_pro:2>,
+    102400000, cosmicCrystalMaterials);
+registerEnergyCrystalUpgrade("jhjz_crystal_io_cosmic",
+    <techadditions:energy_crystal_pro:4>, <techadditions:energy_crystal_pro:5>,
+    102400000, cosmicCrystalMaterials);
+registerEnergyCrystalUpgrade("jhjz_crystal_wireless_cosmic",
+    <techadditions:energy_crystal_pro:7>, <techadditions:energy_crystal_pro:8>,
+    102400000, cosmicCrystalMaterials);
+
+// 龙辉晶体：与龙研聚合使用相同的材料和单件基础总耗能。
+registerEnergyCrystalUpgrade("jhjz_radiance_draconic",
+    <contenttweaker:xhsj1>, <contenttweaker:xhsj7>, 512000, [
+        <draconicevolution:dragon_heart>,
+        <draconicevolution:wyvern_core>,
+        <draconicevolution:draconic_core> * 2,
+        <draconicevolution:draconium_ingot> * 4
+    ], <draconicevolution:crafting_injector:1>);
+
+registerEnergyCrystalUpgrade("jhjz_radiance_awakened",
+    <contenttweaker:xhsj7>, <contenttweaker:xhsj8>, 5120000, [
+        <contenttweaker:xhsj1> * 2,
+        <draconicevolution:awakened_core> * 2,
+        <contenttweaker:item182> * 4
+    ], <draconicevolution:crafting_injector:2>);
+
+registerEnergyCrystalUpgrade("jhjz_radiance_chaotic",
+    <contenttweaker:xhsj8>, <contenttweaker:xhsj9>, 51200000, [
+        <conarm:polishing_kit>.withTag({Material: "chaotic_metal"}) * 4,
+        <draconicevolution:chaotic_core> * 2,
+        <draconicevolution:chaos_shard>,
+        <tconevo:metal:10>
+    ], <draconicevolution:crafting_injector:3>);

@@ -139,6 +139,7 @@ val TORCH_MACHINES as string[] = [
     "lx_cqyjs",
     "lx_dragonsoul_furnace",
     "lx_fsj",
+    "lx_fsj_mk2",
     "lx_gdkc",
     "lx_gjdl",
     "lx_gnyjz",

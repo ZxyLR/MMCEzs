@@ -4,6 +4,7 @@
   "requires-blueprint": false,
   "color": "38BDF8",
   "has-factory": true,
+  "factory-only": true,
   "parts": [
     {
       "x": 0,
@@ -37,6 +38,8 @@
       "elements": [
         "avaritia:block_resource@0",
         "modularmachinery:blockinputbus",
+        "modularmachinery:blockmepatternprovider",
+        "mmce_complement:me_pattern_provider_ii",
         "modularmachinery:blockmeiteminputbus",
         "mmce_complement:me_item_inventory_input_bus",
         "mmce_complement:input_assembly_hatch"

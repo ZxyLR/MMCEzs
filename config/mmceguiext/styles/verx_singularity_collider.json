@@ -2,6 +2,12 @@
   "registryname": "singularity_collider",
   "mmce_gui_ext": {
     "factoryController": {
+      "playerInventory": {
+        "x": 113,
+        "y": 131,
+        "hotbarX": 113,
+        "hotbarY": 189
+      },
       "backgroundTexture": "modularmachinery:textures/gui/verx_singularity_collider_factory.png",
       "guiWidth": 420,
       "guiHeight": 213,

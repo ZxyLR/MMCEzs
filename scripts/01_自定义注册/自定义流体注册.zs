@@ -18,6 +18,11 @@ RegFluidSimplified("stellar_core_plasma_liquid", 0xFFFFFF, false);
 RegFluidSimplified("molten_supercritical_infinity_liquid", 0xFFFFFF, false);
 RegFluidSimplified("lt3_liquid", 0xFFFFFF, false);
 
+// 磁约束聚变主腔专用工质，使用 ContentTweaker 自带流体贴图。
+val fusionSteam as Fluid = VanillaFactory.createFluid("verx_fusion_steam", 0x9ADDFE);
+fusionSteam.gaseous = true;
+fusionSteam.register();
+
 function Fluidcreate(regName as string, color as int, applyColorEffect as bool) {    
     var fluid as Fluid = VanillaFactory.createFluid(regName, color);    
     fluid.colorize = applyColorEffect;    

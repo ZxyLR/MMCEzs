@@ -53,7 +53,6 @@ RecipeBuilder.newBuilder("cqyjs_star_limpid_shard", MACHINE, 400)
     .requireResearch("Research_VOID_CORE")
     .requireComputationPoint(128.0F)
     .addEnergyPerTickInput(10000000)
-    .addItemInput(<avaritia:resource:6> * 16)
     .addItemInput(<contenttweaker:item4> * 16)
     .addItemInput(<contenttweaker:mlhx3> * 8)
     .addItemInput(<avaritia:block_resource:0> * 8)
@@ -61,7 +60,7 @@ RecipeBuilder.newBuilder("cqyjs_star_limpid_shard", MACHINE, 400)
     .addItemOutput(<contenttweaker:star_limpid_shard> * 4)
     .setThreadName("§b苍穹科研")
     .setMaxThreads(1)
-    .addRecipeTooltip("§9苍穹 T2：§7星辉液淬炼无尽与魔力核心析出星洌碎晶")
+    .addRecipeTooltip("§9苍穹 T2：§7星辉液淬炼魔力核心与中子态素块，析出星洌碎晶")
     .build();
 
 // ── T2 · 星洌锭 ──
@@ -71,13 +70,12 @@ RecipeBuilder.newBuilder("cqyjs_star_limpid_ingot", MACHINE, 400)
     .addEnergyPerTickInput(15000000)
     .addItemInput(<contenttweaker:star_limpid_shard> * 8)
     .addItemInput(<tconevo:metal_block:2> * 4)
-    .addItemInput(<avaritia:block_resource:1> * 2)
     .addItemInput(<contenttweaker:item116> * 16)
     .addFluidInput(<liquid:stellar_core_plasma_liquid> * 32000)
     .addItemOutput(<contenttweaker:star_limpid_ingot> * 2)
     .setThreadName("§b苍穹科研")
     .setMaxThreads(1)
-    .addRecipeTooltip("§9苍穹 T2：§7以星核等离子体熔锻星洌碎晶与无尽块")
+    .addRecipeTooltip("§9苍穹 T2：§7以星核等离子体熔锻星洌碎晶与混沌金属块")
     .build();
 
 // ── T2 · 原初星核 ──
@@ -138,7 +136,7 @@ RecipeBuilder.newBuilder("cqyjs_hx1", MACHINE, 600)
     .addItemInput(<contenttweaker:bs9> * 2)
     .addItemInput(<contenttweaker:fusion_void_crystal_spire> * 4)
     .addItemInput(<contenttweaker:jn3> * 1)
-    .addItemInput(<avaritia:block_resource:1> * 4)
+    .addItemInput(<contenttweaker:ycnbs2> * 4)
     .addFluidInput(<liquid:neutron> * 64000)
     .addItemOutput(<contenttweaker:hx1> * 1)
     .setThreadName("§b苍穹科研")
@@ -204,7 +202,7 @@ RecipeBuilder.newBuilder("cqyjs_hengxmk3_controller", MACHINE, 400)
     .addRecipeTooltip("§6苍穹高阶制造：§f融合四座恒星熔炼场 MK2 与双星核，铸造「恒星熔炼厂 MK3」控制器")
     .build();
 
-// ── 苍穹高阶制造 · 虹穹能源输入仓 (1000T容量 / 50T输入) ──
+// ── 苍穹高阶制造 · 虹穹能源输入仓 (9E容量 / 9E输入) ──
 RecipeBuilder.newBuilder("cqyjs_e_in", MACHINE, 300)
     .requireResearch("Research_VOID_CORE")
     .requireComputationPoint(128.0F)
@@ -218,10 +216,10 @@ RecipeBuilder.newBuilder("cqyjs_e_in", MACHINE, 300)
     .addItemOutput(<mmceguiext:e_in> * 1)
     .setThreadName("§b苍穹科研")
     .setMaxThreads(1)
-    .addRecipeTooltip("§b§l终局能源输入仓：§f1,000 T 容量 / 50 T FE/t 输入，适配全包能源输入仓位")
+    .addRecipeTooltip("§b§l终局能源输入仓：§f9.0 E 容量 / 9.0 E FE/t 输入，适配全包能源输入仓位")
     .build();
 
-// ── 苍穹高阶制造 · 虹穹能源输出仓 (1000T容量 / 50T输出) ──
+// ── 苍穹高阶制造 · 虹穹能源输出仓 (9E容量 / 9E输出) ──
 RecipeBuilder.newBuilder("cqyjs_e_out", MACHINE, 300)
     .requireResearch("Research_VOID_CORE")
     .requireComputationPoint(128.0F)
@@ -235,7 +233,7 @@ RecipeBuilder.newBuilder("cqyjs_e_out", MACHINE, 300)
     .addItemOutput(<mmceguiext:e_out> * 1)
     .setThreadName("§b苍穹科研")
     .setMaxThreads(1)
-    .addRecipeTooltip("§6§l终局能源输出仓：§f1,000 T 容量 / 50 T FE/t 输出，适配全包能源输出仓位")
+    .addRecipeTooltip("§6§l终局能源输出仓：§f9.0 E 容量 / 9.0 E FE/t 输出，适配全包能源输出仓位")
     .build();
 
 // ── 苍穹高阶制造 · 奇点对撞器集成控制器 ──

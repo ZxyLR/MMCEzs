@@ -187,42 +187,10 @@ RecipeBuilder.newBuilder("lyjhy_" + counter, MACHINE, 400)
     .build();
 counter += 1;
 
-
-// ===================== 待启用：混沌材料 =====================
-//RecipeBuilder.newBuilder("lyjhy_chaotic_plate", MACHINE, 600)
-//    .addEnergyPerTickInput(500000)
-//    .addItemOutput(<tconstruct:large_plate>.withTag({Material: "chaotic_metal"}) * 4)
-//    .setThreadName("§5龙研聚合")
-//    .setMaxThreads(1)
-//    .addRecipeTooltip("§c混沌大板")
-//    .build();
-//RecipeBuilder.newBuilder("lyjhy_chaotic_pick_head", MACHINE, 600)
-//    .addEnergyPerTickInput(500000)
-//    .addItemOutput(<tconstruct:pick_head>.withTag({Material: "chaotic_metal"}) * 4)
-//    .setThreadName("§5龙研聚合")
-//    .setMaxThreads(1)
-//    .addRecipeTooltip("§c混沌镐头")
-//    .build();
-//RecipeBuilder.newBuilder("lyjhy_chaotic_axe_head", MACHINE, 600)
-//    .addEnergyPerTickInput(500000)
-//    .addItemOutput(<tconstruct:axe_head>.withTag({Material: "chaotic_metal"}) * 4)
-//    .setThreadName("§5龙研聚合")
-//    .setMaxThreads(1)
-//    .addRecipeTooltip("§c混沌斧刃")
-//    .build();
-//RecipeBuilder.newBuilder("lyjhy_chaotic_sword_blade", MACHINE, 600)
-//    .addEnergyPerTickInput(500000)
-//    .addItemOutput(<tconstruct:sword_blade>.withTag({Material: "chaotic_metal"}) * 4)
-//    .setThreadName("§5龙研聚合")
-//    .setMaxThreads(1)
-//    .addRecipeTooltip("§c混沌剑刃")
-//    .build();
-
 // ===================== 四相龙脉枢纽集成控制器 =====================
 RecipeBuilder.newBuilder("lyjhy_dragonvein_hub", MACHINE, 600)
     .addEnergyPerTickInput(2000000)
     .addItemInput(<contenttweaker:lx1> * 2)
-    .addItemInput(<contenttweaker:nls8> * 2)
     .addItemInput(<contenttweaker:wxdlb9> * 4)
     .addItemInput(<contenttweaker:casing4> * 8)
     .addItemInput(<contenttweaker:energy_core> * 8)
@@ -231,7 +199,7 @@ RecipeBuilder.newBuilder("lyjhy_dragonvein_hub", MACHINE, 600)
     .addItemOutput(<modularmachinery:lx_dragonvein_hub_factory_controller>)
     .setThreadName("§5龙研聚合")
     .setMaxThreads(1)
-    .addRecipeTooltip("§d四相龙脉枢纽：§f龙脉工程终局精炼厂，10 线程 / 并行 2048")
+    .addRecipeTooltip("§d四相龙脉枢纽")
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         verxParallel.sync(event.controller, event.activeRecipe, "lx_lyjhy");
     })

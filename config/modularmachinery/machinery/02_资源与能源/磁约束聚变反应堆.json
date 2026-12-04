@@ -4,7 +4,7 @@
   "failure-action": "still",
   "requires-blueprint": false,
   "has-factory": true,
-  "factory-only": false,
+  "factory-only": true,
   "color": "35C8E8",
   "parts": [
     {"x": -9, "y": 0, "z": 0, "elements": ["contenttweaker:casing1"]},

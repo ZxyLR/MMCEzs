@@ -90,13 +90,13 @@ MMEvents.onControllerGUIRender(MACHINE, function(event as ControllerGUIRenderEve
 });
 
 // ===================== 配方 1：轨道精炼增产模块 =====================
-RecipeBuilder.newBuilder("mkmek_gdkc_yield_module", MACHINE, 60)
+RecipeBuilder.newBuilder("mkmek_gdkc_yield_module", MACHINE, 80)
     .addEnergyPerTickInput(2560000)
     .addFluidPerTickInput(<liquid:dlbsky_liquid> * 50)
     .addInputs([
         <contenttweaker:casing4> * 4,
-        <contenttweaker:dlb4> * 8,
-        <contenttweaker:energy_core> * 4,
+        <contenttweaker:dlb4> * 12,
+        <contenttweaker:energy_core> * 6,
         <contenttweaker:pcb3> * 4,
         <mekanism:cosmicalloy> * 8,
         <contenttweaker:meng_hexin> * 4
@@ -109,15 +109,15 @@ RecipeBuilder.newBuilder("mkmek_gdkc_yield_module", MACHINE, 60)
     .build();
 
 // ===================== 配方 2：轨道气相循环模块 =====================
-RecipeBuilder.newBuilder("mkmek_gdkc_gas_module", MACHINE, 60)
+RecipeBuilder.newBuilder("mkmek_gdkc_gas_module", MACHINE, 80)
     .addEnergyPerTickInput(2560000)
     .addFluidPerTickInput(<liquid:dlbsky_liquid> * 50)
     .addInputs([
         <contenttweaker:casing4> * 4,
-        <contenttweaker:dlb4> * 8,
+        <contenttweaker:dlb4> * 12,
         <contenttweaker:pcb3> * 4,
         <mekanism:cosmicalloy> * 8,
-        <modularmachinery:blockmegasinputbus> * 2,
+        <modularmachinery:blockmegasinputbus> * 3,
         <mekanism:fluoriteclump> * 64
     ])
     .addOutput(<contenttweaker:gdkc_gas_module>)

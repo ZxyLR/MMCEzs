@@ -254,9 +254,9 @@
         }
       ],
       "playerInventory": {
-        "x": 114,
+        "x": 113,
         "y": 132,
-        "hotbarX": 114,
+        "hotbarX": 113,
         "hotbarY": 190
       }
     }
